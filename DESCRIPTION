@@ -1,6 +1,6 @@
 Package: wsspas
 Type: Package
-Title: Power and Sample Size Calculations for Medical Research
+Title: Web-Based Sample Size and Power Analysis Software
 Version: 0.1.0
 Authors@R: c(
     person("Ahmet Kadir", "Arslan", email = "ahmetkadirarslan@gmail.com",
@@ -12,13 +12,9 @@ Description: Calculation engine of the WSSPAS web application. Power and
     diagnostic accuracy and prediction model studies, including superiority,
     non-inferiority and equivalence designs.
 License: GPL-3
+URL: https://github.com/akarslan/wsspas
+BugReports: https://github.com/akarslan/wsspas/issues
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports: stats, graphics, grDevices
 Suggests: jsonlite, PowerTOST, gsDesign
-NeedsCompilation: no
-Packaged: 2026-12-09 09:04:32 UTC; root
-Author: Ahmet Kadir Arslan [aut, cre] (ORCID:
-    <https://orcid.org/0000-0001-8626-9542>),
-  Cemil Çolak [aut] (ORCID: <https://orcid.org/0000-0001-5406-098X>)
-Maintainer: Ahmet Kadir Arslan <ahmetkadirarslan@gmail.com>

@@ -3,7 +3,7 @@
 \name{wsspas-package}
 \alias{wsspas-package}
 \alias{wsspas}
-\title{wsspas: Power and Sample Size Calculations for Medical Research}
+\title{wsspas: Web-Based Sample Size and Power Analysis Software}
 \description{The calculation engine of the WSSPAS web application. Each test has an \code{ss_} function: leave exactly one of \code{n} and \code{power} as \code{NULL} and that one is computed. Thirteen tests also offer superiority, non-inferiority and equivalence designs (\code{hypothesis}).}
 \section{Result}{The \code{ss_} functions return a list of class \code{"wsspas"} with these fields, where they apply:
 \describe{

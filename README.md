@@ -1,7 +1,6 @@
-[README.md](https://github.com/user-attachments/files/36149739/README.md)
 # wsspas
 
-Power and sample size calculations for medical research.
+Web-Based Sample Size and Power Analysis Software.
 
 `wsspas` is the calculation engine of the [WSSPAS web application](https://biostatapps.inonu.edu.tr/WSSPAS/). Every result in the web application comes from this package, so a calculation made in the browser can be repeated in R with the same numbers. The "Reproduce in R" section of the web application gives the R code for each result.
 
