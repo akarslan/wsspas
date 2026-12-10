@@ -1,0 +1,4748 @@
+[
+ {
+  "ad": "one_sample_t_test n",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik"
+  }
+ },
+ {
+  "ad": "one_sample_t_test n hipotez=ustunluk",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "one_sample_t_test n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "one_sample_t_test n hipotez=esdegerlik",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "one_sample_t_test n tek yönlü",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik"
+  }
+ },
+ {
+  "ad": "one_sample_t_test power",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_sample_t_test power hipotez=ustunluk",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "n": 50,
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "one_sample_t_test power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "n": 50,
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "one_sample_t_test power hipotez=esdegerlik",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "n": 50,
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "one_sample_t_test power tek yönlü",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_sample_t_test uzlasmaci",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_sample_t_test uzlasmaci tek yönlü",
+  "p": {
+   "type": "one_sample_t_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "num_independent_t_test n",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1
+  }
+ },
+ {
+  "ad": "num_independent_t_test n hipotez=ustunluk",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "tahsis": 1,
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_independent_t_test n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "tahsis": 1,
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_independent_t_test n hipotez=esdegerlik",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "tahsis": 1,
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_independent_t_test n tek yönlü",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1
+  }
+ },
+ {
+  "ad": "num_independent_t_test power",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "num_independent_t_test power hipotez=ustunluk",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "tahsis": 1,
+   "n": 50,
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_independent_t_test power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "tahsis": 1,
+   "n": 50,
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_independent_t_test power hipotez=esdegerlik",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "tahsis": 1,
+   "n": 50,
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_independent_t_test power tek yönlü",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "num_independent_t_test uzlasmaci",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "num_independent_t_test uzlasmaci tek yönlü",
+  "p": {
+   "type": "num_independent_t_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "MWW_test n",
+  "p": {
+   "type": "MWW_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "dist": "Normal",
+   "tahsis": 1
+  }
+ },
+ {
+  "ad": "MWW_test n dist=Laplace",
+  "p": {
+   "type": "MWW_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "dist": "Laplace",
+   "tahsis": 1
+  }
+ },
+ {
+  "ad": "MWW_test n dist=Logistic",
+  "p": {
+   "type": "MWW_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "dist": "Logistic",
+   "tahsis": 1
+  }
+ },
+ {
+  "ad": "MWW_test n tek yönlü",
+  "p": {
+   "type": "MWW_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "dist": "Normal",
+   "tahsis": 1
+  }
+ },
+ {
+  "ad": "MWW_test power",
+  "p": {
+   "type": "MWW_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "dist": "Normal",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "MWW_test power dist=Laplace",
+  "p": {
+   "type": "MWW_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "dist": "Laplace",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "MWW_test power dist=Logistic",
+  "p": {
+   "type": "MWW_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "dist": "Logistic",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "MWW_test power tek yönlü",
+  "p": {
+   "type": "MWW_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "dist": "Normal",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "MWW_test uzlasmaci",
+  "p": {
+   "type": "MWW_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "dist": "Normal",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "MWW_test uzlasmaci dist=Laplace",
+  "p": {
+   "type": "MWW_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "dist": "Laplace",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "MWW_test uzlasmaci dist=Logistic",
+  "p": {
+   "type": "MWW_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "dist": "Logistic",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "MWW_test uzlasmaci tek yönlü",
+  "p": {
+   "type": "MWW_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "one.sided",
+   "dist": "Normal",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "num_paired_t_test n",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik"
+  }
+ },
+ {
+  "ad": "num_paired_t_test n hipotez=ustunluk",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_paired_t_test n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_paired_t_test n hipotez=esdegerlik",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_paired_t_test n tek yönlü",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik"
+  }
+ },
+ {
+  "ad": "num_paired_t_test power",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "num_paired_t_test power hipotez=ustunluk",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "n": 50,
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_paired_t_test power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "n": 50,
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_paired_t_test power hipotez=esdegerlik",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "n": 50,
+   "olcek": "fark",
+   "fark": 0,
+   "std_sapma": 10,
+   "marj": 5
+  }
+ },
+ {
+  "ad": "num_paired_t_test power tek yönlü",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "num_paired_t_test uzlasmaci",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "num_paired_t_test uzlasmaci tek yönlü",
+  "p": {
+   "type": "num_paired_t_test",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "wilcoxon_sr n",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "dist": "Normal"
+  }
+ },
+ {
+  "ad": "wilcoxon_sr n dist=Laplace",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "dist": "Laplace"
+  }
+ },
+ {
+  "ad": "wilcoxon_sr n dist=Logistic",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "dist": "Logistic"
+  }
+ },
+ {
+  "ad": "wilcoxon_sr n tek yönlü",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "dist": "Normal"
+  }
+ },
+ {
+  "ad": "wilcoxon_sr power",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "dist": "Normal",
+   "n": 30
+  }
+ },
+ {
+  "ad": "wilcoxon_sr power dist=Laplace",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "dist": "Laplace",
+   "n": 30
+  }
+ },
+ {
+  "ad": "wilcoxon_sr power dist=Logistic",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "dist": "Logistic",
+   "n": 30
+  }
+ },
+ {
+  "ad": "wilcoxon_sr power tek yönlü",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "dist": "Normal",
+   "n": 30
+  }
+ },
+ {
+  "ad": "wilcoxon_sr uzlasmaci",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "dist": "Normal",
+   "n": 30
+  }
+ },
+ {
+  "ad": "wilcoxon_sr uzlasmaci dist=Laplace",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "dist": "Laplace",
+   "n": 30
+  }
+ },
+ {
+  "ad": "wilcoxon_sr uzlasmaci dist=Logistic",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "dist": "Logistic",
+   "n": 30
+  }
+ },
+ {
+  "ad": "wilcoxon_sr uzlasmaci tek yönlü",
+  "p": {
+   "type": "wilcoxon_sr",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "one.sided",
+   "dist": "Normal",
+   "n": 30
+  }
+ },
+ {
+  "ad": "independent_one_way_anova n",
+  "p": {
+   "type": "independent_one_way_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "groups": 3
+  }
+ },
+ {
+  "ad": "independent_one_way_anova power",
+  "p": {
+   "type": "independent_one_way_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "groups": 3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "independent_one_way_anova uzlasmaci",
+  "p": {
+   "type": "independent_one_way_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "groups": 3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "repeated_anova n",
+  "p": {
+   "type": "repeated_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "effect_type": "wthn_effect",
+   "groups": 2,
+   "olcum_sayisi": 3,
+   "cor_meas": 0.5,
+   "epsilon": 1
+  }
+ },
+ {
+  "ad": "repeated_anova n effect_type=btwn_effect",
+  "p": {
+   "type": "repeated_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "effect_type": "btwn_effect",
+   "groups": 2,
+   "olcum_sayisi": 3,
+   "cor_meas": 0.5
+  }
+ },
+ {
+  "ad": "repeated_anova n effect_type=interaction_effect",
+  "p": {
+   "type": "repeated_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "effect_type": "interaction_effect",
+   "groups": 2,
+   "olcum_sayisi": 3,
+   "cor_meas": 0.5,
+   "epsilon": 1
+  }
+ },
+ {
+  "ad": "repeated_anova power",
+  "p": {
+   "type": "repeated_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "effect_type": "wthn_effect",
+   "groups": 2,
+   "olcum_sayisi": 3,
+   "cor_meas": 0.5,
+   "epsilon": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "repeated_anova power effect_type=btwn_effect",
+  "p": {
+   "type": "repeated_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "effect_type": "btwn_effect",
+   "groups": 2,
+   "olcum_sayisi": 3,
+   "cor_meas": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "repeated_anova power effect_type=interaction_effect",
+  "p": {
+   "type": "repeated_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "effect_type": "interaction_effect",
+   "groups": 2,
+   "olcum_sayisi": 3,
+   "cor_meas": 0.5,
+   "epsilon": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "repeated_anova uzlasmaci",
+  "p": {
+   "type": "repeated_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "effect_type": "wthn_effect",
+   "groups": 2,
+   "olcum_sayisi": 3,
+   "cor_meas": 0.5,
+   "epsilon": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "repeated_anova uzlasmaci effect_type=btwn_effect",
+  "p": {
+   "type": "repeated_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "effect_type": "btwn_effect",
+   "groups": 2,
+   "olcum_sayisi": 3,
+   "cor_meas": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "repeated_anova uzlasmaci effect_type=interaction_effect",
+  "p": {
+   "type": "repeated_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "effect_type": "interaction_effect",
+   "groups": 2,
+   "olcum_sayisi": 3,
+   "cor_meas": 0.5,
+   "epsilon": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ancova n",
+  "p": {
+   "type": "ancova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "groups": 3,
+   "cov_sayisi": 1,
+   "cov_r2": 0.25
+  }
+ },
+ {
+  "ad": "ancova power",
+  "p": {
+   "type": "ancova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "groups": 3,
+   "cov_sayisi": 1,
+   "cov_r2": 0.25,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ancova uzlasmaci",
+  "p": {
+   "type": "ancova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "groups": 3,
+   "cov_sayisi": 1,
+   "cov_r2": 0.25,
+   "n": 50
+  }
+ },
+ {
+  "ad": "factorial_anova n",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "A"
+  }
+ },
+ {
+  "ad": "factorial_anova n faktor_sayisi=3",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "faktor_sayisi": 3,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "c_duzey": 2,
+   "faktor_etki": "A"
+  }
+ },
+ {
+  "ad": "factorial_anova n faktor_etki=B",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "B"
+  }
+ },
+ {
+  "ad": "factorial_anova n faktor_etki=AB",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "AB"
+  }
+ },
+ {
+  "ad": "factorial_anova n faktor_etki=C",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "C"
+  }
+ },
+ {
+  "ad": "factorial_anova n faktor_etki=AC",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "AC"
+  }
+ },
+ {
+  "ad": "factorial_anova n faktor_etki=BC",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "BC"
+  }
+ },
+ {
+  "ad": "factorial_anova n faktor_etki=ABC",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "n",
+   "es": 0.25,
+   "alpha": 0.05,
+   "power": 0.8,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "ABC"
+  }
+ },
+ {
+  "ad": "factorial_anova power",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "A",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova power faktor_sayisi=3",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "faktor_sayisi": 3,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "c_duzey": 2,
+   "faktor_etki": "A",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova power faktor_etki=B",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "B",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova power faktor_etki=AB",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "AB",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova power faktor_etki=C",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "C",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova power faktor_etki=AC",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "AC",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova power faktor_etki=BC",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "BC",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova power faktor_etki=ABC",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "power",
+   "es": 0.25,
+   "alpha": 0.05,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "ABC",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova uzlasmaci",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "A",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova uzlasmaci faktor_sayisi=3",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "faktor_sayisi": 3,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "c_duzey": 2,
+   "faktor_etki": "A",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova uzlasmaci faktor_etki=B",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "B",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova uzlasmaci faktor_etki=AB",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "AB",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova uzlasmaci faktor_etki=C",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "C",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova uzlasmaci faktor_etki=AC",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "AC",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova uzlasmaci faktor_etki=BC",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "BC",
+   "n": 20
+  }
+ },
+ {
+  "ad": "factorial_anova uzlasmaci faktor_etki=ABC",
+  "p": {
+   "type": "factorial_anova",
+   "goal": "uzlasmaci",
+   "es": 0.25,
+   "q": 1,
+   "faktor_sayisi": 2,
+   "a_duzey": 2,
+   "b_duzey": 3,
+   "faktor_etki": "ABC",
+   "n": 20
+  }
+ },
+ {
+  "ad": "manova_one_way n",
+  "p": {
+   "type": "manova_one_way",
+   "goal": "n",
+   "es": 0.15,
+   "alpha": 0.05,
+   "power": 0.8,
+   "groups": 2,
+   "manova_p": 2
+  }
+ },
+ {
+  "ad": "manova_one_way power",
+  "p": {
+   "type": "manova_one_way",
+   "goal": "power",
+   "es": 0.15,
+   "alpha": 0.05,
+   "groups": 2,
+   "manova_p": 2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "manova_one_way uzlasmaci",
+  "p": {
+   "type": "manova_one_way",
+   "goal": "uzlasmaci",
+   "es": 0.15,
+   "q": 1,
+   "groups": 2,
+   "manova_p": 2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test n",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik"
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test n hipotez=ustunluk",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test n hipotez=esdegerlik",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test n tek yönlü",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik"
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test power",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test power hipotez=ustunluk",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "n": 50,
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "n": 50,
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test power hipotez=esdegerlik",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "n": 50,
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test power tek yönlü",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test uzlasmaci",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_sample_proportion_test uzlasmaci tek yönlü",
+  "p": {
+   "type": "one_sample_proportion_test",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test n",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test n hipotez=ustunluk",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "tahsis": 1,
+   "olcek": "fark",
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "tahsis": 1,
+   "olcek": "fark",
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test n hipotez=esdegerlik",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "tahsis": 1,
+   "olcek": "fark",
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test n tek yönlü",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test power",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test power hipotez=ustunluk",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "tahsis": 1,
+   "n": 50,
+   "olcek": "fark",
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "tahsis": 1,
+   "n": 50,
+   "olcek": "fark",
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test power hipotez=esdegerlik",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "tahsis": 1,
+   "n": 50,
+   "olcek": "fark",
+   "oran_yeni": 0.8,
+   "oran_ref": 0.8,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test power tek yönlü",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test uzlasmaci",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "two_sample_independent_proportion_test uzlasmaci tek yönlü",
+  "p": {
+   "type": "two_sample_independent_proportion_test",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "tahsis": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "contingency_table_2xn n",
+  "p": {
+   "type": "contingency_table_2xn",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "df": 2
+  }
+ },
+ {
+  "ad": "contingency_table_2xn power",
+  "p": {
+   "type": "contingency_table_2xn",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "df": 2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "contingency_table_2xn uzlasmaci",
+  "p": {
+   "type": "contingency_table_2xn",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "df": 2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "mcnemar_test n",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "p10": 0.25,
+   "p01": 0.1
+  }
+ },
+ {
+  "ad": "mcnemar_test n hipotez=ustunluk",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "p10": 0.25,
+   "p01": 0.1,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "mcnemar_test n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "p10": 0.25,
+   "p01": 0.1,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "mcnemar_test n hipotez=esdegerlik",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "p10": 0.25,
+   "p01": 0.1,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "mcnemar_test n tek yönlü",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "p10": 0.25,
+   "p01": 0.1
+  }
+ },
+ {
+  "ad": "mcnemar_test power",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "p10": 0.25,
+   "p01": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "mcnemar_test power hipotez=ustunluk",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "yuksek",
+   "p10": 0.25,
+   "p01": 0.1,
+   "n": 50,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "mcnemar_test power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "yuksek",
+   "p10": 0.25,
+   "p01": 0.1,
+   "n": 50,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "mcnemar_test power hipotez=esdegerlik",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "p10": 0.25,
+   "p01": 0.1,
+   "n": 50,
+   "marj": 0.1
+  }
+ },
+ {
+  "ad": "mcnemar_test power tek yönlü",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "p10": 0.25,
+   "p01": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "mcnemar_test uzlasmaci",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "uzlasmaci",
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "p10": 0.25,
+   "p01": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "mcnemar_test uzlasmaci tek yönlü",
+  "p": {
+   "type": "mcnemar_test",
+   "goal": "uzlasmaci",
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "p10": 0.25,
+   "p01": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "multiple_independent_proportions n",
+  "p": {
+   "type": "multiple_independent_proportions",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "groups": 3
+  }
+ },
+ {
+  "ad": "multiple_independent_proportions power",
+  "p": {
+   "type": "multiple_independent_proportions",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "groups": 3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "multiple_independent_proportions uzlasmaci",
+  "p": {
+   "type": "multiple_independent_proportions",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "groups": 3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "contingency_table_mxn n",
+  "p": {
+   "type": "contingency_table_mxn",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "df": 2
+  }
+ },
+ {
+  "ad": "contingency_table_mxn power",
+  "p": {
+   "type": "contingency_table_mxn",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "df": 2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "contingency_table_mxn uzlasmaci",
+  "p": {
+   "type": "contingency_table_mxn",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "df": 2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "cochranq n",
+  "p": {
+   "type": "cochranq",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "groups": 3
+  }
+ },
+ {
+  "ad": "cochranq power",
+  "p": {
+   "type": "cochranq",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "groups": 3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "cochranq uzlasmaci",
+  "p": {
+   "type": "cochranq",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "groups": 3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "aucroc n",
+  "p": {
+   "type": "aucroc",
+   "goal": "n",
+   "es": 0.75,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "two_auc": false,
+   "auc0": 0.5,
+   "ratio": 1
+  }
+ },
+ {
+  "ad": "aucroc n two_auc=true",
+  "p": {
+   "type": "aucroc",
+   "goal": "n",
+   "es": 0.75,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "two_auc": true,
+   "auc2": 0.7,
+   "r_pos": 0,
+   "r_neg": 0,
+   "ratio": 1
+  }
+ },
+ {
+  "ad": "aucroc n tek yönlü",
+  "p": {
+   "type": "aucroc",
+   "goal": "n",
+   "es": 0.75,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "two_auc": false,
+   "auc0": 0.5,
+   "ratio": 1
+  }
+ },
+ {
+  "ad": "aucroc power",
+  "p": {
+   "type": "aucroc",
+   "goal": "power",
+   "es": 0.75,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "two_auc": false,
+   "auc0": 0.5,
+   "ratio": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "aucroc power two_auc=true",
+  "p": {
+   "type": "aucroc",
+   "goal": "power",
+   "es": 0.75,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "two_auc": true,
+   "auc2": 0.7,
+   "r_pos": 0,
+   "r_neg": 0,
+   "ratio": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "aucroc power tek yönlü",
+  "p": {
+   "type": "aucroc",
+   "goal": "power",
+   "es": 0.75,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "two_auc": false,
+   "auc0": 0.5,
+   "ratio": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "aucroc uzlasmaci",
+  "p": {
+   "type": "aucroc",
+   "goal": "uzlasmaci",
+   "es": 0.75,
+   "q": 1,
+   "alt": "two.sided",
+   "two_auc": false,
+   "auc0": 0.5,
+   "ratio": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "aucroc uzlasmaci two_auc=true",
+  "p": {
+   "type": "aucroc",
+   "goal": "uzlasmaci",
+   "es": 0.75,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "two_auc": true,
+   "auc2": 0.7,
+   "r_pos": 0,
+   "r_neg": 0,
+   "ratio": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "aucroc uzlasmaci tek yönlü",
+  "p": {
+   "type": "aucroc",
+   "goal": "uzlasmaci",
+   "es": 0.75,
+   "q": 1,
+   "alt": "one.sided",
+   "two_auc": false,
+   "auc0": 0.5,
+   "ratio": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "sens n",
+  "p": {
+   "type": "sens",
+   "goal": "n",
+   "es": 0.85,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7
+  }
+ },
+ {
+  "ad": "sens n hipotez=ustunluk",
+  "p": {
+   "type": "sens",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "sens n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "sens",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "sens n hipotez=esdegerlik",
+  "p": {
+   "type": "sens",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "sens n tek yönlü",
+  "p": {
+   "type": "sens",
+   "goal": "n",
+   "es": 0.85,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7
+  }
+ },
+ {
+  "ad": "sens power",
+  "p": {
+   "type": "sens",
+   "goal": "power",
+   "es": 0.85,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7,
+   "n": 50
+  }
+ },
+ {
+  "ad": "sens power hipotez=ustunluk",
+  "p": {
+   "type": "sens",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "n": 50,
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "sens power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "sens",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "n": 50,
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "sens power hipotez=esdegerlik",
+  "p": {
+   "type": "sens",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "n": 50,
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "sens power tek yönlü",
+  "p": {
+   "type": "sens",
+   "goal": "power",
+   "es": 0.85,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7,
+   "n": 50
+  }
+ },
+ {
+  "ad": "sens uzlasmaci",
+  "p": {
+   "type": "sens",
+   "goal": "uzlasmaci",
+   "es": 0.85,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7,
+   "n": 50
+  }
+ },
+ {
+  "ad": "sens uzlasmaci tek yönlü",
+  "p": {
+   "type": "sens",
+   "goal": "uzlasmaci",
+   "es": 0.85,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7,
+   "n": 50
+  }
+ },
+ {
+  "ad": "spec n",
+  "p": {
+   "type": "spec",
+   "goal": "n",
+   "es": 0.85,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7
+  }
+ },
+ {
+  "ad": "spec n hipotez=ustunluk",
+  "p": {
+   "type": "spec",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "spec n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "spec",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "spec n hipotez=esdegerlik",
+  "p": {
+   "type": "spec",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "spec n tek yönlü",
+  "p": {
+   "type": "spec",
+   "goal": "n",
+   "es": 0.85,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7
+  }
+ },
+ {
+  "ad": "spec power",
+  "p": {
+   "type": "spec",
+   "goal": "power",
+   "es": 0.85,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7,
+   "n": 50
+  }
+ },
+ {
+  "ad": "spec power hipotez=ustunluk",
+  "p": {
+   "type": "spec",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "n": 50,
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "spec power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "spec",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "n": 50,
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "spec power hipotez=esdegerlik",
+  "p": {
+   "type": "spec",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "n": 50,
+   "oran_yeni": 0.85,
+   "oran_ref": 0.85,
+   "marj": 0.05
+  }
+ },
+ {
+  "ad": "spec power tek yönlü",
+  "p": {
+   "type": "spec",
+   "goal": "power",
+   "es": 0.85,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7,
+   "n": 50
+  }
+ },
+ {
+  "ad": "spec uzlasmaci",
+  "p": {
+   "type": "spec",
+   "goal": "uzlasmaci",
+   "es": 0.85,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7,
+   "n": 50
+  }
+ },
+ {
+  "ad": "spec uzlasmaci tek yönlü",
+  "p": {
+   "type": "spec",
+   "goal": "uzlasmaci",
+   "es": 0.85,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "p0": 0.7,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ind_two_pearson n",
+  "p": {
+   "type": "ind_two_pearson",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided"
+  }
+ },
+ {
+  "ad": "ind_two_pearson n tek yönlü",
+  "p": {
+   "type": "ind_two_pearson",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided"
+  }
+ },
+ {
+  "ad": "ind_two_pearson power",
+  "p": {
+   "type": "ind_two_pearson",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "n": 50
+  }
+ },
+ {
+  "ad": "ind_two_pearson power tek yönlü",
+  "p": {
+   "type": "ind_two_pearson",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "n": 50
+  }
+ },
+ {
+  "ad": "ind_two_pearson uzlasmaci",
+  "p": {
+   "type": "ind_two_pearson",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "two.sided",
+   "n": 50
+  }
+ },
+ {
+  "ad": "ind_two_pearson uzlasmaci tek yönlü",
+  "p": {
+   "type": "ind_two_pearson",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "one.sided",
+   "n": 50
+  }
+ },
+ {
+  "ad": "dep_two_pearson n",
+  "p": {
+   "type": "dep_two_pearson",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "r13": 0.3,
+   "r23": 0
+  }
+ },
+ {
+  "ad": "dep_two_pearson n tek yönlü",
+  "p": {
+   "type": "dep_two_pearson",
+   "goal": "n",
+   "es": 0.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "r13": 0.3,
+   "r23": 0
+  }
+ },
+ {
+  "ad": "dep_two_pearson power",
+  "p": {
+   "type": "dep_two_pearson",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "r13": 0.3,
+   "r23": 0,
+   "n": 50
+  }
+ },
+ {
+  "ad": "dep_two_pearson power tek yönlü",
+  "p": {
+   "type": "dep_two_pearson",
+   "goal": "power",
+   "es": 0.5,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "r13": 0.3,
+   "r23": 0,
+   "n": 50
+  }
+ },
+ {
+  "ad": "dep_two_pearson uzlasmaci",
+  "p": {
+   "type": "dep_two_pearson",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "two.sided",
+   "r13": 0.3,
+   "r23": 0,
+   "n": 50
+  }
+ },
+ {
+  "ad": "dep_two_pearson uzlasmaci tek yönlü",
+  "p": {
+   "type": "dep_two_pearson",
+   "goal": "uzlasmaci",
+   "es": 0.5,
+   "q": 1,
+   "alt": "one.sided",
+   "r13": 0.3,
+   "r23": 0,
+   "n": 50
+  }
+ },
+ {
+  "ad": "point_biserial n",
+  "p": {
+   "type": "point_biserial",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided"
+  }
+ },
+ {
+  "ad": "point_biserial n tek yönlü",
+  "p": {
+   "type": "point_biserial",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided"
+  }
+ },
+ {
+  "ad": "point_biserial power",
+  "p": {
+   "type": "point_biserial",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "n": 50
+  }
+ },
+ {
+  "ad": "point_biserial power tek yönlü",
+  "p": {
+   "type": "point_biserial",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "n": 50
+  }
+ },
+ {
+  "ad": "point_biserial uzlasmaci",
+  "p": {
+   "type": "point_biserial",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "two.sided",
+   "n": 50
+  }
+ },
+ {
+  "ad": "point_biserial uzlasmaci tek yönlü",
+  "p": {
+   "type": "point_biserial",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "one.sided",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_pearson n",
+  "p": {
+   "type": "one_pearson",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "rho0": 0,
+   "hesap_yontemi": "kesin"
+  }
+ },
+ {
+  "ad": "one_pearson n hesap_yontemi=fisher",
+  "p": {
+   "type": "one_pearson",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "rho0": 0,
+   "hesap_yontemi": "fisher"
+  }
+ },
+ {
+  "ad": "one_pearson n tek yönlü",
+  "p": {
+   "type": "one_pearson",
+   "goal": "n",
+   "es": 0.3,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "rho0": 0,
+   "hesap_yontemi": "kesin"
+  }
+ },
+ {
+  "ad": "one_pearson power",
+  "p": {
+   "type": "one_pearson",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "rho0": 0,
+   "hesap_yontemi": "kesin",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_pearson power hesap_yontemi=fisher",
+  "p": {
+   "type": "one_pearson",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "rho0": 0,
+   "hesap_yontemi": "fisher",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_pearson power tek yönlü",
+  "p": {
+   "type": "one_pearson",
+   "goal": "power",
+   "es": 0.3,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "rho0": 0,
+   "hesap_yontemi": "kesin",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_pearson uzlasmaci",
+  "p": {
+   "type": "one_pearson",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "two.sided",
+   "rho0": 0,
+   "hesap_yontemi": "kesin",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_pearson uzlasmaci hesap_yontemi=fisher",
+  "p": {
+   "type": "one_pearson",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "two.sided",
+   "rho0": 0,
+   "hesap_yontemi": "fisher",
+   "n": 50
+  }
+ },
+ {
+  "ad": "one_pearson uzlasmaci tek yönlü",
+  "p": {
+   "type": "one_pearson",
+   "goal": "uzlasmaci",
+   "es": 0.3,
+   "q": 1,
+   "alt": "one.sided",
+   "rho0": 0,
+   "hesap_yontemi": "kesin",
+   "n": 50
+  }
+ },
+ {
+  "ad": "lin_reg n",
+  "p": {
+   "type": "lin_reg",
+   "goal": "n",
+   "es": 0.15,
+   "alpha": 0.05,
+   "power": 0.8,
+   "lin_k": 1
+  }
+ },
+ {
+  "ad": "lin_reg power",
+  "p": {
+   "type": "lin_reg",
+   "goal": "power",
+   "es": 0.15,
+   "alpha": 0.05,
+   "lin_k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "lin_reg uzlasmaci",
+  "p": {
+   "type": "lin_reg",
+   "goal": "uzlasmaci",
+   "es": 0.15,
+   "q": 1,
+   "lin_k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "lin_reg_artis n",
+  "p": {
+   "type": "lin_reg_artis",
+   "goal": "n",
+   "es": 0.15,
+   "alpha": 0.05,
+   "power": 0.8,
+   "lin_k": 3,
+   "lin_test": 1
+  }
+ },
+ {
+  "ad": "lin_reg_artis power",
+  "p": {
+   "type": "lin_reg_artis",
+   "goal": "power",
+   "es": 0.15,
+   "alpha": 0.05,
+   "lin_k": 3,
+   "lin_test": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "lin_reg_artis uzlasmaci",
+  "p": {
+   "type": "lin_reg_artis",
+   "goal": "uzlasmaci",
+   "es": 0.15,
+   "q": 1,
+   "lin_k": 3,
+   "lin_test": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg n",
+  "p": {
+   "type": "log_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1
+  }
+ },
+ {
+  "ad": "log_reg n hesap_yontemi=h0h1",
+  "p": {
+   "type": "log_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "h0h1",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1
+  }
+ },
+ {
+  "ad": "log_reg n hesap_yontemi=hsieh",
+  "p": {
+   "type": "log_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "hsieh",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1
+  }
+ },
+ {
+  "ad": "log_reg n x_dagilim=binom",
+  "p": {
+   "type": "log_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "binom",
+   "x_oran": 0.5
+  }
+ },
+ {
+  "ad": "log_reg n x_dagilim=ustel",
+  "p": {
+   "type": "log_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "ustel",
+   "x_lambda": 1
+  }
+ },
+ {
+  "ad": "log_reg n x_dagilim=lognormal",
+  "p": {
+   "type": "log_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "lognormal",
+   "x_ort": 0,
+   "x_sd": 1
+  }
+ },
+ {
+  "ad": "log_reg n x_dagilim=poisson",
+  "p": {
+   "type": "log_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "poisson",
+   "x_lambda": 1
+  }
+ },
+ {
+  "ad": "log_reg n x_dagilim=duzgun",
+  "p": {
+   "type": "log_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "duzgun",
+   "x_alt": 0,
+   "x_ust": 1
+  }
+ },
+ {
+  "ad": "log_reg n tek yönlü",
+  "p": {
+   "type": "log_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1
+  }
+ },
+ {
+  "ad": "log_reg power",
+  "p": {
+   "type": "log_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg power hesap_yontemi=h0h1",
+  "p": {
+   "type": "log_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "h0h1",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg power hesap_yontemi=hsieh",
+  "p": {
+   "type": "log_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "hsieh",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg power x_dagilim=binom",
+  "p": {
+   "type": "log_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "binom",
+   "x_oran": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg power x_dagilim=ustel",
+  "p": {
+   "type": "log_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "ustel",
+   "x_lambda": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg power x_dagilim=lognormal",
+  "p": {
+   "type": "log_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "lognormal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg power x_dagilim=poisson",
+  "p": {
+   "type": "log_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "poisson",
+   "x_lambda": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg power x_dagilim=duzgun",
+  "p": {
+   "type": "log_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "duzgun",
+   "x_alt": 0,
+   "x_ust": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg power tek yönlü",
+  "p": {
+   "type": "log_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg uzlasmaci",
+  "p": {
+   "type": "log_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg uzlasmaci hesap_yontemi=h0h1",
+  "p": {
+   "type": "log_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "h0h1",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg uzlasmaci hesap_yontemi=hsieh",
+  "p": {
+   "type": "log_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "hsieh",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg uzlasmaci x_dagilim=binom",
+  "p": {
+   "type": "log_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "binom",
+   "x_oran": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg uzlasmaci x_dagilim=ustel",
+  "p": {
+   "type": "log_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "ustel",
+   "x_lambda": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg uzlasmaci x_dagilim=lognormal",
+  "p": {
+   "type": "log_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "lognormal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg uzlasmaci x_dagilim=poisson",
+  "p": {
+   "type": "log_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "poisson",
+   "x_lambda": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg uzlasmaci x_dagilim=duzgun",
+  "p": {
+   "type": "log_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "duzgun",
+   "x_alt": 0,
+   "x_ust": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "log_reg uzlasmaci tek yönlü",
+  "p": {
+   "type": "log_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "one.sided",
+   "P0": 0.2,
+   "R2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg n",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "binom",
+   "x_oran": 0.5
+  }
+ },
+ {
+  "ad": "poisson_reg n hesap_yontemi=signorini",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "signorini",
+   "x_dagilim": "binom",
+   "x_oran": 0.5
+  }
+ },
+ {
+  "ad": "poisson_reg n x_dagilim=ustel",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "ustel",
+   "x_lambda": 1
+  }
+ },
+ {
+  "ad": "poisson_reg n x_dagilim=lognormal",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "lognormal",
+   "x_ort": 0,
+   "x_sd": 1
+  }
+ },
+ {
+  "ad": "poisson_reg n x_dagilim=normal",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1
+  }
+ },
+ {
+  "ad": "poisson_reg n x_dagilim=poisson",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "poisson",
+   "x_lambda": 1
+  }
+ },
+ {
+  "ad": "poisson_reg n x_dagilim=duzgun",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "duzgun",
+   "x_alt": 0,
+   "x_ust": 1
+  }
+ },
+ {
+  "ad": "poisson_reg n tek yönlü",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "n",
+   "es": 1.5,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "binom",
+   "x_oran": 0.5
+  }
+ },
+ {
+  "ad": "poisson_reg power",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "binom",
+   "x_oran": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg power hesap_yontemi=signorini",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "signorini",
+   "x_dagilim": "binom",
+   "x_oran": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg power x_dagilim=ustel",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "ustel",
+   "x_lambda": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg power x_dagilim=lognormal",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "lognormal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg power x_dagilim=normal",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg power x_dagilim=poisson",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "poisson",
+   "x_lambda": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg power x_dagilim=duzgun",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "duzgun",
+   "x_alt": 0,
+   "x_ust": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg power tek yönlü",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "power",
+   "es": 1.5,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "binom",
+   "x_oran": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg uzlasmaci",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "binom",
+   "x_oran": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg uzlasmaci hesap_yontemi=signorini",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "signorini",
+   "x_dagilim": "binom",
+   "x_oran": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg uzlasmaci x_dagilim=ustel",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "ustel",
+   "x_lambda": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg uzlasmaci x_dagilim=lognormal",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "lognormal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg uzlasmaci x_dagilim=normal",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "normal",
+   "x_ort": 0,
+   "x_sd": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg uzlasmaci x_dagilim=poisson",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "poisson",
+   "x_lambda": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg uzlasmaci x_dagilim=duzgun",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "two.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "duzgun",
+   "x_alt": 0,
+   "x_ust": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "poisson_reg uzlasmaci tek yönlü",
+  "p": {
+   "type": "poisson_reg",
+   "goal": "uzlasmaci",
+   "es": 1.5,
+   "q": 1,
+   "alt": "one.sided",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "poi_r2": 0,
+   "hesap_yontemi": "demidenko",
+   "x_dagilim": "binom",
+   "x_oran": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit n",
+  "p": {
+   "type": "ord_logit",
+   "goal": "n",
+   "es": 2,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "ord_sayisi": 4,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2
+  }
+ },
+ {
+  "ad": "ord_logit n ord_sayisi=3",
+  "p": {
+   "type": "ord_logit",
+   "goal": "n",
+   "es": 2,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "ord_sayisi": 3,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3
+  }
+ },
+ {
+  "ad": "ord_logit n ord_sayisi=5",
+  "p": {
+   "type": "ord_logit",
+   "goal": "n",
+   "es": 2,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "ord_sayisi": 5,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "ord_p4": 0.1
+  }
+ },
+ {
+  "ad": "ord_logit n ord_sayisi=6",
+  "p": {
+   "type": "ord_logit",
+   "goal": "n",
+   "es": 2,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "ord_sayisi": 6,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "ord_p4": 0.1,
+   "ord_p5": 0.05
+  }
+ },
+ {
+  "ad": "ord_logit n tek yönlü",
+  "p": {
+   "type": "ord_logit",
+   "goal": "n",
+   "es": 2,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "ord_sayisi": 4,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2
+  }
+ },
+ {
+  "ad": "ord_logit power",
+  "p": {
+   "type": "ord_logit",
+   "goal": "power",
+   "es": 2,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "ord_sayisi": 4,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit power ord_sayisi=3",
+  "p": {
+   "type": "ord_logit",
+   "goal": "power",
+   "es": 2,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "ord_sayisi": 3,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit power ord_sayisi=5",
+  "p": {
+   "type": "ord_logit",
+   "goal": "power",
+   "es": 2,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "ord_sayisi": 5,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "ord_p4": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit power ord_sayisi=6",
+  "p": {
+   "type": "ord_logit",
+   "goal": "power",
+   "es": 2,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "ord_sayisi": 6,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "ord_p4": 0.1,
+   "ord_p5": 0.05,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit power tek yönlü",
+  "p": {
+   "type": "ord_logit",
+   "goal": "power",
+   "es": 2,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "ord_sayisi": 4,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit uzlasmaci",
+  "p": {
+   "type": "ord_logit",
+   "goal": "uzlasmaci",
+   "es": 2,
+   "q": 1,
+   "alt": "two.sided",
+   "ord_sayisi": 4,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit uzlasmaci ord_sayisi=3",
+  "p": {
+   "type": "ord_logit",
+   "goal": "uzlasmaci",
+   "es": 2,
+   "q": 1,
+   "alt": "two.sided",
+   "ord_sayisi": 3,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit uzlasmaci ord_sayisi=5",
+  "p": {
+   "type": "ord_logit",
+   "goal": "uzlasmaci",
+   "es": 2,
+   "q": 1,
+   "alt": "two.sided",
+   "ord_sayisi": 5,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "ord_p4": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit uzlasmaci ord_sayisi=6",
+  "p": {
+   "type": "ord_logit",
+   "goal": "uzlasmaci",
+   "es": 2,
+   "q": 1,
+   "alt": "two.sided",
+   "ord_sayisi": 6,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "ord_p4": 0.1,
+   "ord_p5": 0.05,
+   "n": 50
+  }
+ },
+ {
+  "ad": "ord_logit uzlasmaci tek yönlü",
+  "p": {
+   "type": "ord_logit",
+   "goal": "uzlasmaci",
+   "es": 2,
+   "q": 1,
+   "alt": "one.sided",
+   "ord_sayisi": 4,
+   "tahsis": 1,
+   "ord_p1": 0.3,
+   "ord_p2": 0.3,
+   "ord_p3": 0.2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "nb_reg n",
+  "p": {
+   "type": "nb_reg",
+   "goal": "n",
+   "es": 0.7,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "hesap_yontemi": "wald"
+  }
+ },
+ {
+  "ad": "nb_reg n hipotez=ustunluk",
+  "p": {
+   "type": "nb_reg",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "dusuk",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "rr_beklenen": 1,
+   "marj": 1.25
+  }
+ },
+ {
+  "ad": "nb_reg n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "nb_reg",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "dusuk",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "rr_beklenen": 1,
+   "marj": 1.25
+  }
+ },
+ {
+  "ad": "nb_reg n hipotez=esdegerlik",
+  "p": {
+   "type": "nb_reg",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "rr_beklenen": 1,
+   "marj": 1.25
+  }
+ },
+ {
+  "ad": "nb_reg n hesap_yontemi=skor",
+  "p": {
+   "type": "nb_reg",
+   "goal": "n",
+   "es": 0.7,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "hesap_yontemi": "skor"
+  }
+ },
+ {
+  "ad": "nb_reg n tek yönlü",
+  "p": {
+   "type": "nb_reg",
+   "goal": "n",
+   "es": 0.7,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "hesap_yontemi": "wald"
+  }
+ },
+ {
+  "ad": "nb_reg power",
+  "p": {
+   "type": "nb_reg",
+   "goal": "power",
+   "es": 0.7,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "hesap_yontemi": "wald",
+   "n": 50
+  }
+ },
+ {
+  "ad": "nb_reg power hipotez=ustunluk",
+  "p": {
+   "type": "nb_reg",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "dusuk",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "n": 50,
+   "rr_beklenen": 1,
+   "marj": 1.25
+  }
+ },
+ {
+  "ad": "nb_reg power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "nb_reg",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "dusuk",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "n": 50,
+   "rr_beklenen": 1,
+   "marj": 1.25
+  }
+ },
+ {
+  "ad": "nb_reg power hipotez=esdegerlik",
+  "p": {
+   "type": "nb_reg",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "n": 50,
+   "rr_beklenen": 1,
+   "marj": 1.25
+  }
+ },
+ {
+  "ad": "nb_reg power hesap_yontemi=skor",
+  "p": {
+   "type": "nb_reg",
+   "goal": "power",
+   "es": 0.7,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "hesap_yontemi": "skor",
+   "n": 50
+  }
+ },
+ {
+  "ad": "nb_reg power tek yönlü",
+  "p": {
+   "type": "nb_reg",
+   "goal": "power",
+   "es": 0.7,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "hesap_yontemi": "wald",
+   "n": 50
+  }
+ },
+ {
+  "ad": "nb_reg uzlasmaci",
+  "p": {
+   "type": "nb_reg",
+   "goal": "uzlasmaci",
+   "es": 0.7,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "hesap_yontemi": "wald",
+   "n": 50
+  }
+ },
+ {
+  "ad": "nb_reg uzlasmaci hesap_yontemi=skor",
+  "p": {
+   "type": "nb_reg",
+   "goal": "uzlasmaci",
+   "es": 0.7,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "hesap_yontemi": "skor",
+   "n": 50
+  }
+ },
+ {
+  "ad": "nb_reg uzlasmaci tek yönlü",
+  "p": {
+   "type": "nb_reg",
+   "goal": "uzlasmaci",
+   "es": 0.7,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "temel_hiz": 1,
+   "maruziyet": 1,
+   "asiri_yay": 0.5,
+   "tahsis": 1,
+   "hesap_yontemi": "wald",
+   "n": 50
+  }
+ },
+ {
+  "ad": "logrank_test n",
+  "p": {
+   "type": "logrank_test",
+   "goal": "n",
+   "es": 0.7,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1
+  }
+ },
+ {
+  "ad": "logrank_test n hipotez=ustunluk",
+  "p": {
+   "type": "logrank_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "dusuk",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "logrank_test n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "logrank_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "dusuk",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "logrank_test n hipotez=esdegerlik",
+  "p": {
+   "type": "logrank_test",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "logrank_test n tek yönlü",
+  "p": {
+   "type": "logrank_test",
+   "goal": "n",
+   "es": 0.7,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1
+  }
+ },
+ {
+  "ad": "logrank_test power",
+  "p": {
+   "type": "logrank_test",
+   "goal": "power",
+   "es": 0.7,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "logrank_test power hipotez=ustunluk",
+  "p": {
+   "type": "logrank_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "dusuk",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "n": 50,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "logrank_test power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "logrank_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "dusuk",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "n": 50,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "logrank_test power hipotez=esdegerlik",
+  "p": {
+   "type": "logrank_test",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "n": 50,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "logrank_test power tek yönlü",
+  "p": {
+   "type": "logrank_test",
+   "goal": "power",
+   "es": 0.7,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "logrank_test uzlasmaci",
+  "p": {
+   "type": "logrank_test",
+   "goal": "uzlasmaci",
+   "es": 0.7,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "logrank_test uzlasmaci tek yönlü",
+  "p": {
+   "type": "logrank_test",
+   "goal": "uzlasmaci",
+   "es": 0.7,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "pE": 0.3,
+   "pC": 0.5,
+   "k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "cox_regression n",
+  "p": {
+   "type": "cox_regression",
+   "goal": "n",
+   "es": 0.7,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "psi": 0.4,
+   "k": 1
+  }
+ },
+ {
+  "ad": "cox_regression n hipotez=ustunluk",
+  "p": {
+   "type": "cox_regression",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "dusuk",
+   "psi": 0.4,
+   "k": 1,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "cox_regression n hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "cox_regression",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "dusuk",
+   "psi": 0.4,
+   "k": 1,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "cox_regression n hipotez=esdegerlik",
+  "p": {
+   "type": "cox_regression",
+   "goal": "n",
+   "alpha": 0.05,
+   "power": 0.8,
+   "hipotez": "esdegerlik",
+   "psi": 0.4,
+   "k": 1,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "cox_regression n tek yönlü",
+  "p": {
+   "type": "cox_regression",
+   "goal": "n",
+   "es": 0.7,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "psi": 0.4,
+   "k": 1
+  }
+ },
+ {
+  "ad": "cox_regression power",
+  "p": {
+   "type": "cox_regression",
+   "goal": "power",
+   "es": 0.7,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "psi": 0.4,
+   "k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "cox_regression power hipotez=ustunluk",
+  "p": {
+   "type": "cox_regression",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "ustunluk",
+   "yuksek_iyi": "dusuk",
+   "psi": 0.4,
+   "k": 1,
+   "n": 50,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "cox_regression power hipotez=esit_olmayan_ustunluk",
+  "p": {
+   "type": "cox_regression",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esit_olmayan_ustunluk",
+   "yuksek_iyi": "dusuk",
+   "psi": 0.4,
+   "k": 1,
+   "n": 50,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "cox_regression power hipotez=esdegerlik",
+  "p": {
+   "type": "cox_regression",
+   "goal": "power",
+   "alpha": 0.05,
+   "hipotez": "esdegerlik",
+   "psi": 0.4,
+   "k": 1,
+   "n": 50,
+   "hr_beklenen": 1,
+   "marj": 1.3
+  }
+ },
+ {
+  "ad": "cox_regression power tek yönlü",
+  "p": {
+   "type": "cox_regression",
+   "goal": "power",
+   "es": 0.7,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "psi": 0.4,
+   "k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "cox_regression uzlasmaci",
+  "p": {
+   "type": "cox_regression",
+   "goal": "uzlasmaci",
+   "es": 0.7,
+   "q": 1,
+   "alt": "two.sided",
+   "hipotez": "esitlik",
+   "psi": 0.4,
+   "k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "cox_regression uzlasmaci tek yönlü",
+  "p": {
+   "type": "cox_regression",
+   "goal": "uzlasmaci",
+   "es": 0.7,
+   "q": 1,
+   "alt": "one.sided",
+   "hipotez": "esitlik",
+   "psi": 0.4,
+   "k": 1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "pm_dev_binary n",
+  "p": {
+   "type": "pm_dev_binary",
+   "goal": "n",
+   "pm_yontem": "riley",
+   "pm_param": 10,
+   "pm_prev": 0.15,
+   "pm_r2_turu": "cstat",
+   "pm_r2": 0.8
+  }
+ },
+ {
+  "ad": "pm_dev_binary n pm_yontem=peduzzi",
+  "p": {
+   "type": "pm_dev_binary",
+   "goal": "n",
+   "pm_yontem": "peduzzi",
+   "pm_param": 10,
+   "pm_prev": 0.15
+  }
+ },
+ {
+  "ad": "pm_dev_binary n pm_yontem=hepsi",
+  "p": {
+   "type": "pm_dev_binary",
+   "goal": "n",
+   "pm_yontem": "hepsi",
+   "pm_param": 10,
+   "pm_prev": 0.15,
+   "pm_r2_turu": "cstat",
+   "pm_r2": 0.8
+  }
+ },
+ {
+  "ad": "pm_dev_binary n pm_r2_turu=cs",
+  "p": {
+   "type": "pm_dev_binary",
+   "goal": "n",
+   "pm_yontem": "riley",
+   "pm_param": 10,
+   "pm_prev": 0.15,
+   "pm_r2_turu": "cs",
+   "pm_r2": 0.8
+  }
+ },
+ {
+  "ad": "pm_dev_binary n pm_r2_turu=nag",
+  "p": {
+   "type": "pm_dev_binary",
+   "goal": "n",
+   "pm_yontem": "riley",
+   "pm_param": 10,
+   "pm_prev": 0.15,
+   "pm_r2_turu": "nag",
+   "pm_r2": 0.8
+  }
+ },
+ {
+  "ad": "pm_dev_continuous n",
+  "p": {
+   "type": "pm_dev_continuous",
+   "goal": "n",
+   "pm_param": 10,
+   "pm_r2": 0.2,
+   "pm_ort": 30,
+   "pm_sd": 15
+  }
+ },
+ {
+  "ad": "pm_dev_survival n",
+  "p": {
+   "type": "pm_dev_survival",
+   "goal": "n",
+   "pm_yontem": "riley",
+   "pm_param": 10,
+   "pm_oran": 0.065,
+   "pm_zaman": 2,
+   "pm_takip": 2,
+   "pm_r2_turu": "cstat",
+   "pm_r2": 0.7
+  }
+ },
+ {
+  "ad": "pm_dev_survival n pm_yontem=peduzzi",
+  "p": {
+   "type": "pm_dev_survival",
+   "goal": "n",
+   "pm_yontem": "peduzzi",
+   "pm_param": 10,
+   "pm_oran": 0.065,
+   "pm_takip": 2
+  }
+ },
+ {
+  "ad": "pm_dev_survival n pm_yontem=hepsi",
+  "p": {
+   "type": "pm_dev_survival",
+   "goal": "n",
+   "pm_yontem": "hepsi",
+   "pm_param": 10,
+   "pm_oran": 0.065,
+   "pm_zaman": 2,
+   "pm_takip": 2,
+   "pm_r2_turu": "cstat",
+   "pm_r2": 0.7
+  }
+ },
+ {
+  "ad": "pm_dev_survival n pm_r2_turu=cs",
+  "p": {
+   "type": "pm_dev_survival",
+   "goal": "n",
+   "pm_yontem": "riley",
+   "pm_param": 10,
+   "pm_oran": 0.065,
+   "pm_zaman": 2,
+   "pm_takip": 2,
+   "pm_r2_turu": "cs",
+   "pm_r2": 0.7
+  }
+ },
+ {
+  "ad": "pm_dev_survival n pm_r2_turu=nag",
+  "p": {
+   "type": "pm_dev_survival",
+   "goal": "n",
+   "pm_yontem": "riley",
+   "pm_param": 10,
+   "pm_oran": 0.065,
+   "pm_zaman": 2,
+   "pm_takip": 2,
+   "pm_r2_turu": "nag",
+   "pm_r2": 0.7
+  }
+ },
+ {
+  "ad": "pm_val_binary n",
+  "p": {
+   "type": "pm_val_binary",
+   "goal": "n",
+   "pm_yontem": "riley",
+   "pm_prev": 0.2,
+   "pm_cstat": 0.75,
+   "pm_oe_g": 0.2,
+   "pm_egim_g": 0.2,
+   "pm_c_g": 0.1,
+   "pm_esik": 0.2,
+   "pm_esik_g": 0.1,
+   "pm_nb_g": 0.2
+  }
+ },
+ {
+  "ad": "pm_val_binary n pm_yontem=vergouwe",
+  "p": {
+   "type": "pm_val_binary",
+   "goal": "n",
+   "pm_yontem": "vergouwe",
+   "pm_prev": 0.2
+  }
+ },
+ {
+  "ad": "pm_val_binary n pm_yontem=collins",
+  "p": {
+   "type": "pm_val_binary",
+   "goal": "n",
+   "pm_yontem": "collins",
+   "pm_prev": 0.2
+  }
+ },
+ {
+  "ad": "pm_val_binary n pm_yontem=hepsi",
+  "p": {
+   "type": "pm_val_binary",
+   "goal": "n",
+   "pm_yontem": "hepsi",
+   "pm_prev": 0.2,
+   "pm_cstat": 0.75,
+   "pm_oe_g": 0.2,
+   "pm_egim_g": 0.2,
+   "pm_c_g": 0.1,
+   "pm_esik": 0.2,
+   "pm_esik_g": 0.1,
+   "pm_nb_g": 0.2
+  }
+ },
+ {
+  "ad": "pm_val_continuous n",
+  "p": {
+   "type": "pm_val_continuous",
+   "goal": "n",
+   "pm_r2": 0.3,
+   "pm_sd": 10,
+   "pm_r2_g": 0.1,
+   "pm_citl_g": 2,
+   "pm_egim_g": 0.2
+  }
+ }
+]

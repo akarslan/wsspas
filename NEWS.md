@@ -1,0 +1,14 @@
+# wsspas 0.1.0
+
+* First version of the package: the calculation engine of the WSSPAS web
+  application (version 4.x) as an R package. All calculations of the
+  application, including the effect size calculators, come from the package.
+* English interface: one `ss_` function for each of 37 tests, plus
+  `power_curve()`, `dist_data()`, `sensitivity_analysis()`, `mcc_adjust()`,
+  `budget()`, and `print()` and `plot()` methods.
+* `compromise_power()`: compromise power analysis (Erdfelder, 1984). For a
+  fixed sample size, finds alpha, beta, power and the critical value with
+  beta / alpha = q. Equality hypothesis only.
+* Licensed under GPL-3.
+* English error messages that name the argument to fix (for example
+  "Give the effect size 'd'." or "'hr' must not be 1 (its value under H0).").

@@ -1,0 +1,15 @@
+# İngilizce dışa açık arayüz (R/arayuz.R). İç fonksiyonlar Türkçe adlarıyla ad alanında kalır,
+# web API onları wsspas::: ile çağırır.
+import(stats)
+export(ss_one_mean, ss_paired_means, ss_two_means, ss_mann_whitney, ss_wilcoxon_signed_rank,
+       ss_anova_oneway, ss_anova_rm, ss_ancova, ss_anova_factorial, ss_manova,
+       ss_one_prop, ss_two_props, ss_chisq, ss_mcnemar, ss_k_props, ss_cochran_q,
+       ss_auc, ss_two_aucs, ss_sensitivity, ss_specificity,
+       ss_two_cors, ss_two_dep_cors, ss_point_biserial, ss_one_cor,
+       ss_linreg, ss_linreg_r2change, ss_logistic, ss_poisson, ss_ordinal, ss_negbin,
+       ss_logrank, ss_cox,
+       ss_pred_dev_binary, ss_pred_dev_continuous, ss_pred_dev_survival,
+       ss_pred_val_binary, ss_pred_val_continuous,
+       power_curve, dist_data, sensitivity_analysis, mcc_adjust, budget, compromise_power)
+S3method(print, wsspas)
+S3method(plot, wsspas)

@@ -1,0 +1,5540 @@
+{
+  "one_sample_t_test_n80": {
+    "girdi": {
+      "type": "one_sample_t_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_sample_t_test",
+        "goal": "n",
+        "n": 34,
+        "guc": 0.808,
+        "n_toplam": 34
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [279, 191, 128, 101],
+          [171, 117, 78, 62],
+          [117, 79, 53, 42],
+          [85, 58, 39, 31],
+          [74, 51, 34, 27],
+          [65, 45, 30, 23],
+          [52, 36, 24, 19],
+          [43, 29, 20, 15],
+          [36, 25, 16, 13]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "one_sample_t_test_n90": {
+    "girdi": {
+      "type": "one_sample_t_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_sample_t_test",
+        "goal": "n",
+        "n": 44,
+        "guc": 0.9,
+        "n_toplam": 44
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [340, 242, 171, 139],
+          [208, 148, 104, 85],
+          [141, 100, 71, 57],
+          [103, 73, 51, 42],
+          [90, 63, 44, 36],
+          [79, 56, 39, 32],
+          [63, 44, 31, 25],
+          [51, 36, 25, 21],
+          [43, 30, 21, 17]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "one_sample_t_test_guc": {
+    "girdi": {
+      "type": "one_sample_t_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_sample_t_test",
+        "goal": "power",
+        "guc": 0.934,
+        "n_toplam": 50,
+        "es_min": 0.4042,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [5.3, 19.3, 41, 54],
+          [12.7, 35.2, 60.6, 72.5],
+          [25.3, 54.3, 77.7, 86.3],
+          [42.6, 72.4, 89.6, 94.4],
+          [52, 79.9, 93.4, 96.7],
+          [61.4, 86.1, 96, 98.2],
+          [77.8, 94.2, 98.8, 99.5],
+          [89.3, 98, 99.7, 99.9],
+          [95.7, 99.5, 99.9, 100]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "one_sample_t_test_n80_tek": {
+    "girdi": {
+      "type": "one_sample_t_test",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_sample_t_test",
+        "goal": "n",
+        "n": 27,
+        "guc": 0.812,
+        "n_toplam": 27
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [253, 164, 101, 73],
+          [155, 100, 62, 45],
+          [105, 68, 42, 31],
+          [77, 50, 31, 22],
+          [67, 43, 27, 19],
+          [59, 38, 23, 17],
+          [47, 30, 19, 14],
+          [39, 25, 15, 11],
+          [33, 21, 13, 9]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "num_independent_t_test_n80": {
+    "girdi": {
+      "type": "num_independent_t_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "tahsis": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "num_independent_t_test",
+        "goal": "n",
+        "n": 64,
+        "guc": 0.801,
+        "n_toplam": 128
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1100, 752, 506, 398],
+          [668, 456, 306, 242],
+          [448, 306, 206, 162],
+          [324, 222, 148, 118],
+          [280, 192, 128, 102],
+          [244, 168, 112, 88],
+          [192, 132, 88, 70],
+          [154, 106, 72, 56],
+          [128, 88, 58, 46]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "num_independent_t_test_n90": {
+    "girdi": {
+      "type": "num_independent_t_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "tahsis": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "num_independent_t_test",
+        "goal": "n",
+        "n": 86,
+        "guc": 0.903,
+        "n_toplam": 172
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1344, 956, 676, 550],
+          [816, 580, 410, 334],
+          [548, 390, 276, 224],
+          [394, 280, 198, 162],
+          [340, 242, 172, 140],
+          [298, 212, 150, 122],
+          [234, 166, 116, 96],
+          [188, 134, 94, 76],
+          [156, 110, 78, 64]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "num_independent_t_test_guc": {
+    "girdi": {
+      "type": "num_independent_t_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "tahsis": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "num_independent_t_test",
+        "goal": "power",
+        "guc": 0.697,
+        "n_toplam": 100,
+        "es_min": 0.5659,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1.9, 8.9, 23.6, 34.5],
+          [4.2, 16, 35.6, 48.1],
+          [8.4, 26, 49.4, 62],
+          [15.1, 38.5, 63.3, 74.6],
+          [19.5, 45.3, 69.7, 79.9],
+          [24.6, 52.3, 75.6, 84.5],
+          [36.7, 65.8, 85.2, 91.5],
+          [50.4, 77.6, 91.9, 95.8],
+          [63.9, 86.7, 96, 98.1]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "num_independent_t_test_n80_tek": {
+    "girdi": {
+      "type": "num_independent_t_test",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "tahsis": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "num_independent_t_test",
+        "goal": "n",
+        "n": 51,
+        "guc": 0.806,
+        "n_toplam": 102
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [996, 646, 398, 290],
+          [604, 392, 242, 176],
+          [406, 264, 162, 118],
+          [292, 190, 118, 86],
+          [254, 164, 102, 74],
+          [222, 144, 88, 64],
+          [174, 112, 70, 50],
+          [140, 90, 56, 42],
+          [116, 76, 46, 34]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "MWW_test_n80": {
+    "girdi": {
+      "type": "MWW_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "dist": "Normal",
+      "tahsis": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "MWW_test",
+        "goal": "n",
+        "n": 67,
+        "guc": 0.801,
+        "n_toplam": 134
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1152, 788, 530, 416],
+          [700, 478, 322, 254],
+          [470, 322, 216, 170],
+          [338, 232, 156, 122],
+          [292, 200, 134, 106],
+          [256, 174, 118, 92],
+          [200, 138, 92, 72],
+          [162, 110, 74, 58],
+          [134, 92, 62, 48]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "MWW_test_n90": {
+    "girdi": {
+      "type": "MWW_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "dist": "Normal",
+      "tahsis": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "MWW_test",
+        "goal": "n",
+        "n": 90,
+        "guc": 0.903,
+        "n_toplam": 180
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1408, 1002, 708, 576],
+          [854, 608, 430, 350],
+          [574, 408, 288, 234],
+          [412, 294, 208, 168],
+          [356, 254, 180, 146],
+          [312, 222, 156, 128],
+          [244, 174, 122, 100],
+          [196, 140, 98, 80],
+          [162, 116, 82, 66]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "MWW_test_guc": {
+    "girdi": {
+      "type": "MWW_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "dist": "Normal",
+      "tahsis": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "MWW_test",
+        "goal": "power",
+        "guc": 0.676,
+        "n_toplam": 100,
+        "es_min": 0.5794,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1.8, 8.5, 22.7, 33.5],
+          [3.9, 15.1, 34.3, 46.6],
+          [7.7, 24.5, 47.6, 60.3],
+          [13.9, 36.4, 61.2, 72.8],
+          [17.9, 43, 67.6, 78.2],
+          [22.7, 49.8, 73.6, 83],
+          [34.1, 63.2, 83.5, 90.3],
+          [47.2, 75.2, 90.7, 95],
+          [60.6, 84.7, 95.2, 97.7]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "MWW_test_n80_tek": {
+    "girdi": {
+      "type": "MWW_test",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.5,
+      "dist": "Normal",
+      "tahsis": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "MWW_test",
+        "goal": "n",
+        "n": 53,
+        "guc": 0.803,
+        "n_toplam": 106
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1042, 676, 416, 304],
+          [632, 410, 254, 184],
+          [426, 276, 170, 124],
+          [306, 198, 122, 90],
+          [266, 172, 106, 78],
+          [232, 150, 92, 68],
+          [182, 118, 72, 54],
+          [146, 96, 58, 42],
+          [122, 78, 48, 36]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "num_paired_t_test_n80": {
+    "girdi": {
+      "type": "num_paired_t_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "num_paired_t_test",
+        "goal": "n",
+        "n": 34,
+        "guc": 0.808,
+        "n_toplam": 34
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [279, 191, 128, 101],
+          [171, 117, 78, 62],
+          [117, 79, 53, 42],
+          [85, 58, 39, 31],
+          [74, 51, 34, 27],
+          [65, 45, 30, 23],
+          [52, 36, 24, 19],
+          [43, 29, 20, 15],
+          [36, 25, 16, 13]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "num_paired_t_test_n90": {
+    "girdi": {
+      "type": "num_paired_t_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "num_paired_t_test",
+        "goal": "n",
+        "n": 44,
+        "guc": 0.9,
+        "n_toplam": 44
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [340, 242, 171, 139],
+          [208, 148, 104, 85],
+          [141, 100, 71, 57],
+          [103, 73, 51, 42],
+          [90, 63, 44, 36],
+          [79, 56, 39, 32],
+          [63, 44, 31, 25],
+          [51, 36, 25, 21],
+          [43, 30, 21, 17]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "num_paired_t_test_guc": {
+    "girdi": {
+      "type": "num_paired_t_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "num_paired_t_test",
+        "goal": "power",
+        "guc": 0.934,
+        "n_toplam": 50,
+        "es_min": 0.4042,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [5.3, 19.3, 41, 54],
+          [12.7, 35.2, 60.6, 72.5],
+          [25.3, 54.3, 77.7, 86.3],
+          [42.6, 72.4, 89.6, 94.4],
+          [52, 79.9, 93.4, 96.7],
+          [61.4, 86.1, 96, 98.2],
+          [77.8, 94.2, 98.8, 99.5],
+          [89.3, 98, 99.7, 99.9],
+          [95.7, 99.5, 99.9, 100]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "num_paired_t_test_n80_tek": {
+    "girdi": {
+      "type": "num_paired_t_test",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.5,
+      "hipotez": "esitlik",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "num_paired_t_test",
+        "goal": "n",
+        "n": 27,
+        "guc": 0.812,
+        "n_toplam": 27
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [253, 164, 101, 73],
+          [155, 100, 62, 45],
+          [105, 68, 42, 31],
+          [77, 50, 31, 22],
+          [67, 43, 27, 19],
+          [59, 38, 23, 17],
+          [47, 30, 19, 14],
+          [39, 25, 15, 11],
+          [33, 21, 13, 9]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "wilcoxon_sr_n80": {
+    "girdi": {
+      "type": "wilcoxon_sr",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "dist": "Normal",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "wilcoxon_sr",
+        "goal": "n",
+        "n": 36,
+        "guc": 0.811,
+        "n_toplam": 36
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [293, 200, 134, 106],
+          [180, 123, 82, 65],
+          [123, 84, 56, 44],
+          [90, 61, 41, 32],
+          [79, 54, 36, 28],
+          [70, 47, 31, 25],
+          [56, 38, 25, 20],
+          [47, 31, 21, 16],
+          [40, 27, 18, 14]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "wilcoxon_sr_n90": {
+    "girdi": {
+      "type": "wilcoxon_sr",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "dist": "Normal",
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "wilcoxon_sr",
+        "goal": "n",
+        "n": 46,
+        "guc": 0.905,
+        "n_toplam": 46
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [356, 253, 178, 144],
+          [218, 154, 108, 88],
+          [148, 104, 73, 59],
+          [108, 76, 53, 43],
+          [94, 66, 46, 37],
+          [83, 58, 40, 32],
+          [66, 46, 32, 25],
+          [54, 38, 26, 21],
+          [46, 32, 22, 17]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "wilcoxon_sr_guc": {
+    "girdi": {
+      "type": "wilcoxon_sr",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "dist": "Normal",
+      "goal": "power",
+      "n": 30
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "wilcoxon_sr",
+        "goal": "power",
+        "guc": 0.723,
+        "n_toplam": 30,
+        "es_min": 0.545,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1.8, 9, 24.4, 35.9],
+          [3.7, 15.7, 36.7, 50.1],
+          [7, 25.1, 50.9, 64.7],
+          [12, 37, 65.4, 77.9],
+          [15.3, 43.8, 72.3, 83.5],
+          [19.2, 50.8, 78.5, 88.1],
+          [28.7, 65.1, 88.6, 94.8],
+          [40.4, 78.1, 95.1, 98.2],
+          [53.7, 88.4, 98.4, 99.6]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "wilcoxon_sr_n80_tek": {
+    "girdi": {
+      "type": "wilcoxon_sr",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.5,
+      "dist": "Normal",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "wilcoxon_sr",
+        "goal": "n",
+        "n": 28,
+        "guc": 0.808,
+        "n_toplam": 28
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [265, 172, 106, 77],
+          [163, 105, 65, 47],
+          [111, 72, 44, 32],
+          [82, 53, 32, 23],
+          [71, 46, 28, 20],
+          [63, 40, 25, 18],
+          [51, 32, 20, 14],
+          [42, 27, 16, 12],
+          [36, 23, 14, 10]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "independent_one_way_anova_n80": {
+    "girdi": {
+      "type": "independent_one_way_anova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "groups": 3,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "independent_one_way_anova",
+        "goal": "n",
+        "n": 53,
+        "guc": 0.805,
+        "n_toplam": 159
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1266, 894, 621, 498],
+          [771, 543, 378, 303],
+          [519, 366, 255, 204],
+          [372, 264, 183, 147],
+          [324, 228, 159, 126],
+          [282, 201, 138, 111],
+          [222, 156, 108, 87],
+          [180, 126, 87, 72],
+          [147, 105, 72, 60]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "independent_one_way_anova_n90": {
+    "girdi": {
+      "type": "independent_one_way_anova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "groups": 3,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "independent_one_way_anova",
+        "goal": "n",
+        "n": 69,
+        "guc": 0.902,
+        "n_toplam": 207
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1533, 1122, 813, 672],
+          [930, 681, 495, 408],
+          [627, 459, 333, 276],
+          [450, 330, 240, 198],
+          [390, 285, 207, 171],
+          [339, 249, 180, 150],
+          [267, 195, 141, 117],
+          [216, 159, 114, 96],
+          [177, 129, 96, 78]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "independent_one_way_anova_guc": {
+    "girdi": {
+      "type": "independent_one_way_anova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "groups": 3,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "independent_one_way_anova",
+        "goal": "power",
+        "guc": 0.78,
+        "n_toplam": 150,
+        "es_min": 0.2561,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [2.2, 9.9, 25.4, 36.9],
+          [5.4, 18.8, 39.7, 52.5],
+          [11.6, 31.7, 55.8, 68.1],
+          [21.7, 47.6, 71.3, 81.1],
+          [28.3, 55.9, 78, 86.3],
+          [35.7, 64, 83.7, 90.4],
+          [52.1, 78.2, 91.9, 95.8],
+          [68.1, 88.5, 96.6, 98.4],
+          [81.4, 94.8, 98.8, 99.5]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "repeated_anova_n80": {
+    "girdi": {
+      "type": "repeated_anova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "effect_type": "wthn_effect",
+      "groups": 2,
+      "olcum_sayisi": 3,
+      "cor_meas": 0.5,
+      "epsilon": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "repeated_anova",
+        "goal": "n",
+        "n": 14,
+        "guc": 0.812,
+        "n_toplam": 28
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [214, 152, 106, 84],
+          [132, 92, 64, 52],
+          [90, 64, 44, 36],
+          [66, 46, 32, 26],
+          [56, 40, 28, 22],
+          [50, 36, 24, 20],
+          [40, 28, 20, 16],
+          [34, 24, 16, 14],
+          [28, 20, 14, 12]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "repeated_anova_n90": {
+    "girdi": {
+      "type": "repeated_anova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "effect_type": "wthn_effect",
+      "groups": 2,
+      "olcum_sayisi": 3,
+      "cor_meas": 0.5,
+      "epsilon": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "repeated_anova",
+        "goal": "n",
+        "n": 18,
+        "guc": 0.906,
+        "n_toplam": 36
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [258, 190, 138, 114],
+          [158, 116, 84, 70],
+          [108, 78, 58, 48],
+          [78, 58, 42, 34],
+          [68, 50, 36, 30],
+          [60, 44, 32, 26],
+          [48, 34, 26, 22],
+          [40, 28, 20, 18],
+          [32, 24, 18, 14]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "repeated_anova_guc": {
+    "girdi": {
+      "type": "repeated_anova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "effect_type": "wthn_effect",
+      "groups": 2,
+      "olcum_sayisi": 3,
+      "cor_meas": 0.5,
+      "epsilon": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "repeated_anova",
+        "goal": "power",
+        "guc": 1,
+        "n_toplam": 100,
+        "es_min": 0.1277,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [28.9, 56.3, 78.2, 86.4],
+          [61.2, 84.2, 94.8, 97.4],
+          [87.1, 96.8, 99.3, 99.7],
+          [97.6, 99.7, 100, 100],
+          [99.2, 99.9, 100, 100],
+          [99.8, 100, 100, 100],
+          [100, 100, 100, 100],
+          [100, 100, 100, 100],
+          [100, 100, 100, 100]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "ancova_n80": {
+    "girdi": {
+      "type": "ancova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "groups": 3,
+      "cov_sayisi": 1,
+      "cov_r2": 0.25,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ancova",
+        "goal": "n",
+        "n": 40,
+        "guc": 0.805,
+        "n_toplam": 120,
+        "es_duzeltilmis": 0.289
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [951, 672, 468, 375],
+          [579, 408, 285, 228],
+          [390, 276, 192, 153],
+          [282, 198, 138, 111],
+          [243, 174, 120, 96],
+          [213, 150, 105, 84],
+          [168, 120, 84, 66],
+          [138, 96, 66, 54],
+          [114, 81, 57, 45]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "ancova_n90": {
+    "girdi": {
+      "type": "ancova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "groups": 3,
+      "cov_sayisi": 1,
+      "cov_r2": 0.25,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ancova",
+        "goal": "n",
+        "n": 52,
+        "guc": 0.902,
+        "n_toplam": 156,
+        "es_duzeltilmis": 0.289
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1152, 843, 612, 507],
+          [699, 513, 372, 309],
+          [471, 345, 252, 207],
+          [339, 249, 180, 150],
+          [294, 216, 156, 129],
+          [258, 189, 138, 114],
+          [201, 147, 108, 90],
+          [165, 120, 87, 72],
+          [135, 99, 72, 60]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "ancova_guc": {
+    "girdi": {
+      "type": "ancova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "groups": 3,
+      "cov_sayisi": 1,
+      "cov_r2": 0.25,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ancova",
+        "goal": "power",
+        "guc": 0.89,
+        "n_toplam": 150,
+        "es_min": 0.2218,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8,
+        "es_duzeltilmis": 0.289
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [3.6, 14.2, 32.7, 45.2],
+          [9.3, 27.4, 50.9, 63.5],
+          [19.9, 45.1, 69.1, 79.4],
+          [35.8, 64, 83.7, 90.4],
+          [45.1, 72.6, 89, 93.9],
+          [54.7, 80.1, 92.9, 96.3],
+          [72.7, 90.9, 97.5, 98.9],
+          [86.2, 96.6, 99.3, 99.7],
+          [94.2, 99, 99.8, 99.9]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "factorial_anova_n80": {
+    "girdi": {
+      "type": "factorial_anova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "faktor_sayisi": 2,
+      "a_duzey": 2,
+      "b_duzey": 3,
+      "faktor_etki": "A",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "factorial_anova",
+        "goal": "n",
+        "n": 22,
+        "guc": 0.813,
+        "n_toplam": 132
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1104, 756, 510, 402],
+          [672, 456, 306, 246],
+          [450, 312, 210, 162],
+          [324, 222, 150, 120],
+          [282, 192, 132, 102],
+          [246, 168, 114, 90],
+          [192, 132, 90, 72],
+          [156, 108, 72, 60],
+          [132, 90, 60, 48]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "factorial_anova_n90": {
+    "girdi": {
+      "type": "factorial_anova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "faktor_sayisi": 2,
+      "a_duzey": 2,
+      "b_duzey": 3,
+      "faktor_etki": "A",
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "factorial_anova",
+        "goal": "n",
+        "n": 29,
+        "guc": 0.906,
+        "n_toplam": 174
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1344, 960, 678, 552],
+          [816, 582, 414, 336],
+          [552, 390, 276, 228],
+          [396, 282, 198, 162],
+          [342, 246, 174, 144],
+          [300, 216, 150, 126],
+          [234, 168, 120, 96],
+          [192, 138, 96, 78],
+          [156, 114, 78, 66]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "factorial_anova_guc": {
+    "girdi": {
+      "type": "factorial_anova",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.25,
+      "faktor_sayisi": 2,
+      "a_duzey": 2,
+      "b_duzey": 3,
+      "faktor_etki": "A",
+      "goal": "power",
+      "n": 20
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "factorial_anova",
+        "goal": "power",
+        "guc": 0.775,
+        "n_toplam": 120,
+        "es_min": 0.258,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.125, 0.1607, 0.1964, 0.2321, 0.25, 0.2679, 0.3036, 0.3393, 0.375],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [2.5, 11, 27.4, 39],
+          [5.8, 20, 41.5, 54.2],
+          [11.7, 32.4, 56.9, 68.9],
+          [21, 47.2, 71.3, 81.1],
+          [26.9, 54.9, 77.5, 85.9],
+          [33.5, 62.4, 82.9, 89.8],
+          [48.3, 75.8, 90.9, 95.2],
+          [63.2, 86.1, 95.8, 98],
+          [76.4, 92.9, 98.3, 99.3]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "manova_one_way_n80": {
+    "girdi": {
+      "type": "manova_one_way",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.15,
+      "groups": 2,
+      "manova_p": 2,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "manova_one_way",
+        "goal": "n",
+        "n": 71,
+        "guc": 0.805,
+        "n_toplam": 71,
+        "n_each": 36
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [273, 193, 135, 109],
+          [214, 152, 106, 86],
+          [177, 126, 88, 71],
+          [151, 108, 76, 61],
+          [141, 101, 71, 57],
+          [133, 94, 66, 54],
+          [118, 84, 59, 48],
+          [107, 76, 54, 44],
+          [98, 70, 49, 40]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "manova_one_way_n90": {
+    "girdi": {
+      "type": "manova_one_way",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.15,
+      "groups": 2,
+      "manova_p": 2,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "manova_one_way",
+        "goal": "n",
+        "n": 91,
+        "guc": 0.902,
+        "n_toplam": 91,
+        "n_each": 46
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [328, 240, 175, 145],
+          [257, 189, 138, 114],
+          [212, 156, 114, 94],
+          [181, 133, 97, 81],
+          [169, 124, 91, 76],
+          [159, 116, 85, 71],
+          [141, 104, 76, 63],
+          [127, 94, 69, 57],
+          [116, 85, 63, 52]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "manova_one_way_guc": {
+    "girdi": {
+      "type": "manova_one_way",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.15,
+      "groups": 2,
+      "manova_p": 2,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "manova_one_way",
+        "goal": "power",
+        "guc": 0.629,
+        "n_toplam": 50,
+        "es_min": 0.2187,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [3.8, 15.2, 35.1, 48],
+          [6, 21.1, 43.8, 57.1],
+          [8.8, 27.5, 52, 65],
+          [12.1, 34, 59.5, 71.7],
+          [13.9, 37.3, 62.9, 74.7],
+          [15.9, 40.6, 66.1, 77.3],
+          [20, 47, 71.9, 82],
+          [24.5, 53.2, 76.9, 85.8],
+          [29.2, 58.9, 81.2, 88.9]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "one_sample_proportion_test_n80": {
+    "girdi": {
+      "type": "one_sample_proportion_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "hipotez": "esitlik",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_sample_proportion_test",
+        "goal": "n",
+        "n": 88,
+        "guc": 0.804,
+        "n_toplam": 88
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [759, 520, 349, 275],
+          [459, 314, 211, 167],
+          [308, 211, 142, 112],
+          [220, 151, 102, 80],
+          [190, 130, 88, 69],
+          [166, 114, 76, 60],
+          [129, 89, 60, 47],
+          [104, 71, 48, 38],
+          [85, 58, 39, 31]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "one_sample_proportion_test_n90": {
+    "girdi": {
+      "type": "one_sample_proportion_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "hipotez": "esitlik",
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_sample_proportion_test",
+        "goal": "n",
+        "n": 117,
+        "guc": 0.901,
+        "n_toplam": 117
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [930, 662, 467, 381],
+          [562, 400, 283, 231],
+          [377, 268, 190, 155],
+          [270, 192, 136, 111],
+          [233, 166, 117, 96],
+          [203, 145, 102, 83],
+          [158, 113, 80, 65],
+          [127, 90, 64, 52],
+          [104, 74, 52, 43]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "one_sample_proportion_test_guc": {
+    "girdi": {
+      "type": "one_sample_proportion_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "hipotez": "esitlik",
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_sample_proportion_test",
+        "goal": "power",
+        "guc": 0.564,
+        "n_toplam": 50,
+        "es_min": 0.3963,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1.3, 6.5, 18.6, 28.3],
+          [2.7, 11.3, 27.6, 39.1],
+          [5.2, 18.2, 38.5, 50.9],
+          [9.3, 27.2, 50.4, 62.8],
+          [12.1, 32.5, 56.4, 68.3],
+          [15.4, 38.1, 62.3, 73.5],
+          [23.7, 50, 73.1, 82.4],
+          [34, 61.9, 82.1, 89.1],
+          [45.7, 72.8, 88.9, 93.8]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "one_sample_proportion_test_n80_tek": {
+    "girdi": {
+      "type": "one_sample_proportion_test",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.3,
+      "hipotez": "esitlik",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_sample_proportion_test",
+        "goal": "n",
+        "n": 69,
+        "guc": 0.802,
+        "n_toplam": 69
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [688, 447, 275, 201],
+          [416, 270, 167, 122],
+          [279, 181, 112, 82],
+          [200, 130, 80, 59],
+          [172, 112, 69, 51],
+          [150, 98, 60, 44],
+          [117, 76, 47, 34],
+          [94, 61, 38, 28],
+          [77, 50, 31, 23]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "two_sample_independent_proportion_test_n80": {
+    "girdi": {
+      "type": "two_sample_independent_proportion_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "hipotez": "esitlik",
+      "tahsis": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "two_sample_independent_proportion_test",
+        "goal": "n",
+        "n": 175,
+        "guc": 0.801,
+        "n_toplam": 350
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [3036, 2078, 1396, 1100],
+          [1836, 1256, 844, 666],
+          [1230, 842, 566, 446],
+          [880, 602, 406, 320],
+          [760, 520, 350, 276],
+          [662, 454, 304, 240],
+          [516, 354, 238, 188],
+          [414, 282, 190, 150],
+          [338, 232, 156, 124]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "two_sample_independent_proportion_test_n90": {
+    "girdi": {
+      "type": "two_sample_independent_proportion_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "hipotez": "esitlik",
+      "tahsis": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "two_sample_independent_proportion_test",
+        "goal": "n",
+        "n": 234,
+        "guc": 0.901,
+        "n_toplam": 468
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [3718, 2646, 1868, 1524],
+          [2248, 1600, 1130, 922],
+          [1506, 1072, 758, 618],
+          [1078, 768, 542, 442],
+          [930, 662, 468, 382],
+          [810, 578, 408, 332],
+          [632, 450, 318, 260],
+          [506, 360, 254, 208],
+          [414, 294, 208, 170]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "two_sample_independent_proportion_test_guc": {
+    "girdi": {
+      "type": "two_sample_independent_proportion_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "hipotez": "esitlik",
+      "tahsis": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "two_sample_independent_proportion_test",
+        "goal": "power",
+        "guc": 0.323,
+        "n_toplam": 100,
+        "es_min": 0.5604,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [0.6, 3.4, 11.7, 19.4],
+          [1, 5.4, 16.1, 25.3],
+          [1.7, 8.1, 21.8, 32.3],
+          [2.9, 11.8, 28.6, 40.2],
+          [3.7, 14.1, 32.3, 44.3],
+          [4.6, 16.6, 36.2, 48.5],
+          [7.1, 22.5, 44.5, 57],
+          [10.5, 29.4, 53, 65.2],
+          [14.9, 37.2, 61.4, 72.8]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "two_sample_independent_proportion_test_n80_tek": {
+    "girdi": {
+      "type": "two_sample_independent_proportion_test",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.3,
+      "hipotez": "esitlik",
+      "tahsis": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "two_sample_independent_proportion_test",
+        "goal": "n",
+        "n": 138,
+        "guc": 0.802,
+        "n_toplam": 276
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [2750, 1786, 1100, 802],
+          [1662, 1080, 666, 486],
+          [1114, 724, 446, 326],
+          [798, 518, 320, 234],
+          [688, 448, 276, 202],
+          [600, 390, 240, 176],
+          [466, 304, 188, 136],
+          [374, 244, 150, 110],
+          [306, 200, 124, 90]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "contingency_table_2xn_n80": {
+    "girdi": {
+      "type": "contingency_table_2xn",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "df": 2,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "contingency_table_2xn",
+        "goal": "n",
+        "n": 108,
+        "guc": 0.804,
+        "n_toplam": 108
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [874, 617, 429, 343],
+          [529, 374, 259, 208],
+          [354, 250, 174, 139],
+          [254, 179, 125, 100],
+          [219, 155, 108, 86],
+          [191, 135, 94, 75],
+          [149, 105, 73, 59],
+          [119, 84, 59, 47],
+          [98, 69, 48, 39]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "contingency_table_2xn_n90": {
+    "girdi": {
+      "type": "contingency_table_2xn",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "df": 2,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "contingency_table_2xn",
+        "goal": "n",
+        "n": 141,
+        "guc": 0.901,
+        "n_toplam": 141
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1059, 775, 563, 465],
+          [641, 469, 341, 282],
+          [429, 314, 228, 189],
+          [307, 225, 164, 135],
+          [265, 194, 141, 117],
+          [231, 169, 123, 102],
+          [180, 132, 96, 79],
+          [144, 106, 77, 64],
+          [118, 87, 63, 52]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "contingency_table_2xn_guc": {
+    "girdi": {
+      "type": "contingency_table_2xn",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "df": 2,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "contingency_table_2xn",
+        "goal": "power",
+        "guc": 0.46,
+        "n_toplam": 50,
+        "es_min": 0.439,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [0.8, 4.5, 14.4, 23.2],
+          [1.6, 7.8, 21.2, 31.8],
+          [3.2, 12.7, 30, 42],
+          [5.9, 19.6, 40.4, 53.1],
+          [7.8, 23.8, 46, 58.7],
+          [10.2, 28.5, 51.8, 64.1],
+          [16.4, 39.1, 63.1, 74.2],
+          [24.7, 50.7, 73.4, 82.6],
+          [34.9, 62.2, 82, 89.1]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "mcnemar_test_n80": {
+    "girdi": {
+      "type": "mcnemar_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "hipotez": "esitlik",
+      "p10": 0.25,
+      "p01": 0.1,
+      "es": 0.15,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "mcnemar_test",
+        "goal": "n",
+        "n": 120,
+        "guc": 0.801,
+        "n_toplam": 120,
+        "es": 0.15
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1059, 724, 487, 383],
+          [640, 437, 294, 231],
+          [427, 292, 196, 154],
+          [305, 208, 140, 110],
+          [263, 179, 120, 95],
+          [228, 156, 104, 82],
+          [177, 121, 81, 64],
+          [141, 96, 64, 51],
+          [115, 78, 52, 41]
+        ],
+        "temel_satir": 5,
+        "birim": "n",
+        "satir": "mcnemar",
+        "p10": [0.2125, 0.2232, 0.2339, 0.2446, 0.25, 0.2553, 0.266, 0.2768, 0.2875],
+        "p01": [0.1375, 0.1268, 0.116, 0.1053, 0.1, 0.0946, 0.0839, 0.0732, 0.0625]
+      }
+    }
+  },
+  "mcnemar_test_n90": {
+    "girdi": {
+      "type": "mcnemar_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "hipotez": "esitlik",
+      "p10": 0.25,
+      "p01": 0.1,
+      "es": 0.15,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "mcnemar_test",
+        "goal": "n",
+        "n": 160,
+        "guc": 0.901,
+        "n_toplam": 160,
+        "es": 0.15
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1295, 921, 650, 530],
+          [782, 556, 392, 319],
+          [521, 370, 261, 212],
+          [372, 264, 186, 151],
+          [320, 227, 160, 130],
+          [278, 197, 139, 113],
+          [215, 153, 107, 87],
+          [171, 121, 85, 69],
+          [139, 98, 69, 56]
+        ],
+        "temel_satir": 5,
+        "birim": "n",
+        "satir": "mcnemar",
+        "p10": [0.2125, 0.2232, 0.2339, 0.2446, 0.25, 0.2553, 0.266, 0.2768, 0.2875],
+        "p01": [0.1375, 0.1268, 0.116, 0.1053, 0.1, 0.0946, 0.0839, 0.0732, 0.0625]
+      }
+    }
+  },
+  "mcnemar_test_guc": {
+    "girdi": {
+      "type": "mcnemar_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "hipotez": "esitlik",
+      "p10": 0.25,
+      "p01": 0.1,
+      "es": 0.15,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "mcnemar_test",
+        "goal": "power",
+        "guc": 0.431,
+        "n_toplam": 50,
+        "es": 0.15
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [0.8, 4.5, 14.4, 23],
+          [1.5, 7.5, 20.7, 31.1],
+          [2.7, 11.7, 28.7, 40.6],
+          [4.7, 17.4, 38.1, 50.9],
+          [6.1, 20.9, 43.1, 56.1],
+          [7.7, 24.8, 48.4, 61.3],
+          [12.1, 33.7, 59, 71.2],
+          [18.1, 44, 69.3, 80],
+          [25.8, 54.9, 78.5, 87.1]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde",
+        "satir": "mcnemar",
+        "p10": [0.2125, 0.2232, 0.2339, 0.2446, 0.25, 0.2553, 0.266, 0.2768, 0.2875],
+        "p01": [0.1375, 0.1268, 0.116, 0.1053, 0.1, 0.0946, 0.0839, 0.0732, 0.0625]
+      }
+    }
+  },
+  "mcnemar_test_n80_tek": {
+    "girdi": {
+      "type": "mcnemar_test",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "hipotez": "esitlik",
+      "p10": 0.25,
+      "p01": 0.1,
+      "es": 0.15,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "mcnemar_test",
+        "goal": "n",
+        "n": 95,
+        "guc": 0.804,
+        "n_toplam": 95,
+        "es": 0.15
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [959, 622, 383, 279],
+          [579, 376, 231, 168],
+          [386, 251, 154, 112],
+          [276, 179, 110, 80],
+          [238, 154, 95, 69],
+          [207, 134, 82, 60],
+          [160, 104, 64, 46],
+          [128, 83, 51, 37],
+          [104, 67, 41, 30]
+        ],
+        "temel_satir": 5,
+        "birim": "n",
+        "satir": "mcnemar",
+        "p10": [0.2125, 0.2232, 0.2339, 0.2446, 0.25, 0.2553, 0.266, 0.2768, 0.2875],
+        "p01": [0.1375, 0.1268, 0.116, 0.1053, 0.1, 0.0946, 0.0839, 0.0732, 0.0625]
+      }
+    }
+  },
+  "multiple_independent_proportions_n80": {
+    "girdi": {
+      "type": "multiple_independent_proportions",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "groups": 3,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "multiple_independent_proportions",
+        "goal": "n",
+        "n": 18,
+        "guc": 0.804,
+        "n_toplam": 54
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [438, 309, 216, 174],
+          [267, 189, 132, 105],
+          [177, 126, 87, 72],
+          [129, 90, 63, 51],
+          [111, 78, 54, 45],
+          [96, 69, 48, 39],
+          [75, 54, 39, 30],
+          [60, 42, 30, 24],
+          [51, 36, 24, 21]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "multiple_independent_proportions_n90": {
+    "girdi": {
+      "type": "multiple_independent_proportions",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "groups": 3,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "multiple_independent_proportions",
+        "goal": "n",
+        "n": 24,
+        "guc": 0.907,
+        "n_toplam": 72
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [531, 390, 282, 234],
+          [321, 237, 171, 141],
+          [216, 159, 114, 96],
+          [156, 114, 84, 69],
+          [135, 99, 72, 60],
+          [117, 87, 63, 51],
+          [90, 66, 48, 42],
+          [72, 54, 39, 33],
+          [60, 45, 33, 27]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "multiple_independent_proportions_guc": {
+    "girdi": {
+      "type": "multiple_independent_proportions",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "groups": 3,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "multiple_independent_proportions",
+        "goal": "power",
+        "guc": 0.998,
+        "n_toplam": 150,
+        "es_min": 0.1793,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [17, 39.9, 63.8, 74.9],
+          [40.8, 67.9, 85.8, 91.7],
+          [69, 88.3, 96.4, 98.2],
+          [89, 97.3, 99.4, 99.8],
+          [94.4, 98.9, 99.8, 99.9],
+          [97.5, 99.6, 99.9, 100],
+          [99.6, 100, 100, 100],
+          [100, 100, 100, 100],
+          [100, 100, 100, 100]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "contingency_table_mxn_n80": {
+    "girdi": {
+      "type": "contingency_table_mxn",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "df": 2,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "contingency_table_mxn",
+        "goal": "n",
+        "n": 108,
+        "guc": 0.804,
+        "n_toplam": 108
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [874, 617, 429, 343],
+          [529, 374, 259, 208],
+          [354, 250, 174, 139],
+          [254, 179, 125, 100],
+          [219, 155, 108, 86],
+          [191, 135, 94, 75],
+          [149, 105, 73, 59],
+          [119, 84, 59, 47],
+          [98, 69, 48, 39]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "contingency_table_mxn_n90": {
+    "girdi": {
+      "type": "contingency_table_mxn",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "df": 2,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "contingency_table_mxn",
+        "goal": "n",
+        "n": 141,
+        "guc": 0.901,
+        "n_toplam": 141
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1059, 775, 563, 465],
+          [641, 469, 341, 282],
+          [429, 314, 228, 189],
+          [307, 225, 164, 135],
+          [265, 194, 141, 117],
+          [231, 169, 123, 102],
+          [180, 132, 96, 79],
+          [144, 106, 77, 64],
+          [118, 87, 63, 52]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "contingency_table_mxn_guc": {
+    "girdi": {
+      "type": "contingency_table_mxn",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "df": 2,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "contingency_table_mxn",
+        "goal": "power",
+        "guc": 0.46,
+        "n_toplam": 50,
+        "es_min": 0.439,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [0.8, 4.5, 14.4, 23.2],
+          [1.6, 7.8, 21.2, 31.8],
+          [3.2, 12.7, 30, 42],
+          [5.9, 19.6, 40.4, 53.1],
+          [7.8, 23.8, 46, 58.7],
+          [10.2, 28.5, 51.8, 64.1],
+          [16.4, 39.1, 63.1, 74.2],
+          [24.7, 50.7, 73.4, 82.6],
+          [34.9, 62.2, 82, 89.1]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "cochranq_n80": {
+    "girdi": {
+      "type": "cochranq",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "groups": 3,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "cochranq",
+        "goal": "n",
+        "n": 108,
+        "guc": 0.804,
+        "n_toplam": 108
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [874, 617, 429, 343],
+          [529, 374, 259, 208],
+          [354, 250, 174, 139],
+          [254, 179, 125, 100],
+          [219, 155, 108, 86],
+          [191, 135, 94, 75],
+          [149, 105, 73, 59],
+          [119, 84, 59, 47],
+          [98, 69, 48, 39]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "cochranq_n90": {
+    "girdi": {
+      "type": "cochranq",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "groups": 3,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "cochranq",
+        "goal": "n",
+        "n": 141,
+        "guc": 0.901,
+        "n_toplam": 141
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1059, 775, 563, 465],
+          [641, 469, 341, 282],
+          [429, 314, 228, 189],
+          [307, 225, 164, 135],
+          [265, 194, 141, 117],
+          [231, 169, 123, 102],
+          [180, 132, 96, 79],
+          [144, 106, 77, 64],
+          [118, 87, 63, 52]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "cochranq_guc": {
+    "girdi": {
+      "type": "cochranq",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "groups": 3,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "cochranq",
+        "goal": "power",
+        "guc": 0.46,
+        "n_toplam": 50,
+        "es_min": 0.439,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [0.8, 4.5, 14.4, 23.2],
+          [1.6, 7.8, 21.2, 31.8],
+          [3.2, 12.7, 30, 42],
+          [5.9, 19.6, 40.4, 53.1],
+          [7.8, 23.8, 46, 58.7],
+          [10.2, 28.5, 51.8, 64.1],
+          [16.4, 39.1, 63.1, 74.2],
+          [24.7, 50.7, 73.4, 82.6],
+          [34.9, 62.2, 82, 89.1]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "aucroc_n80": {
+    "girdi": {
+      "type": "aucroc",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.75,
+      "two_auc": false,
+      "auc0": 0.5,
+      "ratio": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "aucroc",
+        "goal": "n",
+        "n": 16,
+        "guc": 0.816,
+        "n_toplam": 32,
+        "n_neg": 16
+      },
+      "hassasiyet": {
+        "es": [0.375, 0.4821, 0.5893, 0.6964, 0.75, 0.8036, 0.9107, 1.0179, 1.125],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [338, 232, 156, 124],
+          [17738, 12132, 8154, 6424],
+          [688, 472, 318, 250],
+          [122, 84, 58, 46],
+          [66, 46, 32, 26],
+          [38, 26, 18, 16],
+          [12, 8, 6, 6],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "aucroc_n90": {
+    "girdi": {
+      "type": "aucroc",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.75,
+      "two_auc": false,
+      "auc0": 0.5,
+      "ratio": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "aucroc",
+        "goal": "n",
+        "n": 21,
+        "guc": 0.908,
+        "n_toplam": 42,
+        "n_neg": 21
+      },
+      "hassasiyet": {
+        "es": [0.375, 0.4821, 0.5893, 0.6964, 0.75, 0.8036, 0.9107, 1.0179, 1.125],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [414, 296, 210, 170],
+          [21714, 15458, 10916, 8898],
+          [842, 600, 424, 346],
+          [150, 108, 76, 62],
+          [82, 58, 42, 34],
+          [46, 34, 24, 20],
+          [14, 10, 8, 6],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "aucroc_guc": {
+    "girdi": {
+      "type": "aucroc",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.75,
+      "two_auc": false,
+      "auc0": 0.5,
+      "ratio": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "aucroc",
+        "goal": "power",
+        "guc": 0.999,
+        "n_toplam": 100,
+        "es_min": 0.6532,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.375, 0.4821, 0.5893, 0.6964, 0.75, 0.8036, 0.9107, 1.0179, 1.125],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [14.7, 36.9, 61, 72.4],
+          [0.2, 1.4, 6.1, 11.6],
+          [4.3, 15.7, 34.8, 47.1],
+          [67.5, 87.9, 96.3, 98.2],
+          [96.6, 99.5, 99.9, 100],
+          [100, 100, 100, 100],
+          [100, 100, 100, 100],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "aucroc_n80_tek": {
+    "girdi": {
+      "type": "aucroc",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.75,
+      "two_auc": false,
+      "auc0": 0.5,
+      "ratio": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "aucroc",
+        "goal": "n",
+        "n": 13,
+        "guc": 0.822,
+        "n_toplam": 26,
+        "n_neg": 13
+      },
+      "hassasiyet": {
+        "es": [0.375, 0.4821, 0.5893, 0.6964, 0.75, 0.8036, 0.9107, 1.0179, 1.125],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [306, 200, 124, 90],
+          [16060, 10426, 6424, 4684],
+          [624, 406, 250, 184],
+          [112, 72, 46, 34],
+          [60, 40, 26, 20],
+          [34, 24, 16, 12],
+          [10, 8, 6, 4],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "sens_n80": {
+    "girdi": {
+      "type": "sens",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.85,
+      "hipotez": "esitlik",
+      "p0": 0.7,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "sens",
+        "goal": "n",
+        "n": 64,
+        "guc": 0.801,
+        "n_toplam": 64
+      },
+      "hassasiyet": {
+        "es": [0.425, 0.5464, 0.6679, 0.7893, 0.85, 0.9107, 1.0321, 1.1536, 1.275],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [49, 34, 23, 19],
+          [158, 109, 74, 59],
+          [3520, 2413, 1627, 1284],
+          [430, 292, 194, 151],
+          [146, 98, 64, 50],
+          [69, 46, 30, 23],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "sens_n90": {
+    "girdi": {
+      "type": "sens",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.85,
+      "hipotez": "esitlik",
+      "p0": 0.7,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "sens",
+        "goal": "n",
+        "n": 82,
+        "guc": 0.901,
+        "n_toplam": 82
+      },
+      "hassasiyet": {
+        "es": [0.425, 0.5464, 0.6679, 0.7893, 0.85, 0.9107, 1.0321, 1.1536, 1.275],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [61, 44, 32, 26],
+          [196, 141, 101, 83],
+          [4327, 3089, 2189, 1788],
+          [518, 364, 254, 205],
+          [172, 120, 82, 66],
+          [80, 54, 36, 29],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "sens_guc": {
+    "girdi": {
+      "type": "sens",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.85,
+      "hipotez": "esitlik",
+      "p0": 0.7,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "sens",
+        "goal": "power",
+        "guc": 0.675,
+        "n_toplam": 50,
+        "es_min": 0.8674,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.425, 0.5464, 0.6679, 0.7893, 0.85, 0.9107, 1.0321, 1.1536, 1.275],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [81.1, 93.9, 98.3, 99.2],
+          [19.8, 42.5, 64.7, 74.8],
+          [0.3, 2.3, 8.6, 15],
+          [1.6, 8.9, 25.7, 38.2],
+          [10.5, 36.9, 67.5, 80.5],
+          [47.5, 86.1, 98.1, 99.5],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "sens_n80_tek": {
+    "girdi": {
+      "type": "sens",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.85,
+      "hipotez": "esitlik",
+      "p0": 0.7,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "sens",
+        "goal": "n",
+        "n": 50,
+        "guc": 0.805,
+        "n_toplam": 50
+      },
+      "hassasiyet": {
+        "es": [0.425, 0.5464, 0.6679, 0.7893, 0.85, 0.9107, 1.0321, 1.1536, 1.275],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [45, 30, 19, 14],
+          [143, 94, 59, 43],
+          [3189, 2076, 1284, 940],
+          [389, 250, 151, 109],
+          [131, 84, 50, 36],
+          [62, 39, 23, 16],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "spec_n80": {
+    "girdi": {
+      "type": "spec",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.85,
+      "hipotez": "esitlik",
+      "p0": 0.7,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "spec",
+        "goal": "n",
+        "n": 64,
+        "guc": 0.801,
+        "n_toplam": 64
+      },
+      "hassasiyet": {
+        "es": [0.425, 0.5464, 0.6679, 0.7893, 0.85, 0.9107, 1.0321, 1.1536, 1.275],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [49, 34, 23, 19],
+          [158, 109, 74, 59],
+          [3520, 2413, 1627, 1284],
+          [430, 292, 194, 151],
+          [146, 98, 64, 50],
+          [69, 46, 30, 23],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "spec_n90": {
+    "girdi": {
+      "type": "spec",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.85,
+      "hipotez": "esitlik",
+      "p0": 0.7,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "spec",
+        "goal": "n",
+        "n": 82,
+        "guc": 0.901,
+        "n_toplam": 82
+      },
+      "hassasiyet": {
+        "es": [0.425, 0.5464, 0.6679, 0.7893, 0.85, 0.9107, 1.0321, 1.1536, 1.275],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [61, 44, 32, 26],
+          [196, 141, 101, 83],
+          [4327, 3089, 2189, 1788],
+          [518, 364, 254, 205],
+          [172, 120, 82, 66],
+          [80, 54, 36, 29],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "spec_guc": {
+    "girdi": {
+      "type": "spec",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.85,
+      "hipotez": "esitlik",
+      "p0": 0.7,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "spec",
+        "goal": "power",
+        "guc": 0.675,
+        "n_toplam": 50,
+        "es_min": 0.8674,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.425, 0.5464, 0.6679, 0.7893, 0.85, 0.9107, 1.0321, 1.1536, 1.275],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [81.1, 93.9, 98.3, 99.2],
+          [19.8, 42.5, 64.7, 74.8],
+          [0.3, 2.3, 8.6, 15],
+          [1.6, 8.9, 25.7, 38.2],
+          [10.5, 36.9, 67.5, 80.5],
+          [47.5, 86.1, 98.1, 99.5],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "spec_n80_tek": {
+    "girdi": {
+      "type": "spec",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.85,
+      "hipotez": "esitlik",
+      "p0": 0.7,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "spec",
+        "goal": "n",
+        "n": 50,
+        "guc": 0.805,
+        "n_toplam": 50
+      },
+      "hassasiyet": {
+        "es": [0.425, 0.5464, 0.6679, 0.7893, 0.85, 0.9107, 1.0321, 1.1536, 1.275],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [45, 30, 19, 14],
+          [143, 94, 59, 43],
+          [3189, 2076, 1284, 940],
+          [389, 250, 151, 109],
+          [131, 84, 50, 36],
+          [62, 39, 23, 16],
+          [null, null, null, null],
+          [null, null, null, null],
+          [null, null, null, null]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "ind_two_pearson_n80": {
+    "girdi": {
+      "type": "ind_two_pearson",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ind_two_pearson",
+        "goal": "n",
+        "n": 178,
+        "guc": 0.801,
+        "n_toplam": 356,
+        "n_each": 178
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [3042, 2084, 1402, 1106],
+          [1842, 1262, 850, 672],
+          [1236, 848, 572, 452],
+          [886, 608, 412, 326],
+          [766, 526, 356, 282],
+          [668, 460, 310, 246],
+          [522, 360, 244, 194],
+          [420, 288, 196, 156],
+          [344, 238, 162, 130]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "ind_two_pearson_n90": {
+    "girdi": {
+      "type": "ind_two_pearson",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ind_two_pearson",
+        "goal": "n",
+        "n": 237,
+        "guc": 0.901,
+        "n_toplam": 474,
+        "n_each": 237
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [3724, 2652, 1874, 1530],
+          [2254, 1606, 1136, 928],
+          [1512, 1078, 764, 624],
+          [1084, 774, 548, 448],
+          [936, 668, 474, 388],
+          [816, 584, 414, 338],
+          [638, 456, 324, 266],
+          [512, 366, 260, 214],
+          [420, 300, 214, 176]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "ind_two_pearson_guc": {
+    "girdi": {
+      "type": "ind_two_pearson",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ind_two_pearson",
+        "goal": "power",
+        "guc": 0.307,
+        "n_toplam": 100,
+        "es_min": 0.578,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [0.5, 3.3, 11.2, 18.8],
+          [0.9, 5.1, 15.5, 24.4],
+          [1.6, 7.6, 20.8, 31],
+          [2.6, 11, 27.2, 38.6],
+          [3.3, 13.1, 30.7, 42.5],
+          [4.2, 15.4, 34.4, 46.6],
+          [6.4, 20.9, 42.3, 54.9],
+          [9.4, 27.3, 50.5, 62.9],
+          [13.4, 34.7, 58.8, 70.4]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "ind_two_pearson_n80_tek": {
+    "girdi": {
+      "type": "ind_two_pearson",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.3,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ind_two_pearson",
+        "goal": "n",
+        "n": 141,
+        "guc": 0.802,
+        "n_toplam": 282,
+        "n_each": 141
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [2756, 1792, 1106, 808],
+          [1668, 1086, 672, 492],
+          [1120, 730, 452, 332],
+          [804, 524, 326, 240],
+          [694, 454, 282, 208],
+          [606, 396, 246, 182],
+          [472, 310, 194, 142],
+          [380, 250, 156, 116],
+          [312, 206, 130, 96]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "dep_two_pearson_n80": {
+    "girdi": {
+      "type": "dep_two_pearson",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "r13": 0.3,
+      "r23": 0,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "dep_two_pearson",
+        "goal": "n",
+        "n": 299,
+        "guc": 0.801,
+        "n_toplam": 299
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [12110, 8284, 5569, 4387],
+          [63770, 43619, 29316, 23091],
+          [3243, 2219, 1493, 1176],
+          [985, 675, 455, 359],
+          [646, 443, 299, 236],
+          [450, 309, 209, 165],
+          [245, 169, 115, 91],
+          [146, 101, 69, 55],
+          [91, 63, 44, 35]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "dep_two_pearson_n90": {
+    "girdi": {
+      "type": "dep_two_pearson",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "r13": 0.3,
+      "r23": 0,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "dep_two_pearson",
+        "goal": "n",
+        "n": 399,
+        "guc": 0.901,
+        "n_toplam": 399
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [14825, 10553, 7454, 6076],
+          [78070, 55572, 39244, 31985],
+          [3969, 2826, 1997, 1628],
+          [1206, 859, 608, 496],
+          [790, 563, 399, 326],
+          [550, 393, 278, 227],
+          [300, 214, 152, 125],
+          [178, 128, 91, 75],
+          [110, 80, 57, 47]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "dep_two_pearson_guc": {
+    "girdi": {
+      "type": "dep_two_pearson",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.5,
+      "r13": 0.3,
+      "r23": 0,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "dep_two_pearson",
+        "goal": "power",
+        "guc": 0.201,
+        "n_toplam": 50,
+        "es_min": 0.727,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [0.1, 1.3, 5.8, 11.1],
+          [0.1, 1, 5.1, 10.2],
+          [0.3, 2, 7.9, 14.2],
+          [0.9, 4.8, 14.8, 23.5],
+          [1.5, 7.3, 20.1, 30.2],
+          [2.6, 10.8, 26.8, 38.2],
+          [7.1, 22.5, 44.5, 57],
+          [17.9, 41.9, 65.9, 76.6],
+          [39.8, 67.6, 85.8, 91.7]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "dep_two_pearson_n80_tek": {
+    "girdi": {
+      "type": "dep_two_pearson",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.5,
+      "r13": 0.3,
+      "r23": 0,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "dep_two_pearson",
+        "goal": "n",
+        "n": 236,
+        "guc": 0.801,
+        "n_toplam": 236
+      },
+      "hassasiyet": {
+        "es": [0.25, 0.3214, 0.3929, 0.4643, 0.5, 0.5357, 0.6071, 0.6786, 0.75],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [10965, 7119, 4387, 3200],
+          [57738, 37484, 23093, 16838],
+          [2936, 1908, 1176, 859],
+          [893, 581, 359, 263],
+          [585, 381, 236, 173],
+          [408, 266, 165, 121],
+          [223, 146, 91, 67],
+          [133, 87, 55, 41],
+          [83, 55, 35, 27]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "point_biserial_n80": {
+    "girdi": {
+      "type": "point_biserial",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "point_biserial",
+        "goal": "n",
+        "n": 85,
+        "guc": 0.8,
+        "n_toplam": 85
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [751, 515, 347, 274],
+          [451, 310, 209, 166],
+          [299, 206, 140, 111],
+          [212, 146, 99, 79],
+          [182, 125, 85, 68],
+          [157, 109, 74, 59],
+          [121, 84, 57, 46],
+          [95, 66, 46, 37],
+          [76, 53, 37, 30]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "point_biserial_n90": {
+    "girdi": {
+      "type": "point_biserial",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "point_biserial",
+        "goal": "n",
+        "n": 113,
+        "guc": 0.901,
+        "n_toplam": 113
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [919, 655, 463, 378],
+          [551, 393, 279, 228],
+          [366, 261, 186, 152],
+          [259, 185, 132, 108],
+          [222, 159, 113, 93],
+          [192, 138, 98, 81],
+          [147, 106, 76, 62],
+          [115, 83, 60, 49],
+          [92, 67, 48, 40]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "point_biserial_guc": {
+    "girdi": {
+      "type": "point_biserial",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "point_biserial",
+        "goal": "power",
+        "guc": 0.564,
+        "n_toplam": 50,
+        "es_min": 0.3874,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1.2, 6.2, 17.9, 27.5],
+          [2.6, 10.8, 26.8, 38.1],
+          [5, 17.6, 37.7, 50.1],
+          [9.2, 27, 50.1, 62.5],
+          [12.1, 32.5, 56.4, 68.3],
+          [15.7, 38.5, 62.7, 73.9],
+          [25.1, 51.7, 74.5, 83.5],
+          [37.1, 65.1, 84.2, 90.6],
+          [51.3, 77.3, 91.4, 95.3]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "point_biserial_n80_tek": {
+    "girdi": {
+      "type": "point_biserial",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.3,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "point_biserial",
+        "goal": "n",
+        "n": 68,
+        "guc": 0.802,
+        "n_toplam": 68
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [680, 443, 274, 201],
+          [409, 266, 166, 122],
+          [271, 177, 111, 82],
+          [192, 126, 79, 59],
+          [165, 108, 68, 51],
+          [143, 94, 59, 44],
+          [110, 72, 46, 34],
+          [86, 57, 37, 28],
+          [69, 46, 30, 23]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "one_pearson_n80": {
+    "girdi": {
+      "type": "one_pearson",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "rho0": 0,
+      "hesap_yontemi": "kesin",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_pearson",
+        "goal": "n",
+        "n": 84,
+        "guc": 0.8,
+        "n_toplam": 84
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [751, 514, 346, 273],
+          [451, 309, 208, 164],
+          [299, 205, 139, 109],
+          [212, 145, 98, 78],
+          [182, 125, 84, 67],
+          [157, 108, 73, 58],
+          [121, 83, 56, 45],
+          [95, 65, 45, 35],
+          [76, 53, 36, 29]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "one_pearson_n90": {
+    "girdi": {
+      "type": "one_pearson",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "rho0": 0,
+      "hesap_yontemi": "kesin",
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_pearson",
+        "goal": "n",
+        "n": 112,
+        "guc": 0.901,
+        "n_toplam": 112
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [918, 654, 462, 377],
+          [551, 393, 278, 227],
+          [366, 261, 185, 151],
+          [259, 185, 131, 107],
+          [222, 158, 112, 92],
+          [192, 137, 97, 80],
+          [147, 105, 75, 61],
+          [115, 83, 59, 48],
+          [92, 66, 47, 39]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "one_pearson_guc": {
+    "girdi": {
+      "type": "one_pearson",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.3,
+      "rho0": 0,
+      "hesap_yontemi": "kesin",
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_pearson",
+        "goal": "power",
+        "guc": 0.572,
+        "n_toplam": 50,
+        "es_min": 0.3838,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1.1, 6.1, 18, 27.8],
+          [2.4, 10.7, 27.1, 38.7],
+          [4.7, 17.6, 38.2, 50.9],
+          [8.7, 27, 50.8, 63.3],
+          [11.6, 32.6, 57.2, 69.2],
+          [15.1, 38.7, 63.6, 74.8],
+          [24.4, 52.1, 75.3, 84.2],
+          [36.5, 65.6, 84.9, 91.2],
+          [50.8, 77.9, 91.9, 95.7]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "one_pearson_n80_tek": {
+    "girdi": {
+      "type": "one_pearson",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.3,
+      "rho0": 0,
+      "hesap_yontemi": "kesin",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "one_pearson",
+        "goal": "n",
+        "n": 67,
+        "guc": 0.803,
+        "n_toplam": 67
+      },
+      "hassasiyet": {
+        "es": [0.15, 0.1929, 0.2357, 0.2786, 0.3, 0.3214, 0.3643, 0.4071, 0.45],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [680, 442, 273, 200],
+          [408, 266, 164, 120],
+          [271, 177, 109, 80],
+          [192, 125, 78, 57],
+          [165, 107, 67, 49],
+          [143, 93, 58, 43],
+          [109, 72, 45, 33],
+          [86, 56, 35, 26],
+          [69, 45, 29, 21]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "lin_reg_n80": {
+    "girdi": {
+      "type": "lin_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.15,
+      "lin_k": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "lin_reg",
+        "goal": "n",
+        "n": 55,
+        "guc": 0.805,
+        "n_toplam": 55
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [234, 160, 107, 84],
+          [183, 125, 84, 66],
+          [151, 103, 69, 54],
+          [129, 88, 59, 46],
+          [120, 82, 55, 43],
+          [112, 77, 51, 40],
+          [100, 68, 46, 36],
+          [90, 61, 41, 32],
+          [82, 56, 37, 29]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "lin_reg_n90": {
+    "girdi": {
+      "type": "lin_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.15,
+      "lin_k": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "lin_reg",
+        "goal": "n",
+        "n": 73,
+        "guc": 0.904,
+        "n_toplam": 73
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [285, 202, 143, 116],
+          [223, 158, 111, 91],
+          [183, 130, 92, 75],
+          [156, 111, 78, 63],
+          [145, 103, 73, 59],
+          [136, 96, 68, 55],
+          [121, 86, 60, 49],
+          [109, 77, 54, 44],
+          [99, 70, 49, 40]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "lin_reg_guc": {
+    "girdi": {
+      "type": "lin_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.15,
+      "lin_k": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "lin_reg",
+        "goal": "power",
+        "guc": 0.765,
+        "n_toplam": 50,
+        "es_min": 0.1636,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [7.2, 24, 47.5, 60.4],
+          [11.2, 32.4, 57.6, 69.8],
+          [15.9, 40.8, 66.2, 77.3],
+          [21.2, 48.9, 73.4, 83.1],
+          [24.1, 52.7, 76.5, 85.4],
+          [27, 56.4, 79.3, 87.5],
+          [32.9, 63.2, 84.1, 90.8],
+          [39, 69.3, 87.8, 93.3],
+          [45.1, 74.6, 90.8, 95.2]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "lin_reg_artis_n80": {
+    "girdi": {
+      "type": "lin_reg_artis",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.15,
+      "lin_k": 3,
+      "lin_test": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "lin_reg_artis",
+        "goal": "n",
+        "n": 55,
+        "guc": 0.805,
+        "n_toplam": 55
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [234, 160, 107, 84],
+          [183, 125, 84, 66],
+          [151, 103, 69, 54],
+          [129, 88, 59, 46],
+          [120, 82, 55, 43],
+          [112, 77, 51, 40],
+          [100, 68, 46, 36],
+          [90, 61, 41, 32],
+          [82, 56, 38, 30]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "lin_reg_artis_n90": {
+    "girdi": {
+      "type": "lin_reg_artis",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.15,
+      "lin_k": 3,
+      "lin_test": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "lin_reg_artis",
+        "goal": "n",
+        "n": 73,
+        "guc": 0.904,
+        "n_toplam": 73
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [285, 202, 143, 116],
+          [223, 158, 111, 91],
+          [183, 130, 92, 75],
+          [156, 111, 78, 63],
+          [145, 103, 73, 59],
+          [136, 97, 68, 55],
+          [121, 86, 60, 49],
+          [109, 77, 54, 44],
+          [99, 70, 49, 40]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "lin_reg_artis_guc": {
+    "girdi": {
+      "type": "lin_reg_artis",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.15,
+      "lin_k": 3,
+      "lin_test": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "lin_reg_artis",
+        "goal": "power",
+        "guc": 0.765,
+        "n_toplam": 50,
+        "es_min": 0.1638,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.075, 0.0964, 0.1179, 0.1393, 0.15, 0.1607, 0.1821, 0.2036, 0.225],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [7.1, 23.9, 47.5, 60.4],
+          [11.1, 32.3, 57.5, 69.8],
+          [15.8, 40.7, 66.2, 77.3],
+          [21.1, 48.7, 73.4, 83],
+          [23.9, 52.6, 76.5, 85.4],
+          [26.7, 56.2, 79.2, 87.4],
+          [32.7, 63, 84, 90.8],
+          [38.7, 69.1, 87.8, 93.3],
+          [44.7, 74.4, 90.7, 95.1]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "log_reg_n80": {
+    "girdi": {
+      "type": "log_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 1.5,
+      "P0": 0.2,
+      "R2": 0,
+      "hesap_yontemi": "demidenko",
+      "x_dagilim": "normal",
+      "x_ort": 0,
+      "x_sd": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "log_reg",
+        "goal": "n",
+        "n": 315,
+        "guc": 0.801,
+        "n_toplam": 315
+      },
+      "hassasiyet": {
+        "es": [0.75, 0.9643, 1.1786, 1.3929, 1.5, 1.6071, 1.8214, 2.0357, 2.25],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1324, 906, 609, 480],
+          [80785, 55257, 37135, 29250],
+          [3985, 2726, 1832, 1443],
+          [1006, 689, 463, 365],
+          [685, 469, 315, 248],
+          [511, 349, 235, 185],
+          [335, 229, 154, 122],
+          [251, 172, 116, 91],
+          [204, 139, 94, 74]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "log_reg_n90": {
+    "girdi": {
+      "type": "log_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 1.5,
+      "P0": 0.2,
+      "R2": 0,
+      "hesap_yontemi": "demidenko",
+      "x_dagilim": "normal",
+      "x_ort": 0,
+      "x_sd": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "log_reg",
+        "goal": "n",
+        "n": 422,
+        "guc": 0.901,
+        "n_toplam": 422
+      },
+      "hassasiyet": {
+        "es": [0.75, 0.9643, 1.1786, 1.3929, 1.5, 1.6071, 1.8214, 2.0357, 2.25],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1620, 1154, 815, 664],
+          [98902, 70399, 49714, 40518],
+          [4879, 3473, 2453, 1999],
+          [1232, 877, 620, 505],
+          [838, 597, 422, 344],
+          [625, 445, 314, 256],
+          [410, 292, 206, 168],
+          [307, 219, 155, 126],
+          [249, 177, 125, 102]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "log_reg_guc": {
+    "girdi": {
+      "type": "log_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 1.5,
+      "P0": 0.2,
+      "R2": 0,
+      "hesap_yontemi": "demidenko",
+      "x_dagilim": "normal",
+      "x_ort": 0,
+      "x_sd": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "log_reg",
+        "goal": "power",
+        "guc": 0.201,
+        "n_toplam": 50,
+        "es_min": 3.6943,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.75, 0.9643, 1.1786, 1.3929, 1.5, 1.6071, 1.8214, 2.0357, 2.25],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [0.6, 3.9, 12.7, 20.7],
+          [0.1, 1, 5.1, 10.2],
+          [0.2, 1.8, 7.5, 13.6],
+          [0.9, 4.9, 15.1, 24],
+          [1.5, 7.2, 20.1, 30.2],
+          [2.3, 10, 25.3, 36.4],
+          [4.5, 16.4, 35.9, 48.2],
+          [7.4, 23.3, 45.5, 58],
+          [10.8, 30, 53.6, 65.8]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "log_reg_n80_tek": {
+    "girdi": {
+      "type": "log_reg",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 1.5,
+      "P0": 0.2,
+      "R2": 0,
+      "hesap_yontemi": "demidenko",
+      "x_dagilim": "normal",
+      "x_ort": 0,
+      "x_sd": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "log_reg",
+        "goal": "n",
+        "n": 248,
+        "guc": 0.8,
+        "n_toplam": 248
+      },
+      "hassasiyet": {
+        "es": [0.75, 0.9643, 1.1786, 1.3929, 1.5, 1.6071, 1.8214, 2.0357, 2.25],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1198, 778, 480, 350],
+          [73143, 47483, 29252, 21328],
+          [3608, 2343, 1443, 1052],
+          [911, 592, 365, 266],
+          [620, 403, 248, 181],
+          [462, 300, 185, 135],
+          [304, 197, 122, 89],
+          [227, 148, 91, 67],
+          [184, 120, 74, 54]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "poisson_reg_n80": {
+    "girdi": {
+      "type": "poisson_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 1.5,
+      "temel_hiz": 1,
+      "maruziyet": 1,
+      "poi_r2": 0,
+      "hesap_yontemi": "demidenko",
+      "x_dagilim": "binom",
+      "x_oran": 0.5,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "poisson_reg",
+        "goal": "n",
+        "n": 160,
+        "guc": 0.802,
+        "n_toplam": 160
+      },
+      "hassasiyet": {
+        "es": [0.75, 0.9643, 1.1786, 1.3929, 1.5, 1.6071, 1.8214, 2.0357, 2.25],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [963, 659, 443, 349],
+          [52639, 36005, 24197, 19059],
+          [2338, 1599, 1075, 847],
+          [535, 366, 246, 194],
+          [347, 237, 160, 126],
+          [247, 169, 114, 90],
+          [148, 101, 68, 54],
+          [101, 69, 47, 37],
+          [76, 52, 35, 28]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "poisson_reg_n90": {
+    "girdi": {
+      "type": "poisson_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 1.5,
+      "temel_hiz": 1,
+      "maruziyet": 1,
+      "poi_r2": 0,
+      "hesap_yontemi": "demidenko",
+      "x_dagilim": "binom",
+      "x_oran": 0.5,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "poisson_reg",
+        "goal": "n",
+        "n": 214,
+        "guc": 0.901,
+        "n_toplam": 214
+      },
+      "hassasiyet": {
+        "es": [0.75, 0.9643, 1.1786, 1.3929, 1.5, 1.6071, 1.8214, 2.0357, 2.25],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [1179, 840, 593, 483],
+          [64444, 45871, 32393, 26401],
+          [2862, 2038, 1439, 1173],
+          [655, 466, 329, 268],
+          [424, 302, 214, 174],
+          [302, 215, 152, 124],
+          [181, 129, 91, 74],
+          [124, 88, 63, 51],
+          [92, 66, 47, 38]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "poisson_reg_guc": {
+    "girdi": {
+      "type": "poisson_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 1.5,
+      "temel_hiz": 1,
+      "maruziyet": 1,
+      "poi_r2": 0,
+      "hesap_yontemi": "demidenko",
+      "x_dagilim": "binom",
+      "x_oran": 0.5,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "poisson_reg",
+        "goal": "power",
+        "guc": 0.349,
+        "n_toplam": 50,
+        "es_min": 1.9877,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8
+      },
+      "hassasiyet": {
+        "es": [0.75, 0.9643, 1.1786, 1.3929, 1.5, 1.6071, 1.8214, 2.0357, 2.25],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [0.9, 5.1, 15.6, 24.6],
+          [0.1, 1.1, 5.2, 10.3],
+          [0.4, 2.5, 9.3, 16.1],
+          [2.1, 9.5, 24.4, 35.4],
+          [4.3, 15.7, 34.9, 47.1],
+          [7.7, 23.8, 46.1, 58.6],
+          [18.9, 43.4, 67.3, 77.8],
+          [35.2, 63.1, 82.9, 89.7],
+          [53.3, 78.8, 92.1, 95.8]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "poisson_reg_n80_tek": {
+    "girdi": {
+      "type": "poisson_reg",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 1.5,
+      "temel_hiz": 1,
+      "maruziyet": 1,
+      "poi_r2": 0,
+      "hesap_yontemi": "demidenko",
+      "x_dagilim": "binom",
+      "x_oran": 0.5,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "poisson_reg",
+        "goal": "n",
+        "n": 126,
+        "guc": 0.802,
+        "n_toplam": 126
+      },
+      "hassasiyet": {
+        "es": [0.75, 0.9643, 1.1786, 1.3929, 1.5, 1.6071, 1.8214, 2.0357, 2.25],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [872, 566, 349, 255],
+          [47659, 30940, 19060, 13897],
+          [2117, 1374, 847, 618],
+          [484, 314, 194, 142],
+          [314, 204, 126, 92],
+          [223, 145, 90, 65],
+          [134, 87, 54, 39],
+          [92, 60, 37, 27],
+          [68, 45, 28, 20]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "ord_logit_n80": {
+    "girdi": {
+      "type": "ord_logit",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 2,
+      "ord_sayisi": 4,
+      "tahsis": 1,
+      "ord_p1": 0.3,
+      "ord_p2": 0.3,
+      "ord_p3": 0.2,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ord_logit",
+        "goal": "n",
+        "n": 211,
+        "guc": 0.8,
+        "n_toplam": 211,
+        "n_tedavi": 106,
+        "n_kontrol": 105
+      },
+      "hassasiyet": {
+        "es": [1, 1.2857, 1.5714, 1.8571, 2, 2.1429, 2.4286, 2.7143, 3],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [null, null, null, null],
+          [3489, 2387, 1604, 1264],
+          [1079, 738, 496, 391],
+          [575, 394, 265, 209],
+          [459, 314, 211, 167],
+          [380, 260, 175, 138],
+          [280, 192, 129, 102],
+          [221, 152, 102, 81],
+          [183, 125, 84, 67]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "ord_logit_n90": {
+    "girdi": {
+      "type": "ord_logit",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 2,
+      "ord_sayisi": 4,
+      "tahsis": 1,
+      "ord_p1": 0.3,
+      "ord_p2": 0.3,
+      "ord_p3": 0.2,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ord_logit",
+        "goal": "n",
+        "n": 283,
+        "guc": 0.901,
+        "n_toplam": 283,
+        "n_tedavi": 142,
+        "n_kontrol": 141
+      },
+      "hassasiyet": {
+        "es": [1, 1.2857, 1.5714, 1.8571, 2, 2.1429, 2.4286, 2.7143, 3],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [null, null, null, null],
+          [4271, 3041, 2147, 1750],
+          [1321, 940, 664, 541],
+          [704, 502, 354, 289],
+          [562, 400, 283, 230],
+          [465, 331, 234, 191],
+          [343, 244, 173, 141],
+          [271, 193, 136, 111],
+          [224, 160, 113, 92]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "ord_logit_guc": {
+    "girdi": {
+      "type": "ord_logit",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 2,
+      "ord_sayisi": 4,
+      "tahsis": 1,
+      "ord_p1": 0.3,
+      "ord_p2": 0.3,
+      "ord_p3": 0.2,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ord_logit",
+        "goal": "power",
+        "guc": 0.276,
+        "n_toplam": 50,
+        "es_min": 4.1505,
+        "es_min_yon": 1,
+        "es_min_guc": 0.8,
+        "n_tedavi": 25,
+        "n_kontrol": 25
+      },
+      "hassasiyet": {
+        "es": [1, 1.2857, 1.5714, 1.8571, 2, 2.1429, 2.4286, 2.7143, 3],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [null, null, null, null],
+          [0.3, 2, 7.8, 14.1],
+          [0.8, 4.6, 14.4, 23.1],
+          [1.9, 8.7, 23, 33.7],
+          [2.7, 11.3, 27.6, 39.1],
+          [3.7, 14.1, 32.3, 44.3],
+          [6.1, 20.4, 41.6, 54.1],
+          [9.3, 27.1, 50.2, 62.6],
+          [13, 34, 58, 69.8]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "ord_logit_n80_tek": {
+    "girdi": {
+      "type": "ord_logit",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 2,
+      "ord_sayisi": 4,
+      "tahsis": 1,
+      "ord_p1": 0.3,
+      "ord_p2": 0.3,
+      "ord_p3": 0.2,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "ord_logit",
+        "goal": "n",
+        "n": 167,
+        "guc": 0.802,
+        "n_toplam": 167,
+        "n_tedavi": 84,
+        "n_kontrol": 83
+      },
+      "hassasiyet": {
+        "es": [1, 1.2857, 1.5714, 1.8571, 2, 2.1429, 2.4286, 2.7143, 3],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [null, null, null, null],
+          [3159, 2051, 1264, 922],
+          [977, 634, 391, 285],
+          [521, 338, 209, 152],
+          [416, 270, 167, 122],
+          [344, 223, 138, 101],
+          [254, 165, 102, 74],
+          [201, 130, 81, 59],
+          [166, 108, 67, 49]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "nb_reg_n80": {
+    "girdi": {
+      "type": "nb_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "temel_hiz": 1,
+      "maruziyet": 1,
+      "asiri_yay": 0.5,
+      "tahsis": 1,
+      "hesap_yontemi": "wald",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "nb_reg",
+        "goal": "n",
+        "n": 424,
+        "guc": 0.801,
+        "n_toplam": 424,
+        "n_tedavi": 212,
+        "n_kontrol": 212
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [151, 103, 70, 55],
+          [227, 155, 104, 82],
+          [365, 250, 168, 133],
+          [652, 446, 300, 236],
+          [921, 630, 424, 334],
+          [1376, 941, 633, 499],
+          [4107, 2810, 1888, 1488],
+          [39622, 27102, 18214, 14347],
+          [42354, 28970, 19470, 15336]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "nb_reg_n90": {
+    "girdi": {
+      "type": "nb_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "temel_hiz": 1,
+      "maruziyet": 1,
+      "asiri_yay": 0.5,
+      "tahsis": 1,
+      "hesap_yontemi": "wald",
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "nb_reg",
+        "goal": "n",
+        "n": 567,
+        "guc": 0.9,
+        "n_toplam": 567,
+        "n_tedavi": 284,
+        "n_kontrol": 283
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [185, 132, 93, 76],
+          [277, 198, 140, 114],
+          [447, 318, 225, 183],
+          [798, 568, 401, 327],
+          [1127, 803, 567, 462],
+          [1684, 1199, 847, 690],
+          [5028, 3579, 2528, 2060],
+          [48508, 34528, 24383, 19873],
+          [51852, 36909, 26064, 21243]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "nb_reg_guc": {
+    "girdi": {
+      "type": "nb_reg",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "temel_hiz": 1,
+      "maruziyet": 1,
+      "asiri_yay": 0.5,
+      "tahsis": 1,
+      "hesap_yontemi": "wald",
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "nb_reg",
+        "goal": "power",
+        "guc": 0.161,
+        "n_toplam": 50,
+        "es_min": 0.2563,
+        "es_min_yon": -1,
+        "es_min_guc": 0.8,
+        "n_tedavi": 25,
+        "n_kontrol": 25
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [18.2, 42.3, 66.3, 76.9],
+          [8.9, 26.3, 49.3, 61.7],
+          [3.9, 14.8, 33.4, 45.5],
+          [1.6, 7.6, 20.9, 31.1],
+          [1, 5.4, 16.1, 25.2],
+          [0.6, 3.7, 12.4, 20.3],
+          [0.2, 1.8, 7.4, 13.5],
+          [0.1, 1.1, 5.2, 10.4],
+          [0.1, 1.1, 5.2, 10.3]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "nb_reg_n80_tek": {
+    "girdi": {
+      "type": "nb_reg",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "temel_hiz": 1,
+      "maruziyet": 1,
+      "asiri_yay": 0.5,
+      "tahsis": 1,
+      "hesap_yontemi": "wald",
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "nb_reg",
+        "goal": "n",
+        "n": 334,
+        "guc": 0.801,
+        "n_toplam": 334,
+        "n_tedavi": 167,
+        "n_kontrol": 167
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [137, 89, 55, 40],
+          [205, 133, 82, 60],
+          [331, 215, 133, 97],
+          [590, 383, 236, 172],
+          [834, 541, 334, 243],
+          [1246, 809, 499, 364],
+          [3719, 2414, 1488, 1085],
+          [35874, 23289, 14347, 10461],
+          [38348, 24895, 15336, 11182]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "logrank_test_n80": {
+    "girdi": {
+      "type": "logrank_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "pE": 0.3,
+      "pC": 0.5,
+      "k": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "logrank_test",
+        "goal": "n",
+        "n": 617,
+        "guc": 0.8,
+        "n_toplam": 617,
+        "n_tedavi": 309,
+        "n_kontrol": 308
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [155, 106, 72, 57],
+          [268, 184, 124, 97],
+          [478, 327, 220, 173],
+          [921, 630, 423, 334],
+          [1343, 919, 617, 486],
+          [2064, 1412, 949, 747],
+          [6465, 4422, 2972, 2341],
+          [64898, 44390, 29833, 23498],
+          [71728, 49062, 32972, 25971]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "logrank_test_n90": {
+    "girdi": {
+      "type": "logrank_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "pE": 0.3,
+      "pC": 0.5,
+      "k": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "logrank_test",
+        "goal": "n",
+        "n": 826,
+        "guc": 0.9,
+        "n_toplam": 826,
+        "n_tedavi": 413,
+        "n_kontrol": 413
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [190, 136, 96, 78],
+          [328, 234, 165, 135],
+          [585, 417, 294, 240],
+          [1127, 802, 567, 462],
+          [1644, 1170, 826, 674],
+          [2526, 1798, 1270, 1035],
+          [7915, 5634, 3979, 3243],
+          [79453, 56555, 39937, 32550],
+          [87814, 62506, 44140, 35975]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "logrank_test_guc": {
+    "girdi": {
+      "type": "logrank_test",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "pE": 0.3,
+      "pC": 0.5,
+      "k": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "logrank_test",
+        "goal": "power",
+        "guc": 0.125,
+        "n_toplam": 50,
+        "es_min": 0.2856,
+        "es_min_yon": -1,
+        "es_min_guc": 0.8,
+        "n_tedavi": 25,
+        "n_kontrol": 25
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [17.3, 41, 65.1, 75.9],
+          [6.6, 21.5, 43.1, 55.6],
+          [2.5, 10.8, 26.7, 38],
+          [1, 5.4, 16.1, 25.2],
+          [0.6, 3.8, 12.5, 20.6],
+          [0.4, 2.7, 9.9, 16.9],
+          [0.2, 1.5, 6.5, 12.2],
+          [0.1, 1, 5.2, 10.2],
+          [0.1, 1, 5.1, 10.2]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "logrank_test_n80_tek": {
+    "girdi": {
+      "type": "logrank_test",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "pE": 0.3,
+      "pC": 0.5,
+      "k": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "logrank_test",
+        "goal": "n",
+        "n": 486,
+        "guc": 0.8,
+        "n_toplam": 486,
+        "n_tedavi": 243,
+        "n_kontrol": 243
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [141, 92, 57, 41],
+          [243, 158, 97, 71],
+          [433, 281, 173, 127],
+          [834, 541, 334, 243],
+          [1216, 789, 486, 355],
+          [1868, 1213, 748, 545],
+          [5854, 3800, 2341, 1707],
+          [58759, 38146, 23499, 17134],
+          [64943, 42160, 25972, 18937]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "cox_regression_n80": {
+    "girdi": {
+      "type": "cox_regression",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "psi": 0.4,
+      "k": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "cox_regression",
+        "goal": "n",
+        "n": 617,
+        "guc": 0.8,
+        "n_toplam": 617,
+        "olay_sayisi": 247,
+        "n_tedavi": 309,
+        "n_kontrol": 308
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [155, 106, 72, 57],
+          [268, 184, 124, 97],
+          [478, 327, 220, 173],
+          [921, 630, 423, 334],
+          [1343, 919, 617, 486],
+          [2064, 1412, 949, 747],
+          [6465, 4422, 2972, 2341],
+          [64898, 44390, 29833, 23498],
+          [71728, 49062, 32972, 25971]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "cox_regression_n90": {
+    "girdi": {
+      "type": "cox_regression",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "psi": 0.4,
+      "k": 1,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "cox_regression",
+        "goal": "n",
+        "n": 826,
+        "guc": 0.9,
+        "n_toplam": 826,
+        "olay_sayisi": 331,
+        "n_tedavi": 413,
+        "n_kontrol": 413
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [190, 136, 96, 78],
+          [328, 234, 165, 135],
+          [585, 417, 294, 240],
+          [1127, 802, 567, 462],
+          [1644, 1170, 826, 674],
+          [2526, 1798, 1270, 1035],
+          [7915, 5634, 3979, 3243],
+          [79453, 56555, 39937, 32550],
+          [87814, 62506, 44140, 35975]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "cox_regression_guc": {
+    "girdi": {
+      "type": "cox_regression",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "psi": 0.4,
+      "k": 1,
+      "goal": "power",
+      "n": 50
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "cox_regression",
+        "goal": "power",
+        "guc": 0.125,
+        "n_toplam": 50,
+        "es_min": 0.2856,
+        "es_min_yon": -1,
+        "es_min_guc": 0.8,
+        "n_tedavi": 25,
+        "n_kontrol": 25
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [17.3, 41, 65.1, 75.9],
+          [6.6, 21.5, 43.1, 55.6],
+          [2.5, 10.8, 26.7, 38],
+          [1, 5.4, 16.1, 25.2],
+          [0.6, 3.8, 12.5, 20.6],
+          [0.4, 2.7, 9.9, 16.9],
+          [0.2, 1.5, 6.5, 12.2],
+          [0.1, 1, 5.2, 10.2],
+          [0.1, 1, 5.1, 10.2]
+        ],
+        "temel_satir": 5,
+        "birim": "guc_yuzde"
+      }
+    }
+  },
+  "cox_regression_n80_tek": {
+    "girdi": {
+      "type": "cox_regression",
+      "alpha": 0.05,
+      "alt": "one.sided",
+      "es": 0.7,
+      "hipotez": "esitlik",
+      "psi": 0.4,
+      "k": 1,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "hata": null,
+        "tip": "cox_regression",
+        "goal": "n",
+        "n": 486,
+        "guc": 0.8,
+        "n_toplam": 486,
+        "olay_sayisi": 195,
+        "n_tedavi": 243,
+        "n_kontrol": 243
+      },
+      "hassasiyet": {
+        "es": [0.35, 0.45, 0.55, 0.65, 0.7, 0.75, 0.85, 0.95, 1.05],
+        "alfa": [0.001, 0.01, 0.05, 0.1],
+        "matris": [
+          [141, 92, 57, 41],
+          [243, 158, 97, 71],
+          [433, 281, 173, 127],
+          [834, 541, 334, 243],
+          [1216, 789, 486, 355],
+          [1868, 1213, 748, 545],
+          [5854, 3800, 2341, 1707],
+          [58759, 38146, 23499, 17134],
+          [64943, 42160, 25972, 18937]
+        ],
+        "temel_satir": 5,
+        "birim": "n"
+      }
+    }
+  },
+  "pm_dev_binary_n80": {
+    "girdi": {
+      "type": "pm_dev_binary",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_yontem": "riley",
+      "pm_param": 10,
+      "pm_prev": 0.15,
+      "pm_r2_turu": "cstat",
+      "pm_r2": 0.8,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_dev_binary",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 545,
+        "bagliyici": "pm_buzulme",
+        "olcutler": [
+          {
+            "kod": "pm_buzulme",
+            "n": 545,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_iyimserlik",
+            "n": 318,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_genel_risk",
+            "n": 196,
+            "yontem": "riley"
+          }
+        ],
+        "olay_sayisi": 82,
+        "r2cs": 0.150982135851961,
+        "olay_basina_parametre": 8.2
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_dev_binary_n90": {
+    "girdi": {
+      "type": "pm_dev_binary",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_yontem": "riley",
+      "pm_param": 10,
+      "pm_prev": 0.15,
+      "pm_r2_turu": "cstat",
+      "pm_r2": 0.8,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_dev_binary",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 545,
+        "bagliyici": "pm_buzulme",
+        "olcutler": [
+          {
+            "kod": "pm_buzulme",
+            "n": 545,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_iyimserlik",
+            "n": 318,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_genel_risk",
+            "n": 196,
+            "yontem": "riley"
+          }
+        ],
+        "olay_sayisi": 82,
+        "r2cs": 0.150982135851961,
+        "olay_basina_parametre": 8.2
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_dev_binary_guc": {
+    "girdi": {
+      "type": "pm_dev_binary",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_yontem": "riley",
+      "pm_param": 10,
+      "pm_prev": 0.15,
+      "pm_r2_turu": "cstat",
+      "pm_r2": 0.8,
+      "goal": "power",
+      "n": 30
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_dev_binary",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 545,
+        "bagliyici": "pm_buzulme",
+        "olcutler": [
+          {
+            "kod": "pm_buzulme",
+            "n": 545,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_iyimserlik",
+            "n": 318,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_genel_risk",
+            "n": 196,
+            "yontem": "riley"
+          }
+        ],
+        "olay_sayisi": 82,
+        "r2cs": 0.150982135851961,
+        "olay_basina_parametre": 8.2
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_dev_continuous_n80": {
+    "girdi": {
+      "type": "pm_dev_continuous",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_param": 10,
+      "pm_r2": 0.2,
+      "pm_ort": 30,
+      "pm_sd": 15,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_dev_continuous",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 313,
+        "bagliyici": "pm_buzulme",
+        "olcutler": [
+          {
+            "kod": "pm_buzulme",
+            "n": 313,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_r2_fark",
+            "n": 161,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_kalan_sd",
+            "n": 244,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_ortalama",
+            "n": 313,
+            "yontem": "riley"
+          }
+        ],
+        "olay_basina_parametre": 31.3
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_dev_continuous_n90": {
+    "girdi": {
+      "type": "pm_dev_continuous",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_param": 10,
+      "pm_r2": 0.2,
+      "pm_ort": 30,
+      "pm_sd": 15,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_dev_continuous",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 313,
+        "bagliyici": "pm_buzulme",
+        "olcutler": [
+          {
+            "kod": "pm_buzulme",
+            "n": 313,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_r2_fark",
+            "n": 161,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_kalan_sd",
+            "n": 244,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_ortalama",
+            "n": 313,
+            "yontem": "riley"
+          }
+        ],
+        "olay_basina_parametre": 31.3
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_dev_continuous_guc": {
+    "girdi": {
+      "type": "pm_dev_continuous",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_param": 10,
+      "pm_r2": 0.2,
+      "pm_ort": 30,
+      "pm_sd": 15,
+      "goal": "power",
+      "n": 30
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_dev_continuous",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 313,
+        "bagliyici": "pm_buzulme",
+        "olcutler": [
+          {
+            "kod": "pm_buzulme",
+            "n": 313,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_r2_fark",
+            "n": 161,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_kalan_sd",
+            "n": 244,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_ortalama",
+            "n": 313,
+            "yontem": "riley"
+          }
+        ],
+        "olay_basina_parametre": 31.3
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_dev_survival_n80": {
+    "girdi": {
+      "type": "pm_dev_survival",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_yontem": "riley",
+      "pm_param": 10,
+      "pm_oran": 0.065,
+      "pm_zaman": 2,
+      "pm_takip": 2,
+      "pm_r2_turu": "cstat",
+      "pm_r2": 0.7,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_dev_survival",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 686,
+        "bagliyici": "pm_buzulme",
+        "olcutler": [
+          {
+            "kod": "pm_buzulme",
+            "n": 686,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_iyimserlik",
+            "n": 338,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_genel_risk",
+            "n": 146,
+            "yontem": "riley"
+          }
+        ],
+        "olay_sayisi": 90,
+        "r2cs": 0.122138799655777,
+        "olay_basina_parametre": 9
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_dev_survival_n90": {
+    "girdi": {
+      "type": "pm_dev_survival",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_yontem": "riley",
+      "pm_param": 10,
+      "pm_oran": 0.065,
+      "pm_zaman": 2,
+      "pm_takip": 2,
+      "pm_r2_turu": "cstat",
+      "pm_r2": 0.7,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_dev_survival",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 686,
+        "bagliyici": "pm_buzulme",
+        "olcutler": [
+          {
+            "kod": "pm_buzulme",
+            "n": 686,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_iyimserlik",
+            "n": 338,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_genel_risk",
+            "n": 146,
+            "yontem": "riley"
+          }
+        ],
+        "olay_sayisi": 90,
+        "r2cs": 0.122138799655777,
+        "olay_basina_parametre": 9
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_dev_survival_guc": {
+    "girdi": {
+      "type": "pm_dev_survival",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_yontem": "riley",
+      "pm_param": 10,
+      "pm_oran": 0.065,
+      "pm_zaman": 2,
+      "pm_takip": 2,
+      "pm_r2_turu": "cstat",
+      "pm_r2": 0.7,
+      "goal": "power",
+      "n": 30
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_dev_survival",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 686,
+        "bagliyici": "pm_buzulme",
+        "olcutler": [
+          {
+            "kod": "pm_buzulme",
+            "n": 686,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_iyimserlik",
+            "n": 338,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_genel_risk",
+            "n": 146,
+            "yontem": "riley"
+          }
+        ],
+        "olay_sayisi": 90,
+        "r2cs": 0.122138799655777,
+        "olay_basina_parametre": 9
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_val_binary_n80": {
+    "girdi": {
+      "type": "pm_val_binary",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_yontem": "riley",
+      "pm_prev": 0.2,
+      "pm_cstat": 0.75,
+      "pm_oe_g": 0.2,
+      "pm_egim_g": 0.2,
+      "pm_c_g": 0.1,
+      "pm_esik": 0.2,
+      "pm_esik_g": 0.1,
+      "pm_nb_g": 0.2,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_val_binary",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 3550,
+        "bagliyici": "pm_egim",
+        "olcutler": [
+          {
+            "kod": "pm_oe",
+            "n": 1542,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_egim",
+            "n": 3550,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_cstat",
+            "n": 568,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_net_yarar",
+            "n": 761,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_dogruluk",
+            "n": 333,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_duyarlilik",
+            "n": 1663,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_secicilik",
+            "n": 416,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_ppv",
+            "n": 897,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_npv",
+            "n": 235,
+            "yontem": "riley"
+          }
+        ],
+        "olay_sayisi": 710
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_val_binary_n90": {
+    "girdi": {
+      "type": "pm_val_binary",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_yontem": "riley",
+      "pm_prev": 0.2,
+      "pm_cstat": 0.75,
+      "pm_oe_g": 0.2,
+      "pm_egim_g": 0.2,
+      "pm_c_g": 0.1,
+      "pm_esik": 0.2,
+      "pm_esik_g": 0.1,
+      "pm_nb_g": 0.2,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_val_binary",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 3550,
+        "bagliyici": "pm_egim",
+        "olcutler": [
+          {
+            "kod": "pm_oe",
+            "n": 1542,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_egim",
+            "n": 3550,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_cstat",
+            "n": 568,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_net_yarar",
+            "n": 761,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_dogruluk",
+            "n": 333,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_duyarlilik",
+            "n": 1663,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_secicilik",
+            "n": 416,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_ppv",
+            "n": 897,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_npv",
+            "n": 235,
+            "yontem": "riley"
+          }
+        ],
+        "olay_sayisi": 710
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_val_binary_guc": {
+    "girdi": {
+      "type": "pm_val_binary",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_yontem": "riley",
+      "pm_prev": 0.2,
+      "pm_cstat": 0.75,
+      "pm_oe_g": 0.2,
+      "pm_egim_g": 0.2,
+      "pm_c_g": 0.1,
+      "pm_esik": 0.2,
+      "pm_esik_g": 0.1,
+      "pm_nb_g": 0.2,
+      "goal": "power",
+      "n": 30
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_val_binary",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 3550,
+        "bagliyici": "pm_egim",
+        "olcutler": [
+          {
+            "kod": "pm_oe",
+            "n": 1542,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_egim",
+            "n": 3550,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_cstat",
+            "n": 568,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_net_yarar",
+            "n": 761,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_dogruluk",
+            "n": 333,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_duyarlilik",
+            "n": 1663,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_secicilik",
+            "n": 416,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_ppv",
+            "n": 897,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_npv",
+            "n": 235,
+            "yontem": "riley"
+          }
+        ],
+        "olay_sayisi": 710
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_val_continuous_n80": {
+    "girdi": {
+      "type": "pm_val_continuous",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_r2": 0.3,
+      "pm_sd": 10,
+      "pm_r2_g": 0.1,
+      "pm_citl_g": 2,
+      "pm_egim_g": 0.2,
+      "goal": "n",
+      "power": 0.8
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_val_continuous",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 904,
+        "bagliyici": "pm_r2_dogr",
+        "olcutler": [
+          {
+            "kod": "pm_r2_dogr",
+            "n": 904,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_citl",
+            "n": 269,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_egim",
+            "n": 898,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_artik_varyans",
+            "n": 235,
+            "yontem": "riley"
+          }
+        ]
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_val_continuous_n90": {
+    "girdi": {
+      "type": "pm_val_continuous",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_r2": 0.3,
+      "pm_sd": 10,
+      "pm_r2_g": 0.1,
+      "pm_citl_g": 2,
+      "pm_egim_g": 0.2,
+      "goal": "n",
+      "power": 0.9
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_val_continuous",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 904,
+        "bagliyici": "pm_r2_dogr",
+        "olcutler": [
+          {
+            "kod": "pm_r2_dogr",
+            "n": 904,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_citl",
+            "n": 269,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_egim",
+            "n": 898,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_artik_varyans",
+            "n": 235,
+            "yontem": "riley"
+          }
+        ]
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  },
+  "pm_val_continuous_guc": {
+    "girdi": {
+      "type": "pm_val_continuous",
+      "alpha": 0.05,
+      "alt": "two.sided",
+      "pm_r2": 0.3,
+      "pm_sd": 10,
+      "pm_r2_g": 0.1,
+      "pm_citl_g": 2,
+      "pm_egim_g": 0.2,
+      "goal": "power",
+      "n": 30
+    },
+    "cikti": {
+      "hesapla": {
+        "tip": "pm_val_continuous",
+        "goal": "n",
+        "asgari": true,
+        "n_toplam": 904,
+        "bagliyici": "pm_r2_dogr",
+        "olcutler": [
+          {
+            "kod": "pm_r2_dogr",
+            "n": 904,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_citl",
+            "n": 269,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_egim",
+            "n": 898,
+            "yontem": "riley"
+          },
+          {
+            "kod": "pm_artik_varyans",
+            "n": 235,
+            "yontem": "riley"
+          }
+        ]
+      },
+      "hassasiyet": {
+        "hata": "es_yok"
+      }
+    }
+  }
+}
