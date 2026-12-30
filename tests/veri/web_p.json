@@ -2757,6 +2757,828 @@
   }
  },
  {
+  "ad": "kappa_uyum n",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "n",
+   "es": 0.6,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5
+  }
+ },
+ {
+  "ad": "kappa_uyum n degerlendirici=3",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "n",
+   "es": 0.6,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 3,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5
+  }
+ },
+ {
+  "ad": "kappa_uyum n degerlendirici=4",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "n",
+   "es": 0.6,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 4,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5
+  }
+ },
+ {
+  "ad": "kappa_uyum n degerlendirici=5",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "n",
+   "es": 0.6,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 5,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5
+  }
+ },
+ {
+  "ad": "kappa_uyum n degerlendirici=6",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "n",
+   "es": 0.6,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 6,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5
+  }
+ },
+ {
+  "ad": "kappa_uyum n kat_sayisi=3",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "n",
+   "es": 0.6,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 3,
+   "kat_p1": 0.5,
+   "kat_p2": 0.2
+  }
+ },
+ {
+  "ad": "kappa_uyum n kat_sayisi=4",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "n",
+   "es": 0.6,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 4,
+   "kat_p1": 0.5,
+   "kat_p2": 0.2,
+   "kat_p3": 0.15
+  }
+ },
+ {
+  "ad": "kappa_uyum n kat_sayisi=5",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "n",
+   "es": 0.6,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 5,
+   "kat_p1": 0.5,
+   "kat_p2": 0.2,
+   "kat_p3": 0.15,
+   "kat_p4": 0.1
+  }
+ },
+ {
+  "ad": "kappa_uyum n tek yönlü",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "n",
+   "es": 0.6,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5
+  }
+ },
+ {
+  "ad": "kappa_uyum power",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "power",
+   "es": 0.6,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum power degerlendirici=3",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "power",
+   "es": 0.6,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 3,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum power degerlendirici=4",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "power",
+   "es": 0.6,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 4,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum power degerlendirici=5",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "power",
+   "es": 0.6,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 5,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum power degerlendirici=6",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "power",
+   "es": 0.6,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 6,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum power kat_sayisi=3",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "power",
+   "es": 0.6,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 3,
+   "kat_p1": 0.5,
+   "kat_p2": 0.2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum power kat_sayisi=4",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "power",
+   "es": 0.6,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 4,
+   "kat_p1": 0.5,
+   "kat_p2": 0.2,
+   "kat_p3": 0.15,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum power kat_sayisi=5",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "power",
+   "es": 0.6,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 5,
+   "kat_p1": 0.5,
+   "kat_p2": 0.2,
+   "kat_p3": 0.15,
+   "kat_p4": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum power tek yönlü",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "power",
+   "es": 0.6,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum uzlasmaci",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.6,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum uzlasmaci degerlendirici=3",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.6,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 3,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum uzlasmaci degerlendirici=4",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.6,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 4,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum uzlasmaci degerlendirici=5",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.6,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 5,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum uzlasmaci degerlendirici=6",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.6,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 6,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum uzlasmaci kat_sayisi=3",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.6,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 3,
+   "kat_p1": 0.5,
+   "kat_p2": 0.2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum uzlasmaci kat_sayisi=4",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.6,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 4,
+   "kat_p1": 0.5,
+   "kat_p2": 0.2,
+   "kat_p3": 0.15,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum uzlasmaci kat_sayisi=5",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.6,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 5,
+   "kat_p1": 0.5,
+   "kat_p2": 0.2,
+   "kat_p3": 0.15,
+   "kat_p4": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "kappa_uyum uzlasmaci tek yönlü",
+  "p": {
+   "type": "kappa_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.6,
+   "q": 1,
+   "alt": "one.sided",
+   "kappa0": 0.4,
+   "degerlendirici": 2,
+   "kat_sayisi": 2,
+   "kat_p1": 0.5,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa n",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "n",
+   "es": 0.75,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 3,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3
+  }
+ },
+ {
+  "ad": "agirlikli_kappa n agirlik_turu=dogrusal",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "n",
+   "es": 0.75,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "dogrusal",
+   "kat_sayisi": 3,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3
+  }
+ },
+ {
+  "ad": "agirlikli_kappa n kat_sayisi=4",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "n",
+   "es": 0.75,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 4,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "kat_p3": 0.2
+  }
+ },
+ {
+  "ad": "agirlikli_kappa n kat_sayisi=5",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "n",
+   "es": 0.75,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 5,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "kat_p3": 0.2,
+   "kat_p4": 0.1
+  }
+ },
+ {
+  "ad": "agirlikli_kappa n tek yönlü",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "n",
+   "es": 0.75,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 3,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3
+  }
+ },
+ {
+  "ad": "agirlikli_kappa power",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "power",
+   "es": 0.75,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 3,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa power agirlik_turu=dogrusal",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "power",
+   "es": 0.75,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "dogrusal",
+   "kat_sayisi": 3,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa power kat_sayisi=4",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "power",
+   "es": 0.75,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 4,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "kat_p3": 0.2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa power kat_sayisi=5",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "power",
+   "es": 0.75,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 5,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "kat_p3": 0.2,
+   "kat_p4": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa power tek yönlü",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "power",
+   "es": 0.75,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 3,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa uzlasmaci",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "uzlasmaci",
+   "es": 0.75,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 3,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa uzlasmaci agirlik_turu=dogrusal",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "uzlasmaci",
+   "es": 0.75,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "dogrusal",
+   "kat_sayisi": 3,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa uzlasmaci kat_sayisi=4",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "uzlasmaci",
+   "es": 0.75,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 4,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "kat_p3": 0.2,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa uzlasmaci kat_sayisi=5",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "uzlasmaci",
+   "es": 0.75,
+   "q": 1,
+   "alt": "two.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 5,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "kat_p3": 0.2,
+   "kat_p4": 0.1,
+   "n": 50
+  }
+ },
+ {
+  "ad": "agirlikli_kappa uzlasmaci tek yönlü",
+  "p": {
+   "type": "agirlikli_kappa",
+   "goal": "uzlasmaci",
+   "es": 0.75,
+   "q": 1,
+   "alt": "one.sided",
+   "kappa0": 0.4,
+   "agirlik_turu": "kare",
+   "kat_sayisi": 3,
+   "kat_p1": 0.3,
+   "kat_p2": 0.3,
+   "n": 50
+  }
+ },
+ {
+  "ad": "icc_uyum n",
+  "p": {
+   "type": "icc_uyum",
+   "goal": "n",
+   "es": 0.8,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "icc0": 0.5,
+   "degerlendirici": 2,
+   "icc_model": "tek_yonlu"
+  }
+ },
+ {
+  "ad": "icc_uyum n icc_model=tutarlilik",
+  "p": {
+   "type": "icc_uyum",
+   "goal": "n",
+   "es": 0.8,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "icc0": 0.5,
+   "degerlendirici": 2,
+   "icc_model": "tutarlilik"
+  }
+ },
+ {
+  "ad": "icc_uyum n tek yönlü",
+  "p": {
+   "type": "icc_uyum",
+   "goal": "n",
+   "es": 0.8,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "icc0": 0.5,
+   "degerlendirici": 2,
+   "icc_model": "tek_yonlu"
+  }
+ },
+ {
+  "ad": "icc_uyum power",
+  "p": {
+   "type": "icc_uyum",
+   "goal": "power",
+   "es": 0.8,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "icc0": 0.5,
+   "degerlendirici": 2,
+   "icc_model": "tek_yonlu",
+   "n": 50
+  }
+ },
+ {
+  "ad": "icc_uyum power icc_model=tutarlilik",
+  "p": {
+   "type": "icc_uyum",
+   "goal": "power",
+   "es": 0.8,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "icc0": 0.5,
+   "degerlendirici": 2,
+   "icc_model": "tutarlilik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "icc_uyum power tek yönlü",
+  "p": {
+   "type": "icc_uyum",
+   "goal": "power",
+   "es": 0.8,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "icc0": 0.5,
+   "degerlendirici": 2,
+   "icc_model": "tek_yonlu",
+   "n": 50
+  }
+ },
+ {
+  "ad": "icc_uyum uzlasmaci",
+  "p": {
+   "type": "icc_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.8,
+   "q": 1,
+   "alt": "two.sided",
+   "icc0": 0.5,
+   "degerlendirici": 2,
+   "icc_model": "tek_yonlu",
+   "n": 50
+  }
+ },
+ {
+  "ad": "icc_uyum uzlasmaci icc_model=tutarlilik",
+  "p": {
+   "type": "icc_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.8,
+   "q": 1,
+   "alt": "two.sided",
+   "icc0": 0.5,
+   "degerlendirici": 2,
+   "icc_model": "tutarlilik",
+   "n": 50
+  }
+ },
+ {
+  "ad": "icc_uyum uzlasmaci tek yönlü",
+  "p": {
+   "type": "icc_uyum",
+   "goal": "uzlasmaci",
+   "es": 0.8,
+   "q": 1,
+   "alt": "one.sided",
+   "icc0": 0.5,
+   "degerlendirici": 2,
+   "icc_model": "tek_yonlu",
+   "n": 50
+  }
+ },
+ {
+  "ad": "bland_altman n",
+  "p": {
+   "type": "bland_altman",
+   "goal": "n",
+   "es": 7,
+   "alpha": 0.05,
+   "power": 0.8,
+   "ba_ort": 0,
+   "ba_sd": 2.5
+  }
+ },
+ {
+  "ad": "bland_altman power",
+  "p": {
+   "type": "bland_altman",
+   "goal": "power",
+   "es": 7,
+   "alpha": 0.05,
+   "ba_ort": 0,
+   "ba_sd": 2.5,
+   "n": 50
+  }
+ },
+ {
   "ad": "lin_reg n",
   "p": {
    "type": "lin_reg",

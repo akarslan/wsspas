@@ -3,9 +3,14 @@
 * First version of the package: the calculation engine of the WSSPAS web
   application (version 4.x) as an R package. All calculations of the
   application, including the effect size calculators, come from the package.
-* English interface: one `ss_` function for each of 37 tests, plus
+* English interface: one `ss_` function for each of 41 tests, plus
   `power_curve()`, `dist_data()`, `sensitivity_analysis()`, `mcc_adjust()`,
   `budget()`, and `print()` and `plot()` methods.
+* Interrater agreement: `ss_kappa()` (kappa coefficient, 2 to 6 raters and 2 to
+  5 unordered categories), `ss_weighted_kappa()` (two raters, 3 to 5 ordered
+  categories, quadratic or linear weights), `ss_icc()` (intraclass correlation
+  coefficient, one-way and two-way consistency models, exact F test) and
+  `ss_bland_altman()` (Bland-Altman limits of agreement).
 * `compromise_power()`: compromise power analysis (Erdfelder, 1984). For a
   fixed sample size, finds alpha, beta, power and the critical value with
   beta / alpha = q. Equality hypothesis only.

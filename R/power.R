@@ -1632,6 +1632,10 @@ effect_size_range=function(type){
          dep_two_pearson=c(-1,1),
          point_biserial=c(-1,1),
          one_pearson=c(-1,1),
+         kappa_uyum=c(0,1),
+         agirlikli_kappa=c(0,1),
+         icc_uyum=c(0,1),
+         bland_altman=c(0,Inf),
          NULL
   )
 }

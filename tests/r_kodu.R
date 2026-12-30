@@ -1,7 +1,7 @@
 # "R'da tekrarla" kodunun denetimi: r_kodu(p) ile üretilen wsspas çağrısı çalıştırılır.
 # Çağrının iç girdisiyle yapılan hesap, p ile yapılan hesapla birebir aynı olmalıdır.
 # Girdiler: web arayüzünün ürettiği p listeleri (veri/web_p.json, gelistirme/araclar/web_p_uret.mjs)
-# ve taban senaryoları (veri/taban_4.1.0.json). Hesabı hata veren p atlanır (kod gösterilmez).
+# ve taban senaryoları (veri/taban_4.3.0.json). Hesabı hata veren p atlanır (kod gösterilmez).
 # paket/tests klasöründen (R CMD check kendiliğinden çalıştırır):
 #   Rscript r_kodu.R      Beklenen: "Hata sayısı: 0"
 library(wsspas)
@@ -53,7 +53,7 @@ say = 0
 web = jsonlite::fromJSON("veri/web_p.json", simplifyVector=FALSE)
 for(k in web) if(denetle(k$ad, k$p)) say = say + 1
 dogrula("web girdilerinin hepsi R koduyla ifade edilir", ifade_edilemez == 0)
-taban = jsonlite::fromJSON("veri/taban_4.1.0.json", simplifyVector=FALSE)
+taban = jsonlite::fromJSON("veri/taban_4.3.0.json", simplifyVector=FALSE)
 for(ad in names(taban)) if(denetle(ad, taban[[ad]]$girdi)) say = say + 1
 dogrula("denenen hesap sayısı", say >= 400)
 

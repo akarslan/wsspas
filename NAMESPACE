@@ -6,6 +6,7 @@ export(ss_one_mean, ss_paired_means, ss_two_means, ss_mann_whitney, ss_wilcoxon_
        ss_one_prop, ss_two_props, ss_chisq, ss_mcnemar, ss_k_props, ss_cochran_q,
        ss_auc, ss_two_aucs, ss_sensitivity, ss_specificity,
        ss_two_cors, ss_two_dep_cors, ss_point_biserial, ss_one_cor,
+       ss_kappa, ss_weighted_kappa, ss_icc, ss_bland_altman,
        ss_linreg, ss_linreg_r2change, ss_logistic, ss_poisson, ss_ordinal, ss_negbin,
        ss_logrank, ss_cox,
        ss_pred_dev_binary, ss_pred_dev_continuous, ss_pred_dev_survival,

@@ -1,4 +1,4 @@
-# Taban (referans) senaryoları: veri/taban_4.1.0.json içindeki 132 senaryonun girdisiyle hesap ve
+# Taban (referans) senaryoları: veri/taban_4.3.0.json içindeki 147 senaryonun girdisiyle hesap ve
 # hassasiyet çıktıları yeniden üretilir ve kayıtlı çıktıyla birebir (JSON metni olarak) karşılaştırılır.
 # Kullanım (paket/tests klasöründen; R CMD check kendiliğinden çalıştırır): Rscript taban.R
 # Taban dosyası geliştirme paketindeki taban.R ile (yaz) üretilir. Sonucu bilerek değiştiren bir
@@ -20,7 +20,7 @@ attach(mget(ls(asNamespace("wsspas")), envir=asNamespace("wsspas")), name="wsspa
   }
   json = function(x) jsonlite::toJSON(x, auto_unbox=TRUE, digits=NA, null="null", na="null")
 
-  eski = jsonlite::fromJSON("veri/taban_4.1.0.json", simplifyVector=FALSE)
+  eski = jsonlite::fromJSON("veri/taban_4.3.0.json", simplifyVector=FALSE)
   farkli = 0
   for(ad in names(eski)){
     yeni = calistir(eski[[ad]]$girdi)
@@ -32,6 +32,6 @@ attach(mget(ls(asNamespace("wsspas")), envir=asNamespace("wsspas")), name="wsspa
     }
   }
   cat("senaryo:", length(eski), " farklı:", farkli, "\n")
-  if(length(eski) != 132) stop("taban.R: senaryo sayısı 132 olmalı")
+  if(length(eski) != 147) stop("taban.R: senaryo sayısı 147 olmalı")
   if(farkli > 0) stop("taban.R: ", farkli, " senaryo taban sonuçtan farklı")
 }

@@ -106,7 +106,7 @@ yonlu = c("one_sample_t_test", "num_independent_t_test", "MWW_test",
           "logrank_test", "cox_regression")
 aynali = 0
 taban = list()
-if(json_var) taban = jsonlite::fromJSON("veri/taban_4.1.0.json", simplifyVector=FALSE)
+if(json_var) taban = jsonlite::fromJSON("veri/taban_4.3.0.json", simplifyVector=FALSE)
 for(ad in names(taban)){
   g = taban[[ad]]$girdi
   if(!(g$type %in% yonlu) || g$goal != "power") next
@@ -188,7 +188,7 @@ for(p in list(list(type="one_sample_t_test", es=3, alpha=0.05, alt="two.sided", 
 
 # 6. Çoklu karşılaştırma düzeltmesi: düzeltilmiş alfada alt sınır yok (önceden 0.0001'de kırpılıyordu)
 taban_mcc = list()
-if(json_var) taban_mcc = jsonlite::fromJSON("veri/taban_4.1.0.json", simplifyVector=FALSE)
+if(json_var) taban_mcc = jsonlite::fromJSON("veri/taban_4.3.0.json", simplifyVector=FALSE)
 mcc_say = 0
 for(ad in names(taban_mcc)){
   g = taban_mcc[[ad]]$girdi

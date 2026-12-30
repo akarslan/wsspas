@@ -122,6 +122,8 @@ hata_iletileri = c(
   marj_oran_eksik = "Give the expected and reference proportions ('p' and 'p0', 'p1' and 'p2', 'se' and 'se0' or 'sp' and 'sp0') and 'margin'.",
   marj_oran_buyuk = "For a difference in proportions, 'margin' must be less than 1.",
   marj_oran_sinir = "The H0 boundary set by the margin (reference proportion +/- margin) must be between 0 and 1. Reduce 'margin'.",
+  kappa_olasilik = "'probs' must contain positive category probabilities that sum to 1.",
+  ba_sinir = "'delta' must be greater than |mean_diff| + 1.96 * sd, the expected limit of agreement. Otherwise agreement cannot be shown at any sample size.",
   pm_r2_ust = "'csrsquared' must be below the maximum value attainable at this 'prevalence'.",
   yalniz_n_hesabi = "This adjustment is only available when n was computed (call the ss_ function with power, not n).",
   uzlasmaci_marj = "Compromise power analysis is available only for the equality hypothesis.",
@@ -129,12 +131,14 @@ hata_iletileri = c(
   uzlasmaci_cozulemedi = "No alpha with beta / alpha = q could be found for these inputs.",
   uzlasmaci_yok = "This analysis is not available for a compromise power analysis result.",
   dagilim_esdeger = "The distribution plot is not available for equivalence designs, because the two one-sided tests are evaluated together.",
+  dagilim_ba = "The distribution plot is not available for the Bland-Altman method, because the confidence intervals of both limits of agreement are evaluated together.",
   dagilim_tutarsiz = "The distribution plot could not be drawn consistently with the calculated power.",
   dagilim_yok = "The distribution plot is not available for this test."
 )
 
 # H0 altındaki karşılaştırma argümanı (h0_esit iletisi için)
-h0_argumani = c(ss_two_aucs="auc2", ss_two_dep_cors="r13", ss_sensitivity="se0", ss_specificity="sp0")
+h0_argumani = c(ss_two_aucs="auc2", ss_two_dep_cors="r13", ss_sensitivity="se0", ss_specificity="sp0",
+                ss_kappa="kappa0", ss_weighted_kappa="kappa0", ss_icc="icc0")
 
 # Çekirdek hata kodu -> R hatası. fonksiyon: hatayı veren ss_ fonksiyonunun adı
 hata_ver = function(kod, fonksiyon){
@@ -150,7 +154,7 @@ hata_ver = function(kod, fonksiyon){
 etki_turu_en = c(fark="difference", esdeger_fark="equivalence_difference",
                  hr="hr", esdeger_hr="equivalence_hr", gmr="gmr", esdeger_gmr="equivalence_gmr",
                  rr="rr", esdeger_rr="equivalence_rr", or="or", esdeger_or="equivalence_or",
-                 hiz="rate_ratio", esdeger_hiz="equivalence_rate_ratio")
+                 hiz="rate_ratio", esdeger_hiz="equivalence_rate_ratio", uyum="agreement_limit")
 
 # Tahmin modeli ölçüt kodları -> İngilizce
 olcut_en = c(pm_buzulme="shrinkage", pm_iyimserlik="optimism", pm_genel_risk="overall_risk",
@@ -669,6 +673,84 @@ ss_one_cor = function(rho=NULL, rho0=0, n=NULL, power=NULL, alpha=0.05,
 }
 
 # ---------------------------------------------------------------------------
+# Değerlendiriciler arası uyum: n kişi (birim) sayısıdır
+# ---------------------------------------------------------------------------
+
+ss_kappa = function(kappa1=NULL, kappa0=0.4, probs=c(0.5, 0.5), raters=2, n=NULL, power=NULL, alpha=0.05,
+                    alternative=c("two.sided", "one.sided")){
+  alternative = match.arg(alternative)
+  girdiler = as.list(environment())
+  sayilari_denetle(girdiler, c("kappa1", "kappa0", "raters", "n", "power", "alpha"))
+  # probs: bütün kategorilerin olasılıkları (2 ile 5 kategori), toplamı 1
+  if(!is.numeric(probs) || !(length(probs) %in% 2:5) || any(!is.finite(probs)) || any(probs <= 0)){
+    stop("'probs' must give positive probabilities of 2 to 5 categories", call.=FALSE)
+  }
+  if(abs(sum(probs) - 1) > 1e-8) stop("'probs' must sum to 1", call.=FALSE)
+  if(!(raters %in% 2:6)) stop("'raters' must be a whole number from 2 to 6", call.=FALSE)
+  p = temel_p("kappa_uyum", n, power, alpha)
+  p$es = kappa1
+  p$alt = alternative
+  p$kappa0 = kappa0
+  p$degerlendirici = raters
+  p$kat_sayisi = length(probs)
+  # çekirdek son kategoriyi 1 - toplam olarak hesaplar: ilk K - 1 olasılık gönderilir
+  for(i in 1:(length(probs) - 1)) p[[paste0("kat_p", i)]] = probs[i]
+  calistir(p, "ss_kappa", girdiler)
+}
+
+kappa_agirlik_ic = c(quadratic="kare", linear="dogrusal")
+
+ss_weighted_kappa = function(kappa1=NULL, kappa0=0.4, probs=NULL, n=NULL, power=NULL, alpha=0.05,
+                             weights=c("quadratic", "linear"), alternative=c("two.sided", "one.sided")){
+  weights = match.arg(weights)
+  alternative = match.arg(alternative)
+  girdiler = as.list(environment())
+  sayilari_denetle(girdiler, c("kappa1", "kappa0", "n", "power", "alpha"))
+  # probs: bütün sıralı kategorilerin olasılıkları (3 ile 5 kategori), toplamı 1
+  if(!is.numeric(probs) || !(length(probs) %in% 3:5) || any(!is.finite(probs)) || any(probs <= 0)){
+    stop("'probs' must give positive probabilities of 3 to 5 ordered categories", call.=FALSE)
+  }
+  if(abs(sum(probs) - 1) > 1e-8) stop("'probs' must sum to 1", call.=FALSE)
+  p = temel_p("agirlikli_kappa", n, power, alpha)
+  p$es = kappa1
+  p$alt = alternative
+  p$kappa0 = kappa0
+  p$agirlik_turu = unname(kappa_agirlik_ic[weights])
+  p$kat_sayisi = length(probs)
+  # çekirdek son kategoriyi 1 - toplam olarak hesaplar: ilk K - 1 olasılık gönderilir
+  for(i in 1:(length(probs) - 1)) p[[paste0("kat_p", i)]] = probs[i]
+  calistir(p, "ss_weighted_kappa", girdiler)
+}
+
+icc_model_ic = c(oneway="tek_yonlu", consistency="tutarlilik")
+
+ss_icc = function(icc1=NULL, icc0=0.5, raters=2, n=NULL, power=NULL, alpha=0.05,
+                  model=c("oneway", "consistency"), alternative=c("two.sided", "one.sided")){
+  model = match.arg(model)
+  alternative = match.arg(alternative)
+  girdiler = as.list(environment())
+  sayilari_denetle(girdiler, c("icc1", "icc0", "raters", "n", "power", "alpha"))
+  if(raters < 2 || raters > 50 || raters != round(raters)) stop("'raters' must be a whole number from 2 to 50", call.=FALSE)
+  p = temel_p("icc_uyum", n, power, alpha)
+  p$es = icc1
+  p$alt = alternative
+  p$icc0 = icc0
+  p$degerlendirici = raters
+  p$icc_model = unname(icc_model_ic[model])
+  calistir(p, "ss_icc", girdiler)
+}
+
+ss_bland_altman = function(delta=NULL, sd=NULL, mean_diff=0, n=NULL, power=NULL, alpha=0.05){
+  girdiler = as.list(environment())
+  sayilari_denetle(girdiler, c("delta", "sd", "mean_diff", "n", "power", "alpha"))
+  p = temel_p("bland_altman", n, power, alpha)
+  p$es = delta
+  p$ba_ort = mean_diff
+  p$ba_sd = sd
+  calistir(p, "ss_bland_altman", girdiler)
+}
+
+# ---------------------------------------------------------------------------
 # Regresyon
 # ---------------------------------------------------------------------------
 
@@ -1063,6 +1145,8 @@ test_basliklari = c(
   ss_linreg="Linear regression", ss_linreg_r2change="Linear regression, R-squared change",
   ss_logistic="Logistic regression", ss_poisson="Poisson regression", ss_ordinal="Ordinal logistic regression (two groups)",
   ss_negbin="Negative binomial regression (two groups)", ss_logrank="Log-rank test", ss_cox="Cox regression",
+  ss_kappa="Kappa coefficient (interrater agreement)", ss_weighted_kappa="Weighted kappa (interrater agreement)", ss_icc="Intraclass correlation coefficient (ICC)",
+  ss_bland_altman="Bland-Altman limits of agreement",
   ss_pred_dev_binary="Prediction model development, binary outcome",
   ss_pred_dev_continuous="Prediction model development, continuous outcome",
   ss_pred_dev_survival="Prediction model development, survival outcome",

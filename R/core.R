@@ -17,14 +17,18 @@
 #   pE,pC,k  logrank                              psi,k   cox
 #   auc0, auc2, two_auc, ratio, r_pos, r_neg      aucroc
 #   manova_p, lin_k, P0, R2, r13, r23, p0  ilgili testler
+#   kappa0, degerlendirici, kat_sayisi, kat_p1..kat_p4  kappa_uyum
+#   kappa0, agirlik_turu, kat_sayisi, kat_p1..kat_p4    agirlikli_kappa
+#   icc0, degerlendirici, icc_model        icc_uyum
+#   ba_ort, ba_sd (es = kabul edilebilir en büyük fark)  bland_altman
 # ============================================================================
 
 ozel_tipler = c("logrank_test","cox_regression","aucroc","manova_one_way","lin_reg","log_reg","poisson_reg","lin_reg_artis","ord_logit","nb_reg",
-                "ind_two_pearson","dep_two_pearson","point_biserial","one_pearson","sens","spec")
+                "ind_two_pearson","dep_two_pearson","point_biserial","one_pearson","sens","spec","kappa_uyum","agirlikli_kappa","icc_uyum","bland_altman")
 
 # yukarı yuvarlanan türler: genel hipotez testleri + logrank + cox
 yuvarlanmayan_tipler = c("aucroc","manova_one_way","lin_reg","log_reg","poisson_reg","lin_reg_artis","ord_logit","nb_reg",
-                         "ind_two_pearson","dep_two_pearson","point_biserial","one_pearson","sens","spec")
+                         "ind_two_pearson","dep_two_pearson","point_biserial","one_pearson","sens","spec","kappa_uyum","agirlikli_kappa","icc_uyum","bland_altman")
 
 varsayilanlari_doldur = function(p){
   if(is.null(p$alpha)) p$alpha = 0.05
@@ -46,6 +50,14 @@ varsayilanlari_doldur = function(p){
   if(is.null(p$poi_r2)) p$poi_r2 = 0
   if(is.null(p$hesap_yontemi)) p$hesap_yontemi = if(identical(p$type, "one_pearson")) "kesin" else "demidenko"
   if(is.null(p$rho0)) p$rho0 = 0
+  if(is.null(p$kappa0)) p$kappa0 = 0.4
+  if(is.null(p$icc0)) p$icc0 = 0.5
+  if(is.null(p$degerlendirici)) p$degerlendirici = 2
+  if(is.null(p$agirlik_turu)) p$agirlik_turu = "kare"
+  if(is.null(p$kat_sayisi)) p$kat_sayisi = if(identical(p$type, "agirlikli_kappa")) 3 else 2
+  if(is.null(p$kat_p1)) p$kat_p1 = 0.5
+  if(is.null(p$icc_model)) p$icc_model = "tek_yonlu"
+  if(is.null(p$ba_ort)) p$ba_ort = 0
   if(is.null(p$x_dagilim)) p$x_dagilim = "binom"
   if(is.null(p$x_oran)) p$x_oran = 0.5
   if(is.null(p$x_lambda)) p$x_lambda = 1
@@ -532,6 +544,35 @@ girdi_hatasi = function(p){
     if(es == p$rho0) return("kor_esit")
     if(!(p$hesap_yontemi %in% c("kesin","fisher"))) return("gecersiz_girdi")
     if(guc_modu && (is.null(p$n) || p$n < 4)) return("gecersiz_girdi")
+  }else if(tip == "kappa_uyum"){
+    if(es < 0 || es >= 1) return("aralik_disi")
+    if(p$kappa0 < 0 || p$kappa0 >= 1) return("gecersiz_girdi")
+    if(es == p$kappa0) return("h0_esit")
+    if(!(p$degerlendirici %in% 2:6) || !(p$kat_sayisi %in% 2:5)) return("gecersiz_girdi")
+    for(i in 1:(p$kat_sayisi - 1)) if(is.null(p[[paste0("kat_p", i)]])) return("kappa_olasilik")
+    if(any(kappa_oranlar(p) <= 1e-9)) return("kappa_olasilik")
+    if(guc_modu && (is.null(p$n) || p$n < 2)) return("gecersiz_girdi")
+  }else if(tip == "agirlikli_kappa"){
+    if(es < 0 || es > 0.999) return("aralik_disi")
+    if(p$kappa0 < 0 || p$kappa0 >= 1) return("gecersiz_girdi")
+    if(es == p$kappa0) return("h0_esit")
+    if(!(p$agirlik_turu %in% c("kare", "dogrusal")) || !(p$kat_sayisi %in% 3:5)) return("gecersiz_girdi")
+    for(i in 1:(p$kat_sayisi - 1)) if(is.null(p[[paste0("kat_p", i)]])) return("kappa_olasilik")
+    if(any(kappa_oranlar(p) <= 1e-9)) return("kappa_olasilik")
+    if(guc_modu && (is.null(p$n) || p$n < 2)) return("gecersiz_girdi")
+  }else if(tip == "icc_uyum"){
+    if(es < 0 || es >= 1) return("aralik_disi")
+    if(p$icc0 < 0 || p$icc0 >= 1) return("gecersiz_girdi")
+    if(es == p$icc0) return("h0_esit")
+    if(p$degerlendirici < 2 || p$degerlendirici > 50 || p$degerlendirici != round(p$degerlendirici)) return("gecersiz_girdi")
+    if(!(p$icc_model %in% c("tek_yonlu", "tutarlilik"))) return("gecersiz_girdi")
+    if(guc_modu && (is.null(p$n) || p$n < 2)) return("gecersiz_girdi")
+  }else if(tip == "bland_altman"){
+    if(es < 0) return("aralik_disi")
+    if(is.null(p$ba_sd) || p$ba_sd <= 0) return("marj_sd")
+    # uyum sınırları H1 altında delta'nın içinde olmalı, yoksa güç hiçbir örneklemde hedefe ulaşmaz
+    if(es <= abs(p$ba_ort) + ba_z * p$ba_sd) return("ba_sinir")
+    if(guc_modu && (is.null(p$n) || p$n < 3)) return("gecersiz_girdi")
   }else if(tip == "sens" || tip == "spec"){
     if(es <= 0 || es >= 1 || p$p0 <= 0 || p$p0 >= 1) return("gecersiz_girdi")
     if(es == p$p0) return("h0_esit")
@@ -744,6 +785,29 @@ cekirdek = function(p, es, alpha, n=NULL, power=NULL){
     sonuc$n = r$n
     sonuc$guc = r$power
 
+  }else if(tip == "kappa_uyum"){
+    r = power.kappa(kappa1=es, kappa0=p$kappa0, oranlar=kappa_oranlar(p), m=p$degerlendirici,
+                    n=n, power=power, sig.level=alpha, alternative=alt)
+    sonuc$n = r$n
+    sonuc$guc = r$power
+
+  }else if(tip == "agirlikli_kappa"){
+    r = power.agirlikli.kappa(kappa1=es, kappa0=p$kappa0, oranlar=kappa_oranlar(p), agirlik=p$agirlik_turu,
+                              n=n, power=power, sig.level=alpha, alternative=alt)
+    sonuc$n = r$n
+    sonuc$guc = r$power
+
+  }else if(tip == "icc_uyum"){
+    r = power.icc(icc1=es, icc0=p$icc0, k=p$degerlendirici, model=p$icc_model,
+                  n=n, power=power, sig.level=alpha, alternative=alt)
+    sonuc$n = r$n
+    sonuc$guc = r$power
+
+  }else if(tip == "bland_altman"){
+    r = power.bland.altman(delta=es, ort=p$ba_ort, ss=p$ba_sd, n=n, power=power, sig.level=alpha)
+    sonuc$n = r$n
+    sonuc$guc = r$power
+
   }else if(tip == "one_pearson"){
     r = power.cor.tek(rho1=es, rho0=p$rho0, n=n, power=power, sig.level=alpha,
                       yontem=p$hesap_yontemi, alternative=alt)
@@ -830,6 +894,10 @@ es_h0 = function(p){
   if(tip == "aucroc") return(if(isTRUE(p$two_auc)) p$auc2 else p$auc0)
   if(tip %in% c("sens","spec")) return(p$p0)
   if(tip == "one_pearson") return(p$rho0)
+  if(tip == "kappa_uyum" || tip == "agirlikli_kappa") return(p$kappa0)
+  if(tip == "icc_uyum") return(p$icc0)
+  # Bland-Altman: gerçek uyum sınırı, delta bundan büyük olmalıdır
+  if(tip == "bland_altman") return(abs(p$ba_ort) + ba_z * p$ba_sd)
   if(tip == "dep_two_pearson") return(p$r13)
   0
 }
@@ -853,6 +921,8 @@ en_kucuk_es = function(p, hedef=0.8){
   }else{
     sinir = if(yon > 0) aralik[2] else aralik[1]
     t_ust = if(is.finite(sinir)) abs(sinir - h0) * (1 - 1e-9) else 10
+    # delta ham birimdedir: arama sınırı standart sapmaya göre
+    if(tip == "bland_altman") t_ust = 1000 * p$ba_sd
   }
   guc = function(t){
     pe = p
@@ -1109,6 +1179,8 @@ toplam_n = function(p, r){
 uzlasmaci_hazirla = function(p){
   if(p$type %in% pm_tipleri) return(list(hata="desteklenmiyor"))
   if(marj_uygula(p)) return(list(hata="uzlasmaci_marj"))
+  # Bland-Altman kararı güven aralıklarına dayanır, alfa 1. tip hata olasılığı değildir
+  if(p$type == "bland_altman") return(list(hata="desteklenmiyor"))
   q = p$q
   if(!is.numeric(q) || length(q) != 1 || !is.finite(q) || q <= 0) return(list(hata="uzlasmaci_q"))
   # Girdi denetimi güç hesabı biçiminde yapılır, alfa için geçici olarak 0.5 kullanılır
@@ -1193,6 +1265,7 @@ hesapla = function(p){
       if(!is.null(p$marj_oranli)) cikti$es_min_tur = if(p$hipotez == "esdegerlik") paste0("esdeger_", p$marj_oranli) else p$marj_oranli
     }else{
       duy = if(uzlasmaci) NULL else tryCatch(en_kucuk_es(p, 0.8), error=function(e) NULL)
+      if(tip == "bland_altman" && !is.null(duy)) cikti$es_min_tur = "uyum"
     }
     if(!is.null(duy) && marj_uygula(p) && p$hipotez == "esdegerlik"){
       # eşdeğerlikte mutlak değer aşağı yuvarlanır (gösterilen değerde güç en az %80)
@@ -1333,6 +1406,20 @@ referans_listesi = function(p){
     deg = ilk_dort(es, adaylar)
     return(list(alan="es", degerler=deg, etiketler=paste0("\u03c1=", round(deg,2))))
   }
+  if(tip %in% c("kappa_uyum", "agirlikli_kappa", "icc_uyum")){
+    h0 = es_h0(p)
+    adaylar = h0 + sign(es - h0) * c(0.1, 0.2, 0.3, 0.4)
+    adaylar = adaylar[adaylar > 0 & adaylar < 1]
+    deg = ilk_dort(es, adaylar)
+    simge = if(tip == "icc_uyum") "ICC=" else "\u03ba="
+    return(list(alan="es", degerler=deg, etiketler=paste0(simge, round(deg,3))))
+  }
+  if(tip == "bland_altman"){
+    adaylar = es * c(0.9, 1.1, 1.25)
+    adaylar = adaylar[adaylar > es_h0(p)]
+    deg = ilk_dort(es, adaylar)
+    return(list(alan="es", degerler=deg, etiketler=paste0("\u0394=", signif(deg, 4))))
+  }
   if(tip == "point_biserial"){
     deg = ilk_dort(es, c(0.1, 0.3, 0.5, 0.7))
     return(list(alan="es", degerler=deg, etiketler=paste0("r_pb=", round(deg,2))))
@@ -1366,7 +1453,8 @@ en_kucuk_n = function(p, istenen){
   if(tip == "poisson_reg" || tip == "log_reg" || tip == "ord_logit" || tip == "nb_reg") alt_sinir = 4
   if(tip == "lin_reg_artis") alt_sinir = p$lin_k + 2
   if(tip %in% c("ind_two_pearson","dep_two_pearson","point_biserial","one_pearson")) alt_sinir = 4
-  if(tip == "sens" || tip == "spec") alt_sinir = 2
+  if(tip %in% c("sens", "spec", "kappa_uyum", "agirlikli_kappa", "icc_uyum")) alt_sinir = 2
+  if(tip == "bland_altman") alt_sinir = 3
   max(alt_sinir, istenen)
 }
 

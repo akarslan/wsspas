@@ -17,7 +17,7 @@ remotes::install_github("akarslan/wsspas@v0.1.0")
 
 ## Coverage
 
-One `ss_` function for each of 37 tests. Each function computes the sample size (give `power`) or the power (give `n`).
+One `ss_` function for each of 41 tests. Each function computes the sample size (give `power`) or the power (give `n`).
 
 | Area | Functions |
 |---|---|
@@ -26,6 +26,7 @@ One `ss_` function for each of 37 tests. Each function computes the sample size 
 | Proportions | `ss_one_prop`, `ss_two_props`, `ss_chisq`, `ss_mcnemar`, `ss_k_props`, `ss_cochran_q` |
 | Diagnostic accuracy | `ss_auc`, `ss_two_aucs`, `ss_sensitivity`, `ss_specificity` |
 | Correlation | `ss_one_cor`, `ss_two_cors`, `ss_two_dep_cors`, `ss_point_biserial` |
+| Interrater agreement | `ss_kappa`, `ss_weighted_kappa`, `ss_icc`, `ss_bland_altman` |
 | Regression | `ss_linreg`, `ss_linreg_r2change`, `ss_logistic`, `ss_poisson`, `ss_ordinal`, `ss_negbin` |
 | Survival | `ss_logrank`, `ss_cox` |
 | Prediction models | `ss_pred_dev_binary`, `ss_pred_dev_continuous`, `ss_pred_dev_survival`, `ss_pred_val_binary`, `ss_pred_val_continuous` |

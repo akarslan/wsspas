@@ -238,6 +238,40 @@ r_kodu = function(p){
     a$rho0 = p$rho0
     a$alternative = p$alt
     if(!is.null(p$hesap_yontemi)) a$method = if(p$hesap_yontemi == "kesin") "exact" else "fisher"
+  }else if(tip == "kappa_uyum"){
+    fn = "ss_kappa"
+    a$kappa1 = p$es
+    a$kappa0 = p$kappa0
+    a$raters = p$degerlendirici
+    k = if(is.null(p$kat_sayisi)) 2 else as.numeric(p$kat_sayisi)
+    olasiliklar = numeric(0)
+    for(i in 1:(k - 1)) olasiliklar = c(olasiliklar, as.numeric(p[[paste0("kat_p", i)]]))
+    # son kategori çekirdekteki gibi 1 - toplam
+    a$probs = c(olasiliklar, 1 - sum(olasiliklar))
+    a$alternative = p$alt
+  }else if(tip == "agirlikli_kappa"){
+    fn = "ss_weighted_kappa"
+    a$kappa1 = p$es
+    a$kappa0 = p$kappa0
+    k = if(is.null(p$kat_sayisi)) 3 else as.numeric(p$kat_sayisi)
+    olasiliklar = numeric(0)
+    for(i in 1:(k - 1)) olasiliklar = c(olasiliklar, as.numeric(p[[paste0("kat_p", i)]]))
+    # son kategori çekirdekteki gibi 1 - toplam
+    a$probs = c(olasiliklar, 1 - sum(olasiliklar))
+    if(!is.null(p$agirlik_turu)) a$weights = r_ters(p$agirlik_turu, kappa_agirlik_ic)
+    a$alternative = p$alt
+  }else if(tip == "icc_uyum"){
+    fn = "ss_icc"
+    a$icc1 = p$es
+    a$icc0 = p$icc0
+    a$raters = p$degerlendirici
+    if(!is.null(p$icc_model)) a$model = r_ters(p$icc_model, icc_model_ic)
+    a$alternative = p$alt
+  }else if(tip == "bland_altman"){
+    fn = "ss_bland_altman"
+    a$delta = p$es
+    a$sd = p$ba_sd
+    a$mean_diff = p$ba_ort
   }else if(tip == "lin_reg"){
     fn = "ss_linreg"
     a$f2 = p$es

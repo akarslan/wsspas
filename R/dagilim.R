@@ -164,6 +164,8 @@ dagilim_verisi = function(p){
 
   # Eşdeğerlik (iki tek yönlü test): iki kritik değerli çizim henüz yok
   if(marj_uygula(p) && p$hipotez == "esdegerlik") return(list(hata="dagilim_esdeger"))
+  # Bland-Altman: karar iki uyum sınırının güven aralığına birlikte dayanır, tek bir test istatistiği yoktur
+  if(p$type == "bland_altman") return(list(hata="dagilim_ba"))
 
   n = dagilim_n(p)
   guc_rapor = cekirdek(p, p$es, p$alpha, n=n, power=NULL)$guc
