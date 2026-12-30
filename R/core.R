@@ -554,7 +554,7 @@ girdi_hatasi = function(p){
     if(guc_modu && (is.null(p$n) || p$n < 2)) return("gecersiz_girdi")
   }else if(tip == "agirlikli_kappa"){
     if(es < 0 || es > 0.999) return("aralik_disi")
-    if(p$kappa0 < 0 || p$kappa0 >= 1) return("gecersiz_girdi")
+    if(p$kappa0 < 0 || p$kappa0 > 0.999) return("gecersiz_girdi")
     if(es == p$kappa0) return("h0_esit")
     if(!(p$agirlik_turu %in% c("kare", "dogrusal")) || !(p$kat_sayisi %in% 3:5)) return("gecersiz_girdi")
     for(i in 1:(p$kat_sayisi - 1)) if(is.null(p[[paste0("kat_p", i)]])) return("kappa_olasilik")
@@ -953,7 +953,10 @@ en_kucuk_es = function(p, hedef=0.8){
       g = guc(ust)
       if(!is.na(g) && g >= hedef) break
       if(!is.na(g)) alt = ust
-      if(ust >= t_ust) return(list(deger=NA, yon=yon))  # bu n ile hedef güce ulaşılamıyor
+      if(ust >= t_ust){
+        if(is.na(g)) return(NULL)            # sınırda güç hesaplanamadı: sonuç verilmez
+        return(list(deger=NA, yon=yon))      # bu n ile hedef güce ulaşılamıyor
+      }
       ust = min(ust * 2, t_ust)
     }
   }

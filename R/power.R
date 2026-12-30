@@ -277,33 +277,37 @@ logit_varyans=function(beta1, beta0, aile, par){
     e = sum(xs*agirlik)
     f = sum(xs^2*agirlik)
   }else{
-    # sürekli dağılımlar: yoğunluk ve integral sınırları
+    # sürekli dağılımlar: x = merkez + olcek * u. İntegral standart u üzerinden alınır, varyans sonda
+    # x ölçeğine çevrilir. X çok dar ya da çok küçük ölçekliyken integral böylece hassas kalır.
+    donusum = function(y) y
     if(aile == "ustel"){
-      yogunluk = function(x) dexp(x, par[1])
-      donusum = function(y) y
-      alt = 0; ust = Inf
+      merkez = 0; olcek = 1/par[1]
+      yogunluk = function(y) dexp(y)
+      alt = 0; ust = 60
     }else if(aile == "lognormal"){
-      # x = exp(y), y ~ N(ort, sd): integral y üzerinden
-      yogunluk = function(y) dnorm(y, par[1], par[2])
-      donusum = function(y) exp(y)
-      alt = par[1] - 14*par[2]; ust = par[1] + 14*par[2]
+      # x = exp(ort + sd * y), y ~ N(0, 1)
+      merkez = exp(par[1]); olcek = exp(par[1])*par[2]
+      yogunluk = function(y) dnorm(y)
+      donusum = function(y) expm1(par[2]*y)/par[2]
+      alt = -14; ust = 14
     }else if(aile == "normal"){
-      yogunluk = function(x) dnorm(x, par[1], par[2])
-      donusum = function(y) y
-      alt = par[1] - 14*par[2]; ust = par[1] + 14*par[2]
+      merkez = par[1]; olcek = par[2]
+      yogunluk = function(y) dnorm(y)
+      alt = -14; ust = 14
     }else if(aile == "duzgun"){
-      yogunluk = function(x) dunif(x, par[1], par[2])
-      donusum = function(y) y
-      alt = par[1]; ust = par[2]
+      merkez = par[1]; olcek = par[2] - par[1]
+      yogunluk = function(y) rep(1, length(y))
+      alt = 0; ust = 1
     }else{
       stop("poisson_param")
     }
-    g0 = function(y) w(donusum(y))*yogunluk(y)
+    g0 = function(y) w(merkez + olcek*donusum(y))*yogunluk(y)
     g1 = function(y) donusum(y)*g0(y)
     g2 = function(y) donusum(y)^2*g0(y)
-    d = integrate(g0, alt, ust, subdivisions=1000L)$value
-    e = integrate(g1, alt, ust, subdivisions=1000L)$value
-    f = integrate(g2, alt, ust, subdivisions=1000L)$value
+    d = integrate(g0, alt, ust, rel.tol=1e-10, subdivisions=1000L)$value
+    e = integrate(g1, alt, ust, rel.tol=1e-10, subdivisions=1000L)$value
+    f = integrate(g2, alt, ust, rel.tol=1e-10, subdivisions=1000L)$value
+    return(d/(d*f - e^2)/olcek^2)
   }
   d/(d*f - e^2)
 }
@@ -518,12 +522,17 @@ poisson_momentler=function(beta1, taban, aile, par){
       e = taban*exp(m + s^2/2)
       f = taban*exp(2*m + 2*s^2)
     }else{
-      g0 = function(x) taban*exp(beta1*x)*dlnorm(x, m, s)
-      g1 = function(x) x*g0(x)
-      g2 = function(x) x^2*g0(x)
-      d = integrate(g0, 0, Inf, subdivisions=1000L)$value
-      e = integrate(g1, 0, Inf, subdivisions=1000L)$value
-      f = integrate(g2, 0, Inf, subdivisions=1000L)$value
+      # x = exp(m + s y), y ~ N(0, 1). İntegral u = (x - exp(m)) / (s exp(m)) momentleri üzerinden alınır,
+      # x ölçeğinde dar dağılımlarda tepe atlanabilir.
+      olcek = exp(m)*s
+      u = function(y) expm1(s*y)/s
+      g0 = function(y) taban*exp(beta1*exp(m + s*y))*dnorm(y)
+      g1 = function(y) u(y)*g0(y)
+      g2 = function(y) u(y)^2*g0(y)
+      d = integrate(g0, -14, 14, rel.tol=1e-10, subdivisions=1000L)$value
+      e = integrate(g1, -14, 14, rel.tol=1e-10, subdivisions=1000L)$value
+      f = integrate(g2, -14, 14, rel.tol=1e-10, subdivisions=1000L)$value
+      return(d/(d*f - e^2)/olcek^2)
     }
   }else if(aile == "normal"){
     m = par[1]; s = par[2]
@@ -539,12 +548,14 @@ poisson_momentler=function(beta1, taban, aile, par){
     f = sum(xs^2*agirlik)
   }else if(aile == "duzgun"){
     a = par[1]; b = par[2]
-    g0 = function(x) taban*exp(beta1*x)/(b-a)
-    g1 = function(x) x*g0(x)
-    g2 = function(x) x^2*g0(x)
-    d = integrate(g0, a, b)$value
-    e = integrate(g1, a, b)$value
-    f = integrate(g2, a, b)$value
+    # x = a + (b - a) u, u ~ U(0, 1)
+    g0 = function(u) taban*exp(beta1*(a + (b-a)*u))
+    g1 = function(u) u*g0(u)
+    g2 = function(u) u^2*g0(u)
+    d = integrate(g0, 0, 1, rel.tol=1e-10)$value
+    e = integrate(g1, 0, 1, rel.tol=1e-10)$value
+    f = integrate(g2, 0, 1, rel.tol=1e-10)$value
+    return(d/(d*f - e^2)/(b-a)^2)
   }else{
     stop("poisson_param")
   }
@@ -816,7 +827,12 @@ guc.esdeger.t = function(d, m, n1, tasarim="tek", k=1, sig.level=0.05, df_eksi=0
     yogunluk[!is.finite(yogunluk)] = 0
     (pnorm(ust) - pnorm(alt)) * yogunluk
   }
-  deger = integrate(icerik, 0, u_ust, rel.tol=1e-10, subdivisions=1000L)$value
+  # u yalnız dağılımının 1e-18 kuyrukları arasında taranır. Büyük örneklemde yoğunluk 1'in çok dar bir
+  # çevresindedir, 0'dan başlayan integral tepeyi atlayabilir.
+  bas = sqrt(qchisq(1e-18, o$sd) / o$sd)
+  son = min(u_ust, sqrt(qchisq(1e-18, o$sd, lower.tail=FALSE) / o$sd))
+  if(bas >= son) return(0)
+  deger = integrate(icerik, bas, son, rel.tol=1e-10, subdivisions=1000L)$value
   max(0, min(1, deger))
 }
 
@@ -938,7 +954,9 @@ guc.marj.oranli = function(hipotez, d, m, n1, q2, olcek, k=1, sig.level=0.025, d
     a_sinir = (z * se0_alt - ortalama[1]) / sa
     b_sinir = (-z * se0_ust - ortalama[2]) / sb
     icerik = function(u) dnorm(u) * pnorm((b_sinir - rho * u) / sqrt(1 - rho^2))
-    g = integrate(icerik, a_sinir, Inf, rel.tol=1e-10, subdivisions=1000L)$value
+    # sınır çok küçükken integral tepeyi atlamasın diye standart normalin [-40, 40] aralığı taranır
+    if(a_sinir >= 40) return(0)
+    g = integrate(icerik, max(a_sinir, -40), 40, rel.tol=1e-10, subdivisions=1000L)$value
     return(max(0, min(1, g)))
   }
   # lehte yön: yüksek değer iyiyse oran büyür (ust), düşükse küçülür (alt)
@@ -1266,20 +1284,36 @@ hiperg_yarim = function(cc, z){
   toplam
 }
 
-kor_yogunluk = function(r, rho, n){
-  log_sabit = log(n - 2) + lgamma(n - 1) - 0.5 * log(2 * pi) - lgamma(n - 0.5)
-  log_f = log_sabit + (n - 1) / 2 * log(1 - rho^2) + (n - 4) / 2 * log(1 - r^2) -
-          (n - 1.5) * log(1 - rho * r)
-  exp(log_f) * hiperg_yarim(n - 0.5, (1 + rho * r) / 2)
-}
-
-# P(R <= x) ve P(R > x), sayısal integral
+# P(R <= x) ve P(R > x), sayısal integral.
+# Fisher ölçeğinde alınır: r = tanh(z), m = atanh(rho). Yoğunluk bu ölçekte
+#   sabit x sqrt(cosh(z) / cosh(m)) x cosh(z - m)^-(n - 1.5) x 2F1
+# biçimindedir. r ölçeğinde rho 1'e yakınken ya da n büyükken yoğunluk çok daralır ve integral tepeyi
+# atlayabilir. Bu yüzden yalnız m'nin çevresindeki, dışında yoğunluğun e^-46'nın altında kaldığı aralık
+# m'den ikiye bölünerek taranır.
 kor_dagilim = function(x, rho, n, alt_kuyruk=TRUE){
   if(x <= -1) return(if(alt_kuyruk) 0 else 1)
   if(x >= 1) return(if(alt_kuyruk) 1 else 0)
-  f = function(r) kor_yogunluk(r, rho, n)
-  if(alt_kuyruk) return(min(1, integrate(f, -1, x, rel.tol=1e-10, subdivisions=500L)$value))
-  min(1, integrate(f, x, 1, rel.tol=1e-10, subdivisions=500L)$value)
+  m = atanh(rho)
+  log_sabit = log(n - 2) + lgamma(n - 1) - 0.5 * log(2 * pi) - lgamma(n - 0.5)
+  f = function(z){
+    exp(log_sabit + 0.5 * (log(cosh(z)) - log(cosh(m))) - (n - 1.5) * log(cosh(z - m))) *
+      hiperg_yarim(n - 0.5, (1 + rho * tanh(z)) / 2)
+  }
+  genislik = acosh(exp(46 / (n - 2)))
+  if(alt_kuyruk){
+    bas = m - genislik
+    son = min(atanh(x), m + genislik)
+  }else{
+    bas = max(atanh(x), m - genislik)
+    son = m + genislik
+  }
+  if(bas >= son) return(0)
+  sinirlar = c(bas, if(bas < m && m < son) m, son)
+  toplam = 0
+  for(i in 1:(length(sinirlar) - 1)){
+    toplam = toplam + integrate(f, sinirlar[i], sinirlar[i + 1], rel.tol=1e-10, subdivisions=500L)$value
+  }
+  min(1, toplam)
 }
 
 # H0 altındaki kritik r değeri: P(R > r_c) = olasilik (üst kuyruk)
@@ -1633,7 +1667,7 @@ effect_size_range=function(type){
          point_biserial=c(-1,1),
          one_pearson=c(-1,1),
          kappa_uyum=c(0,1),
-         agirlikli_kappa=c(0,1),
+         agirlikli_kappa=c(0,0.999),  # girdi_hatasi ile aynı üst sınır
          icc_uyum=c(0,1),
          bland_altman=c(0,Inf),
          NULL
