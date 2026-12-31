@@ -272,6 +272,18 @@ r_kodu = function(p){
     a$delta = p$es
     a$sd = p$ba_sd
     a$mean_diff = p$ba_ort
+  }else if(tip == "cronbach_alfa"){
+    fn = "ss_cronbach"
+    a$cronbach1 = p$es
+    a$cronbach0 = p$cronbach0
+    a$items = p$madde_sayisi
+    a$alternative = p$alt
+  }else if(tip == "dfa_rmsea"){
+    fn = "ss_cfa"
+    a$rmsea1 = p$es
+    a$rmsea0 = p$rmsea0
+    a$items = p$madde_sayisi
+    if(identical(p$sd_yontemi, "elle")) a$df = p$dfa_sd else a$factors = p$dfa_faktor
   }else if(tip == "lin_reg"){
     fn = "ss_linreg"
     a$f2 = p$es

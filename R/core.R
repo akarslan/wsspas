@@ -21,14 +21,18 @@
 #   kappa0, agirlik_turu, kat_sayisi, kat_p1..kat_p4    agirlikli_kappa
 #   icc0, degerlendirici, icc_model        icc_uyum
 #   ba_ort, ba_sd (es = kabul edilebilir en büyük fark)  bland_altman
+#   cronbach0, madde_sayisi (es = beklenen alfa)         cronbach_alfa
+#   rmsea0, madde_sayisi, sd_yontemi, dfa_faktor, dfa_sd (es = H1 altındaki RMSEA)  dfa_rmsea
 # ============================================================================
 
 ozel_tipler = c("logrank_test","cox_regression","aucroc","manova_one_way","lin_reg","log_reg","poisson_reg","lin_reg_artis","ord_logit","nb_reg",
-                "ind_two_pearson","dep_two_pearson","point_biserial","one_pearson","sens","spec","kappa_uyum","agirlikli_kappa","icc_uyum","bland_altman")
+                "ind_two_pearson","dep_two_pearson","point_biserial","one_pearson","sens","spec","kappa_uyum","agirlikli_kappa","icc_uyum","bland_altman",
+                "cronbach_alfa","dfa_rmsea")
 
 # yukarı yuvarlanan türler: genel hipotez testleri + logrank + cox
 yuvarlanmayan_tipler = c("aucroc","manova_one_way","lin_reg","log_reg","poisson_reg","lin_reg_artis","ord_logit","nb_reg",
-                         "ind_two_pearson","dep_two_pearson","point_biserial","one_pearson","sens","spec","kappa_uyum","agirlikli_kappa","icc_uyum","bland_altman")
+                         "ind_two_pearson","dep_two_pearson","point_biserial","one_pearson","sens","spec","kappa_uyum","agirlikli_kappa","icc_uyum","bland_altman",
+                "cronbach_alfa","dfa_rmsea")
 
 varsayilanlari_doldur = function(p){
   if(is.null(p$alpha)) p$alpha = 0.05
@@ -58,6 +62,10 @@ varsayilanlari_doldur = function(p){
   if(is.null(p$kat_p1)) p$kat_p1 = 0.5
   if(is.null(p$icc_model)) p$icc_model = "tek_yonlu"
   if(is.null(p$ba_ort)) p$ba_ort = 0
+  if(is.null(p$cronbach0)) p$cronbach0 = 0.7
+  if(is.null(p$rmsea0)) p$rmsea0 = 0.05
+  if(is.null(p$sd_yontemi)) p$sd_yontemi = "model"
+  if(is.null(p$dfa_faktor)) p$dfa_faktor = 1
   if(is.null(p$x_dagilim)) p$x_dagilim = "binom"
   if(is.null(p$x_oran)) p$x_oran = 0.5
   if(is.null(p$x_lambda)) p$x_lambda = 1
@@ -573,6 +581,28 @@ girdi_hatasi = function(p){
     # uyum sınırları H1 altında delta'nın içinde olmalı, yoksa güç hiçbir örneklemde hedefe ulaşmaz
     if(es <= abs(p$ba_ort) + ba_z * p$ba_sd) return("ba_sinir")
     if(guc_modu && (is.null(p$n) || p$n < 3)) return("gecersiz_girdi")
+  }else if(tip == "cronbach_alfa"){
+    if(es <= 0 || es >= 1) return("aralik_disi")
+    if(p$cronbach0 < 0 || p$cronbach0 >= 1) return("gecersiz_girdi")
+    if(es == p$cronbach0) return("h0_esit")
+    if(is.null(p$madde_sayisi) || p$madde_sayisi < 2 || p$madde_sayisi > 200 || p$madde_sayisi != round(p$madde_sayisi)) return("madde_sayisi")
+    if(guc_modu && (is.null(p$n) || p$n < 2)) return("gecersiz_girdi")
+  }else if(tip == "dfa_rmsea"){
+    if(es <= 0 || es > 0.5) return("aralik_disi")
+    if(p$rmsea0 < 0 || p$rmsea0 > 0.5) return("gecersiz_girdi")
+    if(es == p$rmsea0) return("h0_esit")
+    if(is.null(p$madde_sayisi) || p$madde_sayisi < 3 || p$madde_sayisi > 200 || p$madde_sayisi != round(p$madde_sayisi)) return("madde_sayisi")
+    if(!(p$sd_yontemi %in% c("model", "elle"))) return("gecersiz_girdi")
+    if(p$sd_yontemi == "model"){
+      # tanımlanabilirlik: faktör başına en az 2 madde, serbestlik derecesi en az 1
+      if(p$dfa_faktor < 1 || p$dfa_faktor != round(p$dfa_faktor) || p$madde_sayisi < 2 * p$dfa_faktor) return("dfa_model")
+      if(dfa_sd_bul(p) < 1) return("dfa_model")
+    }else{
+      # en büyük serbestlik derecesi: maddelerin ilişkisiz olduğu model, k (k - 1) / 2
+      if(is.null(p$dfa_sd) || p$dfa_sd < 1 || p$dfa_sd != round(p$dfa_sd) || p$dfa_sd > p$madde_sayisi * (p$madde_sayisi - 1) / 2) return("dfa_sd_aralik")
+    }
+    # n madde sayısını aşmazsa örneklem kovaryans matrisi tekildir, en çok olabilirlik kestirimi yapılamaz
+    if(guc_modu && (is.null(p$n) || p$n <= p$madde_sayisi)) return("dfa_n_az")
   }else if(tip == "sens" || tip == "spec"){
     if(es <= 0 || es >= 1 || p$p0 <= 0 || p$p0 >= 1) return("gecersiz_girdi")
     if(es == p$p0) return("h0_esit")
@@ -713,6 +743,9 @@ cekirdek = function(p, es, alpha, n=NULL, power=NULL){
     r = power.aucroc2(auc1=es, auc2=p$auc2, r_pos=p$r_pos, r_neg=p$r_neg,
                       ratio=p$ratio, n=n, power=power,
                       sig.level=alpha, alternative=alt)
+    # güç modu en az 2 hasta ister, bulunan n de en az 2'dir
+    if(is.null(n) && r$n_pos < 2) r = power.aucroc2(auc1=es, auc2=p$auc2, r_pos=p$r_pos, r_neg=p$r_neg,
+                                                    ratio=p$ratio, n=2, sig.level=alpha, alternative=alt)
     sonuc$n = r$n_pos
     sonuc$n_neg = r$n_neg
     sonuc$n_toplam = r$n
@@ -721,6 +754,7 @@ cekirdek = function(p, es, alpha, n=NULL, power=NULL){
   }else if(tip == "aucroc"){
     r = power.aucroc(auc=es, auc0=p$auc0, r=p$ratio, n=n, power=power,
                      sig.level=alpha, alternative=alt)
+    if(is.null(n) && r$n_pos < 2) r = power.aucroc(auc=es, auc0=p$auc0, r=p$ratio, n=2, sig.level=alpha, alternative=alt)
     sonuc$n = r$n_pos
     sonuc$n_neg = r$n_neg
     sonuc$n_toplam = r$n
@@ -803,6 +837,16 @@ cekirdek = function(p, es, alpha, n=NULL, power=NULL){
     sonuc$n = r$n
     sonuc$guc = r$power
 
+  }else if(tip == "cronbach_alfa"){
+    r = power.cronbach(alfa1=es, alfa0=p$cronbach0, k=p$madde_sayisi, n=n, power=power, sig.level=alpha, alternative=alt)
+    sonuc$n = r$n
+    sonuc$guc = r$power
+
+  }else if(tip == "dfa_rmsea"){
+    r = power.dfa(rmsea1=es, rmsea0=p$rmsea0, sd=dfa_sd_bul(p), en_az=p$madde_sayisi + 1, n=n, power=power, sig.level=alpha)
+    sonuc$n = r$n
+    sonuc$guc = r$power
+
   }else if(tip == "bland_altman"){
     r = power.bland.altman(delta=es, ort=p$ba_ort, ss=p$ba_sd, n=n, power=power, sig.level=alpha)
     sonuc$n = r$n
@@ -816,6 +860,7 @@ cekirdek = function(p, es, alpha, n=NULL, power=NULL){
 
   }else if(tip == "sens" || tip == "spec"){
     r = power.diag(p1=es, p0=p$p0, n=n, power=power, sig.level=alpha, alternative=alt)
+    if(is.null(n) && ceiling(r$n) < 2) r = power.diag(p1=es, p0=p$p0, n=2, sig.level=alpha, alternative=alt)
     sonuc$n = r$n
     sonuc$guc = r$power
 
@@ -896,6 +941,8 @@ es_h0 = function(p){
   if(tip == "one_pearson") return(p$rho0)
   if(tip == "kappa_uyum" || tip == "agirlikli_kappa") return(p$kappa0)
   if(tip == "icc_uyum") return(p$icc0)
+  if(tip == "cronbach_alfa") return(p$cronbach0)
+  if(tip == "dfa_rmsea") return(p$rmsea0)
   # Bland-Altman: gerçek uyum sınırı, delta bundan büyük olmalıdır
   if(tip == "bland_altman") return(abs(p$ba_ort) + ba_z * p$ba_sd)
   if(tip == "dep_two_pearson") return(p$r13)
@@ -1184,6 +1231,8 @@ uzlasmaci_hazirla = function(p){
   if(marj_uygula(p)) return(list(hata="uzlasmaci_marj"))
   # Bland-Altman kararı güven aralıklarına dayanır, alfa 1. tip hata olasılığı değildir
   if(p$type == "bland_altman") return(list(hata="desteklenmiyor"))
+  # DFA: kritik değer ve dağılım grafiği verilmediği için uzlaşmacı analiz sunulmaz
+  if(p$type == "dfa_rmsea") return(list(hata="desteklenmiyor"))
   q = p$q
   if(!is.numeric(q) || length(q) != 1 || !is.finite(q) || q <= 0) return(list(hata="uzlasmaci_q"))
   # Girdi denetimi güç hesabı biçiminde yapılır, alfa için geçici olarak 0.5 kullanılır
@@ -1302,6 +1351,11 @@ hesapla = function(p){
   }
   # McNemar eşitlik: kullanılan etki büyüklüğü (uyumsuz oranlardan hesaplanır, sonuç cümlesinde gösterilir)
   if(tip == "mcnemar_test" && !marj_uygula(p)) cikti$es = p$es
+  # DFA: kullanılan serbestlik derecesi ve uyarı
+  if(tip == "dfa_rmsea"){
+    cikti$sd_model = dfa_sd_bul(p)
+    cikti$uyari = dfa_uyari(p$madde_sayisi, cikti$n_toplam)
+  }
   # ANCOVA: kovaryatlarla düzeltilmiş etki büyüklüğü f / sqrt(1 - R2) (sonuç cümlesinde gösterilir)
   if(tip == "ancova" && !marj_uygula(p)){
     cikti$es_duzeltilmis = yuvarla_basamak(p$es / sqrt(1 - p$cov_r2), 3)
@@ -1417,6 +1471,18 @@ referans_listesi = function(p){
     simge = if(tip == "icc_uyum") "ICC=" else "\u03ba="
     return(list(alan="es", degerler=deg, etiketler=paste0(simge, round(deg,3))))
   }
+  if(tip == "cronbach_alfa"){
+    adaylar = p$cronbach0 + sign(es - p$cronbach0) * c(0.05, 0.1, 0.15, 0.2)
+    adaylar = adaylar[adaylar > 0 & adaylar < 1]
+    deg = ilk_dort(es, adaylar)
+    return(list(alan="es", degerler=deg, etiketler=paste0("\u03b1=", round(deg,3))))
+  }
+  if(tip == "dfa_rmsea"){
+    adaylar = p$rmsea0 + sign(es - p$rmsea0) * c(0.02, 0.03, 0.04, 0.05)
+    adaylar = adaylar[adaylar > 1e-9]
+    deg = ilk_dort(es, adaylar)
+    return(list(alan="es", degerler=deg, etiketler=paste0("RMSEA=", round(deg,3))))
+  }
   if(tip == "bland_altman"){
     adaylar = es * c(0.9, 1.1, 1.25)
     adaylar = adaylar[adaylar > es_h0(p)]
@@ -1456,7 +1522,8 @@ en_kucuk_n = function(p, istenen){
   if(tip == "poisson_reg" || tip == "log_reg" || tip == "ord_logit" || tip == "nb_reg") alt_sinir = 4
   if(tip == "lin_reg_artis") alt_sinir = p$lin_k + 2
   if(tip %in% c("ind_two_pearson","dep_two_pearson","point_biserial","one_pearson")) alt_sinir = 4
-  if(tip %in% c("sens", "spec", "kappa_uyum", "agirlikli_kappa", "icc_uyum")) alt_sinir = 2
+  if(tip %in% c("sens", "spec", "kappa_uyum", "agirlikli_kappa", "icc_uyum", "cronbach_alfa")) alt_sinir = 2
+  if(tip == "dfa_rmsea") alt_sinir = p$madde_sayisi + 1
   if(tip == "bland_altman") alt_sinir = 3
   max(alt_sinir, istenen)
 }
@@ -1562,6 +1629,11 @@ hassasiyet = function(p, aralik_yuzde=50, adim=8){
   es_dizi = round(seq(es_temel * (1 - yuzde), es_temel * (1 + yuzde), length.out=adim), 4)
   if(!any(abs(es_dizi - es_temel) < 1e-12)) es_dizi = sort(c(es_dizi, es_temel))
   gecerli = es_dizi > aralik[1] & es_dizi < aralik[2]
+  # DFA: H0 değerinin öbür tarafı başka bir testtir (yakın uyum / yakın olmayan uyum), o satırlar boş bırakılır
+  if(tip == "dfa_rmsea") gecerli = gecerli & sign(es_dizi - p$rmsea0) == sign(es_temel - p$rmsea0)
+
+  # Temel satır girdi_hatasi'ndan geçmiştir, aralığın tam sınırında olsa da (ör. RMSEA 0.5) hesaplanır
+  gecerli[abs(es_dizi - es_temel) < 1e-12] = TRUE
 
   matris = matrix(NA_real_, nrow=length(es_dizi), ncol=length(alfalar))
   for(a in seq_along(alfalar)){

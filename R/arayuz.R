@@ -124,6 +124,10 @@ hata_iletileri = c(
   marj_oran_sinir = "The H0 boundary set by the margin (reference proportion +/- margin) must be between 0 and 1. Reduce 'margin'.",
   kappa_olasilik = "'probs' must contain positive category probabilities that sum to 1.",
   ba_sinir = "'delta' must be greater than |mean_diff| + 1.96 * sd, the expected limit of agreement. Otherwise agreement cannot be shown at any sample size.",
+  madde_sayisi = "'items' must be a whole number from 2 (3 for ss_cfa) to 200.",
+  dfa_model = "The model is not identified: each factor needs at least 2 items and the model at least 1 degree of freedom (a one-factor model needs at least 4 items). For another model give 'df'.",
+  dfa_sd_aralik = "'df' must be a whole number from 1 to items * (items - 1) / 2.",
+  dfa_n_az = "'n' must be greater than 'items'. Otherwise the sample covariance matrix is singular and the model cannot be estimated by maximum likelihood.",
   pm_r2_ust = "'csrsquared' must be below the maximum value attainable at this 'prevalence'.",
   yalniz_n_hesabi = "This adjustment is only available when n was computed (call the ss_ function with power, not n).",
   uzlasmaci_marj = "Compromise power analysis is available only for the equality hypothesis.",
@@ -132,13 +136,14 @@ hata_iletileri = c(
   uzlasmaci_yok = "This analysis is not available for a compromise power analysis result.",
   dagilim_esdeger = "The distribution plot is not available for equivalence designs, because the two one-sided tests are evaluated together.",
   dagilim_ba = "The distribution plot is not available for the Bland-Altman method, because the confidence intervals of both limits of agreement are evaluated together.",
+  dagilim_dfa = "The distribution plot is not available for the RMSEA-based test, because the distribution under H0 is also noncentral.",
   dagilim_tutarsiz = "The distribution plot could not be drawn consistently with the calculated power.",
   dagilim_yok = "The distribution plot is not available for this test."
 )
 
 # H0 altındaki karşılaştırma argümanı (h0_esit iletisi için)
 h0_argumani = c(ss_two_aucs="auc2", ss_two_dep_cors="r13", ss_sensitivity="se0", ss_specificity="sp0",
-                ss_kappa="kappa0", ss_weighted_kappa="kappa0", ss_icc="icc0")
+                ss_kappa="kappa0", ss_weighted_kappa="kappa0", ss_icc="icc0", ss_cronbach="cronbach0", ss_cfa="rmsea0")
 
 # Çekirdek hata kodu -> R hatası. fonksiyon: hatayı veren ss_ fonksiyonunun adı
 hata_ver = function(kod, fonksiyon){
@@ -166,6 +171,11 @@ olcut_en = c(pm_buzulme="shrinkage", pm_iyimserlik="optimism", pm_genel_risk="ov
              pm_artik_varyans="residual_variance")
 yontem_en = c(riley="riley", peduzzi="peduzzi", vergouwe="vergouwe", collins="collins", hepsi="all")
 
+# DFA notları (sonuçta "message")
+uyari_en = c(
+  dfa_uzun = "With 30 or more items and fewer than 500 subjects, RMSEA-based tests of fit are not reliable. Do not justify the sample size by this result alone.",
+  dfa_genel = "This result is only for the test of overall model fit. Stable estimates of the factor loadings may need a larger sample.")
+
 # Kod çevirisi: tabloda yoksa kod olduğu gibi kalır
 kod_cevir = function(kod, tablo){
   if(is.null(kod)) return(NULL)
@@ -181,6 +191,7 @@ sonuc_adlari = c(n="n", n2="n2", n_toplam="n_total", n_pos="n_pos", n_neg="n_neg
                  olay_basina_parametre="events_per_parameter",
                  n_tedavi="n_treatment", n_kontrol="n_control", es_duzeltilmis="f_adjusted",
                  es="effect_size", es_min_alt="min_effect_lower",
+                 sd_model="df", uyari="message",
                  q="q", alfa="alpha", beta="beta", kritik="critical", kritik_aile="critical_family")
 
 # Çekirdeği çalıştırır ve sonucu İngilizce adlarla "wsspas" nesnesine çevirir
@@ -193,6 +204,7 @@ calistir = function(p, fonksiyon, girdiler){
     if(!(ad %in% names(sonuc_adlari))) stop("wsspas: untranslated result field '", ad, "'", call.=FALSE)
     deger = r[[ad]]
     if(ad == "es_min_tur") deger = kod_cevir(deger, etki_turu_en)
+    if(ad == "uyari") deger = kod_cevir(deger, uyari_en)
     if(ad == "bagliyici") deger = kod_cevir(deger, olcut_en)
     if(ad == "olcutler"){
       kod = character(0)
@@ -751,6 +763,41 @@ ss_bland_altman = function(delta=NULL, sd=NULL, mean_diff=0, n=NULL, power=NULL,
 }
 
 # ---------------------------------------------------------------------------
+# Ölçek geliştirme (psikometri)
+# ---------------------------------------------------------------------------
+
+ss_cronbach = function(cronbach1=NULL, cronbach0=0.7, items=NULL, n=NULL, power=NULL, alpha=0.05,
+                       alternative=c("two.sided", "one.sided")){
+  alternative = match.arg(alternative)
+  girdiler = as.list(environment())
+  sayilari_denetle(girdiler, c("cronbach1", "cronbach0", "items", "n", "power", "alpha"))
+  p = temel_p("cronbach_alfa", n, power, alpha)
+  p$es = cronbach1
+  p$alt = alternative
+  p$cronbach0 = cronbach0
+  p$madde_sayisi = items
+  calistir(p, "ss_cronbach", girdiler)
+}
+
+ss_cfa = function(rmsea1=NULL, rmsea0=0.05, items=NULL, factors=1, df=NULL, n=NULL, power=NULL, alpha=0.05){
+  girdiler = as.list(environment())
+  sayilari_denetle(girdiler, c("rmsea1", "rmsea0", "items", "factors", "df", "n", "power", "alpha"))
+  p = temel_p("dfa_rmsea", n, power, alpha)
+  p$es = rmsea1
+  p$rmsea0 = rmsea0
+  p$madde_sayisi = items
+  # df verilirse factors kullanılmaz
+  if(is.null(df)){
+    p$sd_yontemi = "model"
+    p$dfa_faktor = factors
+  }else{
+    p$sd_yontemi = "elle"
+    p$dfa_sd = df
+  }
+  calistir(p, "ss_cfa", girdiler)
+}
+
+# ---------------------------------------------------------------------------
 # Regresyon
 # ---------------------------------------------------------------------------
 
@@ -1147,6 +1194,7 @@ test_basliklari = c(
   ss_negbin="Negative binomial regression (two groups)", ss_logrank="Log-rank test", ss_cox="Cox regression",
   ss_kappa="Kappa coefficient (interrater agreement)", ss_weighted_kappa="Weighted kappa (interrater agreement)", ss_icc="Intraclass correlation coefficient (ICC)",
   ss_bland_altman="Bland-Altman limits of agreement",
+  ss_cronbach="Cronbach's alpha", ss_cfa="Confirmatory factor analysis, RMSEA-based test of model fit",
   ss_pred_dev_binary="Prediction model development, binary outcome",
   ss_pred_dev_continuous="Prediction model development, continuous outcome",
   ss_pred_dev_survival="Prediction model development, survival outcome",
@@ -1167,7 +1215,7 @@ print.wsspas = function(x, ...){
   # iki grupta n grup 1'in örneklemidir
   etiketler = c(n="n", n2="n2", n_pos="n_pos", n_neg="n_neg", n_treatment="n_treatment", n_control="n_control",
                 n_total="n_total", events="events", alpha="alpha", beta="beta", power="power", critical="critical",
-                effect_size="effect_size", f_adjusted="f_adjusted",
+                df="df", effect_size="effect_size", f_adjusted="f_adjusted",
                 min_effect_lower="min_effect_lower", min_effect="min_effect", binding_criterion="binding_criterion")
   if(!is.null(x$n2)) etiketler["n"] = "n1"
   for(ad in names(etiketler)){
@@ -1179,6 +1227,7 @@ print.wsspas = function(x, ...){
     cat("  criteria:\n")
     print(x$criteria, row.names=FALSE)
   }
+  if(!is.null(x$message)) cat(strwrap(paste0("Note: ", x$message), width=80, indent=2, exdent=4), sep="\n")
   invisible(x)
 }
 

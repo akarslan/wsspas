@@ -9,7 +9,8 @@ Authors@R: c(
            role = "aut", comment = c(ORCID = "0000-0001-5406-098X")))
 Description: Calculation engine of the WSSPAS web application. Power and
     sample size for hypothesis tests, correlation, regression, survival,
-    diagnostic accuracy, interrater agreement and prediction model studies,
+    diagnostic accuracy, interrater agreement, scale development (Cronbach's
+    alpha, confirmatory factor analysis) and prediction model studies,
     including superiority, non-inferiority and equivalence designs.
 License: GPL-3
 URL: https://github.com/akarslan/wsspas

@@ -1670,6 +1670,8 @@ effect_size_range=function(type){
          agirlikli_kappa=c(0,0.999),  # girdi_hatasi ile aynı üst sınır
          icc_uyum=c(0,1),
          bland_altman=c(0,Inf),
+         cronbach_alfa=c(0,1),
+         dfa_rmsea=c(0,0.5),
          NULL
   )
 }

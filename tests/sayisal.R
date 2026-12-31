@@ -85,5 +85,40 @@ if(requireNamespace("jsonlite", quietly=TRUE)){
   kontrol(sprintf("güç örneklemle azalmıyor (%d senaryo)", say), length(dusen) == 0)
 }
 
+# Bulunan örneklem kendi güç modunda kabul edilmeli ve hedef güce ulaşmalı, hassasiyet tablosunda girilen
+# değerin satırı dolu olmalı. Uç etki değerleri, düşük güç ve yüksek alfa çok küçük n verir.
+if(requireNamespace("jsonlite", quietly=TRUE)){
+  senaryolar = jsonlite::fromJSON("veri/taban_4.3.0.json", simplifyVector=FALSE)
+  say = 0
+  uymayan = c()
+  for(ad in names(senaryolar)){
+    p = lapply(senaryolar[[ad]]$girdi, unlist)
+    if(!identical(p$goal, "n") || grepl("^pm_", p$type)) next
+    carpanlar = c(1, 1.2, 1.5, 4)
+    if(is.null(p$es)) carpanlar = 1
+    for(carpan in carpanlar) for(hedef in c(0.3, 0.8)) for(alfa in c(0.05, 0.2)){
+      x = p
+      if(!is.null(p$es)) x$es = p$es * carpan
+      x$power = hedef
+      x$alpha = alfa
+      r = tryCatch(ad_alani$hesapla(x), error=function(e) list(hata="hata"))
+      if(!is.null(r$hata) || is.null(r$n)) next
+      say = say + 1
+      y = x
+      y$goal = "power"
+      y$n = r$n
+      y$power = NULL
+      g = tryCatch(ad_alani$hesapla(y), error=function(e) list(hata="hata"))
+      if(!is.null(g$hata) || g$guc < hedef - 1e-6) uymayan = c(uymayan, paste(ad, carpan, hedef, alfa, "n =", r$n))
+      if(hedef == 0.8 && alfa == 0.05){
+        h = ad_alani$hassasiyet(x)
+        if(is.null(h$hata) && any(is.na(h$matris[h$temel_satir, ]))) uymayan = c(uymayan, paste(ad, carpan, "hassasiyet"))
+      }
+    }
+  }
+  if(length(uymayan) > 0) print(uymayan)
+  kontrol(sprintf("bulunan n güç modunda kabul ediliyor, temel satır dolu (%d durum)", say), length(uymayan) == 0)
+}
+
 cat("Hata sayısı:", hatalar, "\n")
 if(hatalar > 0) stop("sayisal.R: ", hatalar, " denetim başarısız")

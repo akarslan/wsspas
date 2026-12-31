@@ -23,7 +23,7 @@ taban = jsonlite::fromJSON("veri/taban_4.3.0.json", simplifyVector=FALSE)
 denenen = 0
 for(ad in names(taban)){
   g = taban[[ad]]$girdi
-  if(g$type %in% pm_tipleri || g$type == "bland_altman") next  # Bland-Altman: uzlaşmacı analiz bilerek yok
+  if(g$type %in% pm_tipleri || g$type %in% c("bland_altman", "dfa_rmsea")) next  # Bland-Altman ve DFA: uzlaşmacı analiz bilerek yok
   if(!is.null(g$hipotez) && g$hipotez != "esitlik") next
   if(g$goal == "n"){
     r0 = hesapla(g)

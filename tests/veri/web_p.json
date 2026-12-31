@@ -3579,6 +3579,140 @@
   }
  },
  {
+  "ad": "cronbach_alfa n",
+  "p": {
+   "type": "cronbach_alfa",
+   "goal": "n",
+   "es": 0.8,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "two.sided",
+   "cronbach0": 0.7,
+   "madde_sayisi": 10
+  }
+ },
+ {
+  "ad": "cronbach_alfa n tek yönlü",
+  "p": {
+   "type": "cronbach_alfa",
+   "goal": "n",
+   "es": 0.8,
+   "alpha": 0.05,
+   "power": 0.8,
+   "alt": "one.sided",
+   "cronbach0": 0.7,
+   "madde_sayisi": 10
+  }
+ },
+ {
+  "ad": "cronbach_alfa power",
+  "p": {
+   "type": "cronbach_alfa",
+   "goal": "power",
+   "es": 0.8,
+   "alpha": 0.05,
+   "alt": "two.sided",
+   "cronbach0": 0.7,
+   "madde_sayisi": 10,
+   "n": 200
+  }
+ },
+ {
+  "ad": "cronbach_alfa power tek yönlü",
+  "p": {
+   "type": "cronbach_alfa",
+   "goal": "power",
+   "es": 0.8,
+   "alpha": 0.05,
+   "alt": "one.sided",
+   "cronbach0": 0.7,
+   "madde_sayisi": 10,
+   "n": 200
+  }
+ },
+ {
+  "ad": "cronbach_alfa uzlasmaci",
+  "p": {
+   "type": "cronbach_alfa",
+   "goal": "uzlasmaci",
+   "es": 0.8,
+   "q": 1,
+   "alt": "two.sided",
+   "cronbach0": 0.7,
+   "madde_sayisi": 10,
+   "n": 200
+  }
+ },
+ {
+  "ad": "cronbach_alfa uzlasmaci tek yönlü",
+  "p": {
+   "type": "cronbach_alfa",
+   "goal": "uzlasmaci",
+   "es": 0.8,
+   "q": 1,
+   "alt": "one.sided",
+   "cronbach0": 0.7,
+   "madde_sayisi": 10,
+   "n": 200
+  }
+ },
+ {
+  "ad": "dfa_rmsea n",
+  "p": {
+   "type": "dfa_rmsea",
+   "goal": "n",
+   "es": 0.08,
+   "alpha": 0.05,
+   "power": 0.8,
+   "rmsea0": 0.05,
+   "madde_sayisi": 10,
+   "sd_yontemi": "model",
+   "dfa_faktor": 1
+  }
+ },
+ {
+  "ad": "dfa_rmsea n sd_yontemi=elle",
+  "p": {
+   "type": "dfa_rmsea",
+   "goal": "n",
+   "es": 0.08,
+   "alpha": 0.05,
+   "power": 0.8,
+   "rmsea0": 0.05,
+   "madde_sayisi": 10,
+   "sd_yontemi": "elle",
+   "dfa_sd": 34
+  }
+ },
+ {
+  "ad": "dfa_rmsea power",
+  "p": {
+   "type": "dfa_rmsea",
+   "goal": "power",
+   "es": 0.08,
+   "alpha": 0.05,
+   "rmsea0": 0.05,
+   "madde_sayisi": 10,
+   "sd_yontemi": "model",
+   "dfa_faktor": 1,
+   "n": 200
+  }
+ },
+ {
+  "ad": "dfa_rmsea power sd_yontemi=elle",
+  "p": {
+   "type": "dfa_rmsea",
+   "goal": "power",
+   "es": 0.08,
+   "alpha": 0.05,
+   "rmsea0": 0.05,
+   "madde_sayisi": 10,
+   "sd_yontemi": "elle",
+   "dfa_sd": 34,
+   "n": 200
+  }
+ },
+ {
   "ad": "lin_reg n",
   "p": {
    "type": "lin_reg",

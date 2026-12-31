@@ -1,7 +1,7 @@
 # İngilizce arayüz denetimi: her senaryo hem iç girdi listesiyle (web API'nin gönderdiği biçim)
 # hem de İngilizce ss_ fonksiyonuyla hesaplanır. Çekirdeğe giden iç girdi farklı olsa bile
 # hesap, hassasiyet, eğri ve dağılım çıktıları birebir aynı olmalıdır.
-# Senaryolar: 147 taban senaryosu (eşitlik) ve aşağıdaki marj ve ek senaryolar.
+# Senaryolar: 154 taban senaryosu (eşitlik) ve aşağıdaki marj ve ek senaryolar.
 # İngilizce çağrı burada arayüz kodundan bağımsız olarak, iç alanlardan geriye doğru kurulur.
 # Kullanım (paket/tests klasöründen; R CMD check kendiliğinden çalıştırır): Rscript arayuz.R
 library(wsspas)
@@ -200,6 +200,12 @@ ingilizce = function(g){
     return(list("ss_icc", yon_arg(a, g)))
   }
   if(t == "bland_altman") return(list("ss_bland_altman", c(a, list(delta=g$es, sd=g$ba_sd, mean_diff=g$ba_ort))))
+  if(t == "cronbach_alfa") return(list("ss_cronbach", yon_arg(c(a, list(cronbach1=g$es, cronbach0=g$cronbach0, items=g$madde_sayisi)), g)))
+  if(t == "dfa_rmsea"){
+    a = c(a, list(rmsea1=g$es, rmsea0=g$rmsea0, items=g$madde_sayisi))
+    if(g$sd_yontemi == "elle") a$df = g$dfa_sd else a$factors = g$dfa_faktor
+    return(list("ss_cfa", a))
+  }
   if(t == "lin_reg") return(list("ss_linreg", c(a, list(f2=g$es, predictors=g$lin_k))))
   if(t == "lin_reg_artis") return(list("ss_linreg_r2change", c(a, list(f2=g$es, predictors=g$lin_k, tested=g$lin_test))))
   if(t %in% c("log_reg", "poisson_reg")){
@@ -333,7 +339,7 @@ karsilastir = function(ad, g){
 
 hatali_senaryo = 0
 
-# 1) 147 taban senaryosu
+# 1) 154 taban senaryosu
 if(requireNamespace("jsonlite", quietly=TRUE)){
   taban = jsonlite::fromJSON("veri/taban_4.3.0.json", simplifyVector=FALSE)
   for(ad in names(taban)) karsilastir(ad, taban[[ad]]$girdi)
@@ -374,6 +380,9 @@ ek = list(
   list(type="agirlikli_kappa", goal="n", power=0.9, alpha=0.05, es=0.5, kappa0=0.7, agirlik_turu="dogrusal", kat_sayisi=5, kat_p1=0.1, kat_p2=0.2, kat_p3=0.4, kat_p4=0.2, alt="one.sided"),
   list(type="icc_uyum", goal="power", n=40, alpha=0.05, es=0.8, icc0=0.65, degerlendirici=3, icc_model="tutarlilik", alt="two.sided"),
   list(type="bland_altman", goal="power", n=80, alpha=0.05, es=7, ba_ort=-0.4, ba_sd=2.7),
+  list(type="cronbach_alfa", goal="n", power=0.9, alpha=0.05, es=0.6, cronbach0=0.8, madde_sayisi=20, alt="one.sided"),
+  list(type="dfa_rmsea", goal="n", power=0.8, alpha=0.05, es=0.01, rmsea0=0.05, madde_sayisi=20, sd_yontemi="model", dfa_faktor=4),
+  list(type="dfa_rmsea", goal="power", n=250, alpha=0.05, es=0.05, rmsea0=0, madde_sayisi=12, sd_yontemi="elle", dfa_sd=50),
   list(type="one_pearson", goal="n", power=0.8, alpha=0.05, es=0.4, rho0=0.2, hesap_yontemi="fisher", alt="one.sided"),
   list(type="log_reg", goal="n", power=0.8, alpha=0.05, es=1.5, P0=0.2, R2=0.1, hesap_yontemi="hsieh", x_dagilim="binom", x_oran=0.4, alt="two.sided"),
   list(type="log_reg", goal="power", n=300, alpha=0.05, es=1.3, P0=0.3, R2=0, hesap_yontemi="h0h1", x_dagilim="duzgun", x_alt=0, x_ust=2, alt="two.sided"),

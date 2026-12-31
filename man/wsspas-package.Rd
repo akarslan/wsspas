@@ -18,6 +18,7 @@
   \item{n_treatment, n_control}{Log-rank, Cox, negative binomial and ordinal regression: the treatment and control groups of \code{n_total}, with n_treatment = ceiling(n_total * ratio / (1 + ratio)).}
   \item{effect_size}{McNemar (equality): the effect size computed from the discordant proportions, max(p10, p01) / (p10 + p01) - 0.5.}
   \item{f_adjusted}{ANCOVA: Cohen f adjusted for the covariates, f / sqrt(1 - r2_cov), 3 decimals.}
+  \item{df, message}{\code{ss_cfa}: the degrees of freedom of the model used in the calculation, and a note on what the result covers.}
   \item{q, alpha, beta, critical, critical_family}{Compromise power analysis: the ratio beta / alpha, the resulting alpha and beta, and the critical value(s) of the test statistic with its distribution family (\code{"t"}, \code{"F"}, \code{"khi2"} or \code{"z"}).}
   \item{binding_criterion, criteria, csrsquared, events_per_parameter}{Prediction models: the criterion that sets the sample size and all criteria.}
   \item{inputs}{The arguments of the call.}
